@@ -1,105 +1,10 @@
 # Mozart, Messe en ut mineur K. 427 — Sanctus — Osanna
-# Paroles extraites de la partition vocale CPDL (P. Legge) (pages 90-102) et alignées sur « 07 Sanctus.mid » par pdf2paroles :
+# Paroles extraites de la partition vocale CPDL (P. Legge) (pages 90-102) et alignées sur « 07 Sanctus.mid » par pdf2paroles, puis réajustées sur la nouvelle version du MIDI (pistes Soprano, Contralto, Tenor1, Bass 1 = chœur I ; Treble, Alto, Tenor, Bass = chœur II) :
 # une syllabe par note de la piste du pupitre, « _ » = la syllabe tient une note de plus,
 # « ~ » = syllabes chantées sur une même note.
 
-[Soprano I]
-Sanc-tus, Sanc-tus, Sanc-tus Do-mi-nus De-us Sa-ba-oth,
-Do-mi-nus De-us Sa-ba-oth.
-Ple-ni sunt cœ-li et ter-ra,
-ple-ni sunt cœ-li et ter-ra glo-ri-a,
-glo-ri-a tu-a.
-in_ ex_-cel___________________________-sis, in ex-cel-sis,
-o-san-na, o-san-na,
-o-san___-na_ in_ ex_-cel_-sis,
-in___ ex_-cel____-sis, in_ ex_-cel___________________-sis,
-o-san-na in ex-cel-sis,
-o-san_______________-na, o-san____-na,
-o-san-na, o-san-na in ex-cel___________-sis,
-o-san___________________________________-na, o-san-na in ex-cel-sis,
-in_ ex_-cel_______________________-sis, o-san_______________________________-na in ex-cel-sis,
-o-san-na in ex-cel-sis,
-in ex-cel-sis, o-san-na in ex-cel_-sis,
-in ex-cel-sis, in ex-cel-sis.
-
-[Alto I]
-Sanc-tus, Sanc-tus, Sanc-tus_______ Do_-mi-nus De-us Sa-ba-oth,
-Do-mi-nus De-us Sa-ba-oth.
-Ple-ni sunt cœ-li et ter-ra,
-ple-ni sunt cœ-li~et ter-ra glo-ri-a_ tu-a.
-in_ ex_-cel___________________________-sis, in ex-cel-sis,
-o-san_____-na in ex-cel___________-sis,
-o___-san-na, o___-san-na,
-o-san____-na, o-san___-na,
-o-san-na in ex-cel-sis,
-o-san________________-na, o-san-na,
-o-san_______-na, o-san________-na,
-o-san-na, o-san-na,
-o-san-na in ex___-cel________________-sis,
-o-san-na, o-san-na in ex-cel________-sis,
-o-san-na, o-san-na in__ ex__-cel___-sis,
-o___-san_______-na, o-san-na in ex-cel-sis,
-o-san________-na, o-san-na,
-o-san-na, o___-san___________________________-na___ in ex-cel-sis,
-o-san-na in ex-cel-sis,
-in ex-cel-sis, o-san-na in ex-cel-sis,
-in ex-cel-sis, in ex-cel-sis.
-
-[Ténor I]
-Sanc-tus, Sanc-tus, Sanc-tus_____ Do_-mi-nus De-us Sa-ba-oth,
-Domi-nus De_-us Sa-ba__-oth.
-Ple-ni sunt cœ-li et ter-ra,
-ple-ni sunt cœ-li et ter-ra glo-ri-a tu___-a.
-in_ ex_-cel______________________________-sis, in ex-cel-sis,
-o-san_____-na in ex-cel___-sis,
-in___ ex_-cel___________-sis, o-san-na,
-o-san-na, o-san-na in ex-cel_-sis,
-o-san-na, o-san-na,
-o___-san____-na, in_ ex_-cel_-sis,__
-in___ ex_-cel____-sis, o-san_____-na in ex-cel-sis,
-in ex-cel-sis, in ex-cel-sis,
-o-san-na, o-san-na,
-o-san-na in ex-cel-sis,
-o-san___________________-na in ex-cel___-sis,
-o-san-na, o-san-na,
-o-san__-na, o-san-na,
-o-san________________-na in ex-cel-sis,
-o___-san_______________-na, o-san-na in ex-cel-sis,
-o-san-na, o-san-na,
-o___-san_____________________________-na in ex-cel_-sis,
-o-san-na in ex-cel-sis,
-in ex-cel_-sis, o-san-na in ex-cel_-sis,
-in ex-cel-sis, in ex-cel-sis.
-
-[Basse I]
-Sanc-tus, Sanc-tus, Sanc-tus_________ Do__-mi-nus De-us Sa-ba-oth,
-Do-mi-nus De-us Ple-ni sunt cœ-li et ter-ra,
-ple-ni sunt cœ-li et ter-ra glo-ri-a tu-a.
-O-san-na in ex-cel-sis,
-o-san________-na in_ ex___-cel_______-sis,
-o-san-na, o-san-na,
-o-san-na in_ ex-cel_____________-sis,
-o-san-na, o-san-na,
-o-san-na in_ ex-cel__-sis,
-in_ ex_-cel________________________-sis, o-san-na,
-o-san-na, o-san-na,
-o-san______-na, o-san-na,
-o-san-na, in_ ex-cel____________-sis,
-o-san-na, o-san-na,
-o-san-na in ex-cel-sis,
-o-san-na, o-san-na in ex-cel________________________________-sis,
-o-san-na in ex-cel_______-sis,
-o-san-na in ex-cel-sis,
-o-san_______-na in ex-cel-sis,
-o-san-na in ex-cel-sis,
-o-san-na in ex-cel-sis,
-o-san______-na, o-san-na,
-o-san-na, o___-san___________________________-na___ in ex-cel-sis,
-o-san-na in ex-cel-sis,
-in ex-cel-sis, o-san-na in ex-cel_-sis,
-in ex-cel-sis, in ex-cel-sis.
-
-[Soprano II]
+[Treble]
+# Soprano II
 Sanc-tus, Sanc-tus, Sanc-tus Do-mi-nus De-us Sa-ba-oth,
 Do-mi-nus, Do-mi-nus De-us Sa-ba-oth.
 Ple-ni, ple-ni sunt cœ-li et ter____-ra,___
@@ -109,7 +14,7 @@ o-san_______-na in ex_____-cel_-sis,
 in___ ex_-cel___-sis, o-san-na in_ ex_-cel_______________________________-sis,
 in_ ex_-cel_______________________-sis, o-san-na,
 o-san__-na___ in ex____-celsis,
-osan-na~in ex-cel-sis, o-san-na in__ ex-cel-sis,_
+osan-na~in ex-cel-sis, o-san-na in__ ex-cel-sis,
 o-san_______-na,_ o-san_____-na,
 o-san___-na in____ ex_-cel_______-sis,
 in_ ex_-cel______________________________________-sis, o___-san________________________-na,
@@ -119,7 +24,8 @@ o-san-na in ex-cel-sis,
 in ex-cel-sis, in ex-cel-sis,
 in ex-cel-sis.
 
-[Alto II]
+[Alto]
+# Alto II
 Sanctus,~Sanc-tus,__ Sanc-tus, Do-mi-nus De-us Sa-ba-oth,
 Do-mi-nus, Do-mi-nus De-us Sa-ba-oth.
 Ple-ni, ple-ni sunt cœ-li et ter-ra,
@@ -127,7 +33,7 @@ ter-ra glo-ri__-a tu-a.__
 o-san-na in ex-cel-sis,
 o-san________-na, o-san_______-na,
 osanna, o-san-na, o_-san_-na,
-o-san__________________-na,__ o-san-na in ex-cel-sis,
+o-san_________________-na,__ o-san-na in ex-cel-sis,
 o-san_________-na, o-san-na,
 o-san-na in~ex-cel-sis,
 o-san-na, osanna, o-san-na,
@@ -138,11 +44,12 @@ o-san_-na, o-san_-na in____ ex-cel-sis,
 o-san_____-na,__ o_-san_______-na,
 o-san__-na, o-san-na in ex-cel-sis,
 in ex-cel-sis, o-san-na in~ex-cel-sis,
-o-san-na in ex-cel-sis,
+o_-san-na in ex-cel-sis,
 in ex-cel-sis, in ex-cel-sis,
 in ex-cel-sis.
 
-[Ténor II]
+[Tenor]
+# Ténor II
 Sanc-tus, Sanc-tus, Sanc-tus,
 Do-mi-nus De-us Sa-ba-oth,
 Do-mi-nus, Do-mi-nus De-us Sa-ba-oth.
@@ -169,7 +76,8 @@ o-san-na in ex-cel-sis,
 in ex-cel_-sis, in ex-cel-sis,
 in ex-cel-sis.
 
-[Basse II]
+[Bass]
+# Basse II
 Sanc-tus, Sanc-tus, Sanc-tus,
 Do-mi-nus De-us Sa-ba-oth,
 Do-mi-nus, Do-mi-nus De-us Sa-ba-oth.
@@ -179,7 +87,7 @@ o___-san______-na, o-san-na,
 o-san-na_ in ex-cel_____________-sis,
 o-san-na, o-san-na,
 o____-san-na_ in_ ex_-cel______________________-sis,~o-san-na in_ ex_-cel_-sis,__
-in___ ex_-cel_______-sis,___ o-san-na,
+in___ ex_-cel______-sis,___ o-san-na,
 o_-san_-na in_ ex-cel___________-sis,~o-sanna,
 o-san-na, o-sanna, osan-na in ex__-cel_-sis,
 in_ ex-cel_______________________________-sis, o-san-na,
@@ -188,9 +96,109 @@ o-san-na in ex-cel-sis,
 o-san_______-na in ex-cel-sis,__
 o-san-na in ex-cel-sis,
 o_____-san-na in ex-cel-sis,
-o-sanna, o-san-na, o-san_-na,
+o-sanna, o-san-na, o-san-na,
 o-san-na in ex-cel-sis,
 in ex-cel-sis, o-san-na in ex-cel_-sis,
 o-san-na in ex-cel-sis,
 in ex-cel-sis, in ex-cel-sis,
 in ex-cel-sis.
+
+[Soprano]
+# Soprano I
+Sanc-tus, Sanc-tus, Sanc-tus Do-mi-nus De-us Sa-ba-oth,
+Do-mi-nus De-us Sa-ba-oth.
+Ple-ni sunt cœ-li et ter-ra,
+ple-ni sunt cœ-li et ter-ra glo-ri-a,
+glo-ri-a tu-a.
+in_ ex_-cel___________________________-sis, in ex-cel-sis,
+o-san-na, o-san-na,
+o-san___-na_ in_ ex_-cel_-sis,
+in___ ex_-cel____-sis, in_ ex_-cel___________________-sis,
+o-san-na in ex-cel-sis,
+o-san_______________-na, o-san____-na,
+o-san-na, o-san-na in ex-cel___________-sis,
+o-san___________________________________-na, o-san-na in ex-cel-sis,
+in_ ex_-cel_______________________-sis, o-san_______________________________-na in ex-cel-sis,
+o-san-na in ex-cel-sis,
+in ex-cel-sis, o-san-na in ex-cel_-sis,
+in ex-cel-sis, in ex-cel-sis.
+
+[Contralto]
+# Alto I
+Sanc-tus, Sanc-tus, Sanc-tus_______ Do_-mi-nus De-us Sa-ba-oth,
+Do-mi-nus De-us Sa-ba-oth.
+Ple-ni sunt cœ-li et ter-ra,
+ple-ni sunt cœ-li~et ter-ra glo-ri-a_ tu-a.
+in_ ex_-cel___________________________-sis, in ex-cel-sis,
+o-san_____-na in ex-cel___________-sis,
+o___-san-na, o___-san-na,
+o-san____-na, o-san___-na,
+o-san-na in ex-cel-sis,
+o-san________________-na, o-san-na,
+o-san_______-na, o-san________-na,
+o-san-na, o-san-na,
+o-san-na in ex___-cel________________-sis,
+o-san-na, o-san-na in ex-cel________-sis,
+o-san-na, o-san-na in__ ex__-cel___-sis,
+o___-san_______-na, o-san-na in ex-cel-sis,
+o-san________-na, o-san-na,
+o-san-na, o___-san___________________________-na___ in ex-cel-sis,
+o-san-na in ex-cel-sis,
+in ex-cel-sis, o-san-na in ex-cel-sis,
+in ex-cel-sis, in ex-cel-sis.
+
+[Tenor1]
+# Ténor I
+Sanc-tus, Sanc-tus, Sanc-tus_____ Do_-mi-nus De-us Sa-ba-oth,
+Domi-nus De_-us Sa-ba__-oth.
+Ple-ni sunt cœ-li et ter-ra,
+ple-ni sunt cœ-li et ter-ra glo-ri-a tu___-a.
+in_ ex_-cel______________________________-sis, in ex-cel-sis,
+o-san_____-na in ex-cel___-sis,
+in___ ex_-cel___________-sis, o-san-na,
+o-san-na, o-san-na in ex-cel_-sis,
+o-san-na, o-san-na,
+o___-san____-na, in_ ex_-cel_-sis,__
+in___ ex_-cel____-sis, o-san____-na in ex-cel-sis,
+in ex-cel-sis, in ex-cel-sis,
+o-san-na, o-san-na,
+o-san-na in ex-cel-sis,
+o-san___________________-na in ex-cel___-sis,
+o-san-na, o-san-na,
+o-san__-na, o-san-na,
+o-san________________-na in ex-cel-sis,
+o___-san_______________-na, o-san-na in ex-cel-sis,
+o-san-na, o-san-na,
+o___-san_____________________________-na in ex-cel_-sis,
+o-san-na in ex-cel-sis,
+in ex-cel_-sis, o-san-na in ex-cel_-sis,
+in ex-cel-sis, in ex-cel-sis.
+
+[Bass 1]
+# Basse I
+Sanc-tus, Sanc-tus, Sanc-tus_________ Do__-mi-nus De-us Sa-ba-oth,
+Do-mi-nus De-us Ple-ni sunt cœ-li et ter-ra,
+ple-ni sunt cœ-li et ter-ra glo-ri-a tu-a.
+O-san-na in ex-cel-sis,
+o-san________-na in_ ex___-cel_______-sis,
+o-san-na, o-san-na,
+o-san-na in_ ex-cel_____________-sis,
+o-san-na, o-san-na,
+o-san-na in_ ex-cel__-sis,
+in_ ex_-cel________________________-sis, o-san-na,
+o-san-na, o-san-na,
+o-san______-na, o-san-na,
+o-san-na, in_ ex-cel____________-sis,
+o-san-na, o-san-na,
+o-san-na in ex-cel-sis,
+o-san-na, o-san-na in ex-cel________________________________-sis,
+o-san-na in ex-cel_______-sis,
+o-san-na in ex-cel-sis,
+o-san_______-na in ex-cel-sis,
+o-san-na in ex-cel-sis,
+o-san-na in ex-cel-sis,
+o-san______-na, o-san-na,
+o-san-na, o___-san___________________________-na___ in ex-cel-sis,
+o-san-na in ex-cel-sis,
+in ex-cel-sis, o-san-na in ex-cel_-sis,
+in ex-cel-sis, in ex-cel-sis.

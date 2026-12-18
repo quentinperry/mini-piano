@@ -1,0 +1,82 @@
+# Mendelssohn, Symphonie n°2 « Lobgesang » op. 52 — Adorez l'Eternel
+# Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
+# Une syllabe par note ; « _ » = la syllabe tient une note de plus.
+#
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano I] — Soprano I — 103 notes
+#   [Soprano II] — Soprano II — 106 notes
+#   [Alto] — Alto — 115 notes
+#   [Ténor I] — Ténor I — 111 notes
+#   [Ténor II] — Ténor II — 110 notes
+#   [Basse] — Basse — 110 notes
+#
+# NOTE : l'alignement des « _ » est une approximation automatique
+# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
+# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+
+[Soprano I]
+# Soprano I
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,__
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.__
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,_
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur_
+a-vec
+
+[Soprano II]
+# Soprano II
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
+a-vec re-con-nais-san-ce, lou-ons
+
+[Alto]
+# Alto
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,__
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,__
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,_
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
+a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce._
+
+[Ténor I]
+# Ténor I
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
+a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+
+[Ténor II]
+# Ténor II
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
+a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+
+[Basse]
+# Basse
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+Fils ré-demp-teur, qui d'un des-tin fu-nes-te
+A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
+a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+

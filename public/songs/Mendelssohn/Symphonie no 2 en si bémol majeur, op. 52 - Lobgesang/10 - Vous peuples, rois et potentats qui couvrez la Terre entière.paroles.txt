@@ -1,0 +1,115 @@
+# Mendelssohn, Symphonie n°2 « Lobgesang » op. 52 — Vous peuples, rois et potentats qui couvrez la Terre entière
+# Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
+# Une syllabe par note ; « _ » = la syllabe tient une note de plus.
+#
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano] — Soprano — 416 notes
+#   [Alto] — Alto — 451 notes
+#   [Ténor] — Ténor — 479 notes
+#   [Basse] — Basse — 467 notes
+#
+# NOTE : l'alignement des « _ » est une approximation automatique
+# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
+# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+
+[Soprano]
+# Soprano
+la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu bon et puis-sant,__
+la ter-re, l'im-men-se o-cé-an at-tes-tent le Dieu bon et puis-sant, bon et puis-sant,__
+at-tes-tent le Dieu, le Dieu tout puis-sant, le Dieu puis-sant,_
+le Dieu bon et grand, a-do-rez le Dieu de la lu-miè-re,_
+en tous lieux, dans tous les cli-mats, et sur la ter-re en-tiè-re, a-do-rez le Dieu de la lu-miè-re,__
+a-do-rez le Dieu puis-sant, vous peu-ples, rois et po-ten-tats, a-do-rez tous le Dieu puis-sant,__
+qui cré-a la lu-miè-re,_
+A-do-rez le Dieu puis-sant, A-do-rez le Dieu puis-sant,_
+le Dieu puis-sant, le Dieu puis-sant qui cré-a la lu-miè-re, qui cré-a la lu-miè-re.__
+Car il vien-dra ju-ger le mon-de et les hu-mains, et les hu-mains, le mon-de et les hu-mains ju-ger,_
+le mon-de et les hu-mains, et les hu-mains, mains, Car il vien-dra ju-ger le mon-de et les hu-mains_
+ju-ger le mon-de et les hu-mains.
+ju-ger le mon-de et les hu-mains, Car il vien-dra ju-ger le mon-de et les hu-mains,_
+mains. ju-ger le mon-de et les hu-mains et les hu-mains, et les hu-mains,_
+Car il vien-dra ju-ger le mon-de et les hu-mains les hu-mains,
+ju-ger le mon-de et les hu-mains, Car il vien-dra ju-ger le mon-de et les hu-mains,_
+mains et les hu-mains et,
+l'é-qui-té ren-dra ses dé-crets sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets ses,_
+dé-crets sou-ve-rains, ses dé-crets sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets_
+sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains, ren-dra ses dé-crets sou-ve-rains,_
+Que tout ce qui res-pi-re en l'u-ni-vers, pour lou-er le Sei-gneur, s'u-nis-se à nos con-certs,_
+
+[Alto]
+# Alto
+de la lu-miè-re, les vas-tes cieux, l'im-men-se o-cé-an, at-tes-tent le Dieu bon et puis-sant,_
+Dieu bon et puis-sant la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu, bon et puis-sant,
+le Dieu puis-sant le Dieu grand, at-tes-tent le Dieu puis-sant,
+vous peu-ples, rois et po-ten-tats, tout l'u-ni-vers, la ter-re en-tiè-re,
+en tous lieux, dans tous les cli-mats, a-do-rez le Dieu,
+Dieu de la lu-miè-re, a-do-rez a-do-rez le Dieu, le Dieu a-do-rez,
+a-do-rez le Dieu a-do-rez a-do-rez le Dieu, qui cré-a la lu-miè-re,
+A-do-rez le Dieu puis-sant, A-do-rez le Dieu puis-sant,
+le Dieu puis-sant, le Dieu puis-sant qui cré-a la lu-miè-re, qui cré-a la lu-miè-re.
+ju-ger le mon-de et les hu-mains, ju-ger le mon-de et les hu-mains,
+mon-de et les hu-mains les hu-mains, Car il vien-dra ju-ger le mon-de et
+les hu-mains, ju-ger le mon-de et les hu-mains, Car il viendra ju-ger le mon-de et
+les hu-mains, et les hu-mains, le mon-de et les hu-mains et les hu-mains.
+les hu-mains et les hu-mains, ju-ger le mon-de et les hu-mains.. et les hu-mains
+Car il vien-dra ju-ger le mon-de et les hu-mains, ju-ger le mon-de et les hu-mains,
+mains. Car il vien-dra ju-ger le mon-de et les hu-mains,
+les hu-mains, Car il vien-dra ju-ger le mon-de et les hu-mains le mon-de et les hu-mains,
+car il vien-dra ju-ger ju-ger,
+ju-ger le mon-de et les hu-mains, Car il vien-dra ju-ger le mon-de et
+les hu-mains et l'é-qui-té, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains,
+et l'é-qui-té ren-dra ses dé-crets sou-ve-rains, et l'é-qui-té,
+et l'é-qui-té, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains ses dé-crets sou-ve-rains,
+et l'é-qui-té ren-dra ses dé-crets sou-ve-rains ren-dra ses dé-crets sou-ve-rains,
+Que tout ce qui res-pi-re en l'u-ni-vers, pour lou-er le Sei-gneur, s'u-nis-se à nos con-certs,
+
+[Ténor]
+# Ténor
+Dans tous les lieux, dans tous les cli-mats, a-do-rez le Dieu bon et puis-sant__
+les vas-tes cieux, l'im-men-se o-cé-an, at-tes-tent le Dieu bon, le Dieu puis-sant,__
+la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu tout puis-sant,__
+at-tes-tent tous le Dieu tout puis-sant, tout l'u-ni-vers, la ter-re en-tiè-re,__
+en tous lieux dans tous les cli-mats, at-tes-tent de Dieu, le Dieu puis-sant,__
+le Dieu de lu-miè-re a-do-rez le Dieu a-do-rez, a-do-rez a-do-rez a-do-rez tous le Dieu puis-sant,___
+qui cré-a cré-a la lu-miè-re,_
+A-do-rez le Dieu puis-sant, A-do-rez le Dieu puis-sant,__
+le Dieu puis-sant, le Dieu puis-sant qui cré-a la lu-miè-re, qui cré-a la lu-miè-re.__
+Car il vien-dra ju-ger le mon-de et les hu-mains, car il vien-dra ju-ger,__
+ju-ger le mon-de et les hu-mains, et les hu-mains, car il vien-dra ju-ger le mon-de et les hu-mains et,___
+il vien-dra ju-ger le mon-de et les hu-mains et,__
+Car il vien-dra ju-ger le mon-de et les hu-mains le mon-de et les hu-mains,__
+mains, ju-ger le mon-de et les hu-mains, le mon-de et les hu-mains, ju-ger ju-ger le__
+mon-de et les hu-mains, ju-ger le mon-de et les hu-mains, le mon-de et les hu-mains,_
+ju-ger le mon-de et les hu-mains, mains le mon-de et les hu-mains, hu-mains,_
+et les hu-mains, ju-ger les hu-mains, ju-ger le mon-de et les hu-mains, ju-ger mains,_
+le mon-de et les hu-mains le mon-de et les hu-mains,_
+ju-ger le mon-de et les hu-mains et les hu-mains, Car il vien-dra ju-ger le mon-de et__
+les hu-mains, car il vien-dra ju-ger le mon-de, de et les hu-mains et,_
+l'é-qui-té ren-dra ses dé-crets sou-ve-rains ses dé-crets sou-ve-rains sou-ve-rains, et_
+l'é-qui-té ren-dra ses dé-crets sou-ve-rains, ses dé-crets sou-ve-rains ses dé-crets_
+sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets dé-crets sou-ve-rains_
+
+[Basse]
+# Basse
+Vous peu-ples, rois et po-ten-tats, mor-tels qui couv-rez la ter-re en-tiè-re,___
+Dans tous les lieux, dans tous les cli-mats, a-do-rez le Dieu,__
+la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu bon et puis-sant,___
+a-do-rez a-do-rez tous Dieu a-do-rez Dieu, le mon-de, la na-tu-re, at-tes-tent Dieu bon et puis-sant,____
+at-tes-tent le Dieu tout puis-sant, puis-sant et grand, at-tes-tent le Dieu tout puis-sant, le Dieu tout puis-sant,___
+peu-ples et rois et po-ten-tats mor-tels qui couv-rez la ter-re en-tiè-re, a-do-rez le Dieu puis-sant, le Dieu de lu-miè-re,____
+lu-miè-re, a-do-rez tous a-do-rez tous le Dieu puis-sant, qui cré-a cré-a la lu-miè-re,___
+A-do-rez le Dieu puis-sant, A-do-rez le Dieu puis-sant,__
+le Dieu puis-sant, le Dieu puis-sant qui cré-a la lu-miè-re, qui cré-a la lu-miè-re.___
+Car il vien-dra ju-ger le mon-de et les hu-mains,__
+les hu-mains, le mon-de et les hu-mains, mon-de et les hu-mains, ju-ger le mon-de et___
+les hu-mains, ju-ger le mon-de ju-ger le mon-de et les hu-mains._
+mon-de et les hu-mains, Car il vien-dra ju-ger le mon-de et les hu-mains, et les hu-mains et,__
+les hu-mains et les hu-mains, mains, ju-ger le mon-de et les hu-mains, il vien-dra__
+ju-ger le mon-de et les hu-mains et les hu-mains,_
+hu-mains, ju-ger le mon-de et les hu-mains, mains et les hu-mains,_
+les hu-mains et, l'é-qui-té ren-dra ses dé-crets sou-ve-rains ses_
+dé-crets sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains, ses dé-crets sou-ve-rains ses dé-crets ses dé-crets___
+sou-ve-rains, ren-dra ses dé-crets sou-ve-rains ren-dra ses dé-crets sou-ve-rains,__
+Que tout ce qui res-pi-re en l'u-ni-vers, que tout ce qui res-pi-re en l'u-ni-vers,__
+pour lou-er le Sei-gneur, s'u-nis-se à nos con-certs,_
+

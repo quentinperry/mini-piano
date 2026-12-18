@@ -1,0 +1,74 @@
+# Mendelssohn, Symphonie n°2 « Lobgesang » op. 52 — Dans ma douleur profonde
+# Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
+# Une syllabe par note ; « _ » = la syllabe tient une note de plus.
+#
+# Correspondance des pistes (noms MIDI → voix) :
+#   [Tin whistle en Si - Sop 1] = Soprano solo — piste « Tin whistle en Si♭, Sop 1 » (240 notes)
+#   [Flûte à bec Ténor - Sop 2] = Soprano II — piste « Flûte à bec Ténor, Sop 2 » (197 notes)
+#   [Daegeum - Treble 1] = Soprano I (chœur) — piste « Daegeum, Treble 1 » (86 notes)
+#   [Clarinette - Alto 1] = Alto — piste « Clarinette, Alto 1 » (88 notes)
+#   [Cor - Tenor 1] = Ténor — piste « Cor, Tenor 1 » (152 notes)
+#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (148 notes)
+#
+# NOTE : l'alignement des « _ » est une approximation automatique
+# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
+# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+
+[Tin whistle en Si - Sop 1]
+# Soprano solo
+Dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur__________________
+et le mai-tre du mon-de, ex-au-ça le pé-cheur.__________________
+Dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,___________________________
+j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de, ex-au-ça le pé-cheur.__________________________
+Heu-reux qui se con-fie, aux mains du Sei-gneur!_______________
+qui se con-fie aux mains du Sei-gneur!____________
+ex-au-ça le pé-cheur. Heu-reux qui se con-fie, aux mains du Sei-gneur!_______________________
+
+[Flûte à bec Ténor - Sop 2]
+# Soprano II
+ma dou-leur pro-fon-de, j'in-vo-quis le Sei-gneur,______________________________________
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_____________________________________
+aux mains du Sei-gneur dans ma dou-leur pro-fon-de,_____________________________________
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur._____________________________________
+
+[Daegeum - Treble 1]
+# Soprano I (chœur)
+Heu-reux qui se con-fie, aux mains du Sei-gneur!_
+j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de, ex-au-ça le pé-cheur,__
+ex-au-ça le pé-cheur, ex-au-ça le pé-cheur.__
+Heu-reux qui se con-fie,
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_
+aux mains du Sei-gneur, aux mains du Sei-gneur, aux mains du_
+
+[Clarinette - Alto 1]
+# Alto
+Heu-reux qui se con-fie, aux mains du Sei-gneur!__
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de,__
+ex-au-ça le pé-cheur, ex-au-ça ex-au-ça le pé-cheur.__
+Heu-reux qui se con-fie,
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_
+et le mai-tre du mon-de, ex-au-ça le pé-cheur. Heu-reux qui se_
+
+[Cor - Tenor 1]
+# Ténor
+Heu-reux qui se con-fie,____
+dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,____________
+j'in-vo-quai le Sei-gneur dans ma dou-leur pro-fon-de,________
+j'in-vo-quai le Sei-gneur, et le cré-a-teur,_______
+le mai-tre du mon-de du mon-de, ex-au-ça le pé-cheur,_________
+qui se con-fie, qui se con-fie, aux mains du Sei-gneur!_______
+aux mains du Sei-gneur! Heu-reux,____
+Heu-reux qui se con-fie aux mains du Sei-gneur.______
+
+[Basson - Bass 1]
+# Basse
+Heu-reux qui se con-fie aux mains du Sei-gneur!____
+Heu-reux qui se con-fie,__
+se con-fie, aux mains du Sei-gneur. Dans ma dou-leur pro-fon-de,_____
+dans ma dou-leur j'in-vo-quai le Sei-gneur dans ma dou-leur pro-fon-de,______
+j'in-vo-quai le Sei-gneur, et le cré-a-teur,___
+le mai-tre du mon-de du mon-de, ex-au-ça le pé-cheur,____
+ex-au-ça le pé-cheur. Heu-reux qui se con-fie,___
+qui se con-fie, qui se con-fie, aux mains du Sei-gneur!____
+Heu-reux qui se con-fie, aux mains aux mains du Sei-gneur.____
+

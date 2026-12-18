@@ -1,0 +1,59 @@
+# Mendelssohn, Symphonie n°2 « Lobgesang » op. 52 — Vous dans la peine amère qui l'invoquez comme un père
+# Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
+# Une syllabe par note ; « _ » = la syllabe tient une note de plus.
+#
+# Correspondance des pistes (noms MIDI → voix) :
+#   [Saxophone Baryton - Staff-1] = Ténor solo — piste « Saxophone Baryton, Staff-1 » (30 notes)
+#   [Daegeum - Treble 1] = Soprano — piste « Daegeum, Treble 1 » (138 notes)
+#   [Clarinette - Alto 1] = Alto — piste « Clarinette, Alto 1 » (125 notes)
+#   [Cor - Tenor 1] = Ténor — piste « Cor, Tenor 1 » (140 notes)
+#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (131 notes)
+#
+# NOTE : l'alignement des « _ » est une approximation automatique
+# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
+# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+
+[Saxophone Baryton - Staff-1]
+# Ténor solo
+Vous dans la pei-ne a-mè-re, qui l'in-vo-quez com-me un pè-re,_____________
+
+[Daegeum - Treble 1]
+# Soprano
+Vous dans la pei-ne a-mè-re, qui l'in-vo-quez com-me un pè-re,____
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,____
+louez Dieu, louez Dieu, Dieu tout puis-sant!__
+Dans no-tre pei-ne a-me-re.__
+Il comp-te-ra les maux, il comp-te-ra les maux que vous au-rez souf-ferts,____
+que vous au-rez souf-ferts, les maux que vous au-rez souf-ferts,___
+vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,___
+Il vous don-na son sang, pri-ez, pri-ez, Dieu bien-fai-sant, Dieu bien-fai-sant.___
+
+[Clarinette - Alto 1]
+# Alto
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,_______
+louez Dieu, louez Dieu, Dieu tout puis-sant!____
+Dans no-tre pei-ne a-me-re.____
+Il comp-te-ra les maux que vous au-rez souf-ferts,_____
+il comp-te-ra les maux que vous au-rez souf-ferts, que vous au-rez souf-ferts,_______
+Vous tous pri-ez, pri-ez le Dieu bien-fai-sant,____
+Il vous don-na son sang, pri-ez, Dieu bien-fai-sant, Dieu bien-fai-sant.______
+
+[Cor - Tenor 1]
+# Ténor
+pri-ez le Dieu puis-sant, pri-ez le Dieu bien-fai-sant,_________
+louez Dieu, louez Dieu, Dieu tout puis-sant!______
+Il comp-te-ra les maux que vous au-rez souf-ferts, que vous au-rez souf-ferts,___________
+que vous au-rez souf-ferts, les maux souf-ferts,______
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant, pri-ez Dieu,___________
+pri-ez le Dieu bien-fai-sant, pri-ez, pri-ez, Dieu bien-fai-sant, Dieu bien-fai-sant.___________
+
+[Basson - Bass 1]
+# Basse
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,_____
+louez Dieu, louez Dieu, Dieu tout puis-sant!___
+In-vo-quez-le tous, com-me un pè-re, com-me un pè-re,_____
+Il comp-te-ra les maux que vous au-rez souf-ferts,____
+maux que vous au-rez souf-ferts, que vous au-rez souf-ferts, tous les maux,_____
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,____
+pri-ez le Dieu bien-fai-sant, pri-ez, pri-ez, Dieu bien-fai-sant, Dieu bien-fai-sant._____
+

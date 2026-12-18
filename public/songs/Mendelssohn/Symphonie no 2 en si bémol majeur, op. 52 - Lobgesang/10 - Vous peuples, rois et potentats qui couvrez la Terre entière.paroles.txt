@@ -2,17 +2,17 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Daegeum - Treble 1] = Soprano — piste « Daegeum, Treble 1 » (416 notes)
-#   [Clarinette - Alto 1] = Alto — piste « Clarinette, Alto 1 » (451 notes)
-#   [Cor - Tenor 1] = Ténor — piste « Cor, Tenor 1 » (479 notes)
-#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (467 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano] — Soprano — 416 notes
+#   [Alto] — Alto — 451 notes
+#   [Ténor] — Ténor — 479 notes
+#   [Basse] — Basse — 467 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Daegeum - Treble 1]
+[Soprano]
 # Soprano
 la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu bon et puis-sant,__
 la ter-re, l'im-men-se o-cé-an at-tes-tent le Dieu bon et puis-sant, bon et puis-sant,__
@@ -36,7 +36,7 @@ dé-crets sou-ve-rains, ses dé-crets sou-ve-rains, et l'é-qui-té ren-dra ses 
 sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains, ren-dra ses dé-crets sou-ve-rains,_
 Que tout ce qui res-pi-re en l'u-ni-vers, pour lou-er le Sei-gneur, s'u-nis-se à nos con-certs,_
 
-[Clarinette - Alto 1]
+[Alto]
 # Alto
 de la lu-miè-re, les vas-tes cieux, l'im-men-se o-cé-an, at-tes-tent le Dieu bon et puis-sant,_
 Dieu bon et puis-sant la ter-re, l'im-men-se o-cé-an, at-tes-tent le Dieu, bon et puis-sant,
@@ -63,7 +63,7 @@ et l'é-qui-té, et l'é-qui-té ren-dra ses dé-crets sou-ve-rains ses dé-cret
 et l'é-qui-té ren-dra ses dé-crets sou-ve-rains ren-dra ses dé-crets sou-ve-rains,
 Que tout ce qui res-pi-re en l'u-ni-vers, pour lou-er le Sei-gneur, s'u-nis-se à nos con-certs,
 
-[Cor - Tenor 1]
+[Ténor]
 # Ténor
 Dans tous les lieux, dans tous les cli-mats, a-do-rez le Dieu bon et puis-sant__
 les vas-tes cieux, l'im-men-se o-cé-an, at-tes-tent le Dieu bon, le Dieu puis-sant,__
@@ -89,7 +89,7 @@ l'é-qui-té ren-dra ses dé-crets sou-ve-rains ses dé-crets sou-ve-rains sou-v
 l'é-qui-té ren-dra ses dé-crets sou-ve-rains, ses dé-crets sou-ve-rains ses dé-crets_
 sou-ve-rains, et l'é-qui-té ren-dra ses dé-crets dé-crets sou-ve-rains_
 
-[Basson - Bass 1]
+[Basse]
 # Basse
 Vous peu-ples, rois et po-ten-tats, mor-tels qui couv-rez la ter-re en-tiè-re,___
 Dans tous les lieux, dans tous les cli-mats, a-do-rez le Dieu,__

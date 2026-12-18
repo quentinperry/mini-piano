@@ -2,14 +2,14 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Saxophone Baryton - Soloist] = Ténor solo — piste « Saxophone Baryton, Soloist » (229 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Ténor solo] — Ténor solo — 229 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Saxophone Baryton - Soloist]
+[Ténor solo]
 # Ténor solo
 Par-lez tous, vous dont il es-su-ya les pleurs,___
 dont il a-dou-cit les mal-heurs, de vos cha-grins,____

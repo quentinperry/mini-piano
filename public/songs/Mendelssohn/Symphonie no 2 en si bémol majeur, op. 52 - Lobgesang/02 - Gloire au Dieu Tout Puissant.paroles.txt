@@ -2,20 +2,20 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Baritone Sax - Staff-1] = Soprano solo — piste « Baritone Sax, Staff-1 » (202 notes)
-#   [Daegeum - Treble 1] = Soprano I — piste « Daegeum, Treble 1 » (452 notes)
-#   [Ondes Martenot - Treble 2] = Soprano II — piste « Ondes Martenot, Treble 2 » (452 notes)
-#   [Clarinette - Alto 1] = Alto I — piste « Clarinette, Alto 1 » (424 notes)
-#   [Saxophone Alto - Alto 2] = Alto II — piste « Saxophone Alto, Alto 2 » (425 notes)
-#   [Cor - Tenor 1] = Ténor — piste « Cor, Tenor 1 » (389 notes)
-#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (371 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano solo] — Soprano solo — 202 notes
+#   [Soprano I] — Soprano I (chœur 1) — 452 notes
+#   [Soprano II] — Soprano II (chœur 2) — 452 notes
+#   [Alto I] — Alto I (chœur 1) — 424 notes
+#   [Alto II] — Alto II (chœur 2) — 425 notes
+#   [Ténor] — Ténor — 389 notes
+#   [Basse] — Basse — 371 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Baritone Sax - Staff-1]
+[Soprano solo]
 # Soprano solo
 Of-frons à Dieu, nos hom-ma-ges, et pro-ster-nons nous, en voy-ant ses ou-vra-ges,________
 Et que nos cœurs se sou-vien-nent de tous ses bien-faits, de tous ses bien-faits, et que son________
@@ -26,8 +26,8 @@ et pro-ster-nons nous et pro-ster-nons nous, en voy-ant en voy-ant_____
 ses ou-vra-ges, en voy-ant ses ou-vra-ges, et pro-cla-mons tous ses bien-faits!_______
 Au Sei-gneur hon-neur, au Sei-gneur hon-neur et gloi-re,____
 
-[Daegeum - Treble 1]
-# Soprano I
+[Soprano I]
+# Soprano I (chœur 1)
 Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
 sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
@@ -54,8 +54,8 @@ Et que nos cœurs se sou-vien-nent.
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!
 
-[Ondes Martenot - Treble 2]
-# Soprano II
+[Soprano II]
+# Soprano II (chœur 2)
 Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
 sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
@@ -82,8 +82,8 @@ Et que nos cœurs se sou-vien-nent.
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!
 
-[Clarinette - Alto 1]
-# Alto I
+[Alto I]
+# Alto I (chœur 1)
 Gloi-re gloi-re gloi-re au Dieu tout puis-sant,__
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur____
 sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!___
@@ -107,8 +107,8 @@ Et que nos cœurs se sou-vien-nent._
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!_
 
-[Saxophone Alto - Alto 2]
-# Alto II
+[Alto II]
+# Alto II (chœur 2)
 Gloi-re gloi-re gloi-re au Dieu tout puis-sant,__
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur____
 sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!___
@@ -132,7 +132,7 @@ Et que nos cœurs se sou-vien-nent._
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!_
 
-[Cor - Tenor 1]
+[Ténor]
 # Ténor
 Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
@@ -153,7 +153,7 @@ au Sei-gneur, au Sei-gneur, au Sei-gneur hon-neur, au Sei-gneur,_
 Que tout ce qui res-pi-re et vit sur ter-re,_
 à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur_
 
-[Basson - Bass 1]
+[Basse]
 # Basse
 Gloi-re gloi-re au Dieu tout puis-sant,_
 Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__

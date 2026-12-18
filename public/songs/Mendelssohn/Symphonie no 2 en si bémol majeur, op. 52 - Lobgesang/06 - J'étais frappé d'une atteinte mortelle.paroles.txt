@@ -2,19 +2,19 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Tin whistle en Si - Sop 1] = Soprano — piste « Tin whistle en Si♭, Sop 1 » (8 notes)
-#   [Saxophone Baryton - Tenor solo] = Ténor solo — piste « Saxophone Baryton, Tenor solo » (284 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano] — Soprano (bref) — 8 notes
+#   [Ténor solo] — Ténor solo — 284 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Tin whistle en Si - Sop 1]
-# Soprano
+[Soprano]
+# Soprano (bref)
 Le jour é-tin-cel-le,__
 
-[Saxophone Baryton - Tenor solo]
+[Ténor solo]
 # Ténor solo
 J'é-tais frap-pé d'u-ne at-tein-te mor-tel-le,__
 l'en-fer m'ou-vrait les por-tes du tré-pas, m'ou-vrait les por-tes du tré-pas.__

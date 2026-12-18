@@ -2,27 +2,27 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Tin whistle en Si - Sop 1] = Soprano (brief) — piste « Tin whistle en Si♭, Sop 1 » (9 notes)
-#   [Saxophone Baryton - Tenor solo] = Ténor solo (brief) — piste « Saxophone Baryton, Tenor solo » (24 notes)
-#   [Daegeum - Treble 1] = Soprano — piste « Daegeum, Treble 1 » (388 notes)
-#   [Clarinette - Alto 1] = Alto — piste « Clarinette, Alto 1 » (436 notes)
-#   [Cor - Tenor 1] = Ténor — piste « Cor, Tenor 1 » (400 notes)
-#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (398 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano solo] — Soprano solo (bref) — 9 notes
+#   [Ténor solo] — Ténor solo (bref) — 24 notes
+#   [Soprano] — Soprano — 388 notes
+#   [Alto] — Alto — 436 notes
+#   [Ténor] — Ténor — 400 notes
+#   [Basse] — Basse — 398 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Tin whistle en Si - Sop 1]
-# Soprano (brief)
+[Soprano solo]
+# Soprano solo (bref)
 Le jour é-tin-cel-le,___
 
-[Saxophone Baryton - Tenor solo]
-# Ténor solo (brief)
+[Ténor solo]
+# Ténor solo (bref)
 Le jour é-tin-cel-le, la nuit a fui.______________
 
-[Daegeum - Treble 1]
+[Soprano]
 # Soprano
 Le jour e-tin-cel-le, la nuit_____
 a fui, Le jour e-tin-cel-le, la nuit a fui, la nuit, la nuit a fui.__________
@@ -43,7 +43,7 @@ le jour à nos yeux é-tin-cel-le,____
 la nuit suit l'an-ge re-bel-le,____
 le jour é-tin-cel-le, le jour é-tin-cel-le.______
 
-[Clarinette - Alto 1]
+[Alto]
 # Alto
 Le jour e-tin-cel-le, la nuit a fui, Le jour e-tin-cel-le, la nuit la nuit a fui, la nuit, la nuit a fui._________
 Grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, oui tout à toi, tout à toi, nous vi-vrons dans ta foi,_________
@@ -64,7 +64,7 @@ nous vi-vrons dans ta foi, dans ta foi,__
 le jour à nos yeux é-tin-cel-le, la nuit suit l'an-ge re-bel-le,_____
 le jour é-tin-cel-le, le jour é-tin-cel-le.___
 
-[Cor - Tenor 1]
+[Ténor]
 # Ténor
 Le, a fui, le jour e-tin-cel-le, e-tin-cel-le le la nuit a fui, la nuit, la nuit a fui._____
 Grand Dieu, tout à toi, tout à toi nous vi-vrons dans ta foi,___
@@ -84,7 +84,7 @@ foi, dans ta foi, nous vi-vrons dans ta foi dans ta foi, nous vi-vrons dans ta f
 le jour à nos yeux é-tin-cel-le, la nuit suit l'an-ge re-bel-le, le jour é-tin-cel-le, le jour,____
 é-tin-cel-le, é-tin-cel-le._
 
-[Basson - Bass 1]
+[Basse]
 # Basse
 Le jour e-tin-cel-le, la nuit a fui, le jour e-tin-cel-le, la nuit a fui, le jour, le jour le jour e-tin-cel-le, la nuit, la nuit a fui._____
 Grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, é-clai-re nous de ta vi-ve lu-miè-re, et tout à toi nous vi-vrons, dans ta foi,_____

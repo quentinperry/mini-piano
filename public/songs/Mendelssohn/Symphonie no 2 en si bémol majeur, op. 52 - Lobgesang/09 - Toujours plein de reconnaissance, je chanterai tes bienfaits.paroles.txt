@@ -2,15 +2,15 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Tin whistle en Si - Sop 1] = Soprano solo — piste « Tin whistle en Si♭, Sop 1 » (230 notes)
-#   [Saxophone Baryton - Tenor solo] = Ténor solo — piste « Saxophone Baryton, Tenor solo » (278 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano solo] — Soprano solo — 230 notes
+#   [Ténor solo] — Ténor solo — 278 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Tin whistle en Si - Sop 1]
+[Soprano solo]
 # Soprano solo
 nuit som-bre et pro-fon-de, en-tou-ré pour-sui-vi, pour-sui-vi de mes en-ne-mis.________________________
 De mes en-ne-mis, de mes en-ne-mis, pour-sui-vi de mes en-ne-mis._____________________
@@ -20,7 +20,7 @@ Oui, tou-jours plein de re-connais-sance, je chan-te-rai tes bien-faits, tou-jou
 je chan-te-rai tes bien-faits, je chan-te-rai tes bien-faits._______________
 Je chan-te-rai je di-rai tes bien-faits.___________
 
-[Saxophone Baryton - Tenor solo]
+[Ténor solo]
 # Ténor solo
 tou-jours plein de re-connais-sance, je chan-te-rai tes bien-faits,__
 tou-jours plein de re-connais-san-ce, je di-rai tes bien-faits,__

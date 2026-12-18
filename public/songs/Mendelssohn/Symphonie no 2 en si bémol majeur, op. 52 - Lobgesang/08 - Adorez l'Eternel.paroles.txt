@@ -2,19 +2,19 @@
 # Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
 # Une syllabe par note ; « _ » = la syllabe tient une note de plus.
 #
-# Correspondance des pistes (noms MIDI → voix) :
-#   [Daegeum - Treble 1] = Soprano I — piste « Daegeum, Treble 1 » (103 notes)
-#   [Tin whistle en Si - Staff-1] = Soprano II — piste « Tin whistle en Si♭, Staff-1 » (106 notes)
-#   [Clarinette - Alto 1] = Alto — piste « Clarinette, Alto 1 » (115 notes)
-#   [Cor - Tenor 1] = Ténor I — piste « Cor, Tenor 1 » (111 notes)
-#   [Trombone - Staff-2] = Ténor II — piste « Trombone, Staff-2 » (110 notes)
-#   [Basson - Bass 1] = Basse — piste « Basson, Bass 1 » (110 notes)
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano I] — Soprano I — 103 notes
+#   [Soprano II] — Soprano II — 106 notes
+#   [Alto] — Alto — 115 notes
+#   [Ténor I] — Ténor I — 111 notes
+#   [Ténor II] — Ténor II — 110 notes
+#   [Basse] — Basse — 110 notes
 #
 # NOTE : l'alignement des « _ » est une approximation automatique
 # (répartition proportionnelle en fin de ligne). À affiner à l'oreille
 # dans l'app : les avertissements « notes sans syllabe » guident la correction.
 
-[Daegeum - Treble 1]
+[Soprano I]
 # Soprano I
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,__
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.__
@@ -25,7 +25,7 @@ Fils ré-demp-teur, qui d'un des-tin fu-nes-te
 A-dou-cit la ri-gueur, a-dou-cit la ri-gueur_
 a-vec
 
-[Tin whistle en Si - Staff-1]
+[Soprano II]
 # Soprano II
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
@@ -36,7 +36,7 @@ Fils ré-demp-teur, qui d'un des-tin fu-nes-te
 A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
 a-vec re-con-nais-san-ce, lou-ons
 
-[Clarinette - Alto 1]
+[Alto]
 # Alto
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
@@ -47,7 +47,7 @@ Fils ré-demp-teur, qui d'un des-tin fu-nes-te
 A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
 a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce._
 
-[Cor - Tenor 1]
+[Ténor I]
 # Ténor I
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
@@ -58,7 +58,7 @@ Fils ré-demp-teur, qui d'un des-tin fu-nes-te
 A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
 a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
 
-[Trombone - Staff-2]
+[Ténor II]
 # Ténor II
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
@@ -69,7 +69,7 @@ Fils ré-demp-teur, qui d'un des-tin fu-nes-te
 A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
 a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
 
-[Basson - Bass 1]
+[Basse]
 # Basse
 A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
 Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._

@@ -1,0 +1,104 @@
+# Mendelssohn, Symphonie n°2 « Lobgesang » op. 52 — Le jour étincelle
+# Paroles françaises (trad. Jules Forest) alignées sur les notes du MIDI.
+# Une syllabe par note ; « _ » = la syllabe tient une note de plus.
+#
+# Pistes vocales (noms SATB) et nombre de notes :
+#   [Soprano solo] — Soprano solo (bref) — 9 notes
+#   [Ténor solo] — Ténor solo (bref) — 24 notes
+#   [Soprano] — Soprano — 388 notes
+#   [Alto] — Alto — 436 notes
+#   [Ténor] — Ténor — 400 notes
+#   [Basse] — Basse — 398 notes
+#
+# NOTE : l'alignement des « _ » est une approximation automatique
+# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
+# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+
+[Soprano solo]
+# Soprano solo (bref)
+Le jour é-tin-cel-le,___
+
+[Ténor solo]
+# Ténor solo (bref)
+Le jour é-tin-cel-le, la nuit a fui.______________
+
+[Soprano]
+# Soprano
+Le jour e-tin-cel-le, la nuit_____
+a fui, Le jour e-tin-cel-le, la nuit a fui, la nuit, la nuit a fui.__________
+Grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, oui tout à toi, nous vi-vrons dans ta foi,____________
+nous vi-vrons nous vi-vrons dans ta foi, é-clai-re nous de ta lu-miè-re, et nous vi-vrons dans ta foi,_____________
+grand Dieu tout à toi, grand Dieu tout à toi, nous vi-vrons dans ta foi,_________
+tout à toi, nous vi-vrons, tout à toi, nous vi-vrons dans ta foi,________
+grand Dieu, nous vi-vrons nous vi-vrons dans ta foi, nous vi-vrons dans ta foi,_________
+nous vi-vrons, tout à toi, nous vi-vrons dans ta foi, grand Dieu,_______
+Dieu, qui re-çus no-tre ar-den-te pri-è-re.______
+é-clai-re nous de ta vi-ve lu-miè-re, grand Dieu,______
+toi qui re-çus no-tre ar-den-te pri-è-re, grand Dieu, nous vi-vrons,________
+dans ta foi, dans ta foi, é-clai-re nous de ta lu-miè-re,_______
+nous vi-vrons dans ta foi, nous vi-vrons dans ta foi, grand Dieu,_______
+nous vi-vrons nous vi-vrons dans ta foi dans ta foi,______
+nous vi-vrons dans ta foi, dans ta foi,____
+le jour à nos yeux é-tin-cel-le,____
+la nuit suit l'an-ge re-bel-le,____
+le jour é-tin-cel-le, le jour é-tin-cel-le.______
+
+[Alto]
+# Alto
+Le jour e-tin-cel-le, la nuit a fui, Le jour e-tin-cel-le, la nuit la nuit a fui, la nuit, la nuit a fui._________
+Grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, oui tout à toi, tout à toi, nous vi-vrons dans ta foi,_________
+nous vi-vrons nous vi-vrons dans ta foi, é-clai-re nous de ta lu-miè-re, et nous vi-vrons dans ta foi,________
+grand Dieu tout à toi, grand Dieu tout à toi, grand Dieu tout à toi, nous vi-vrons dans ta foi,_______
+tout à toi, nous vi-vrons, nous vi-vrons dans ta foi, tout à toi, tout à toi, nous vi-vrons dans ta foi,________
+grand Dieu, nous vi-vrons dans ta foi, dans ta foi, tout à toi, nous vi-vrons,______
+nous vi-vrons dans ta foi, grand Dieu, nous vi-vrons, dans ta foi,_____
+nous vi-vrons, nous vi-vrons dans ta foi, nous vi-vrons, nous vi-vrons dans ta foi,______
+grand Dieu, nous vi-vrons nous vi-vrons dans ta foi, grand Dieu, qui re-çus no-tre ar-den-te pri-è-re.________
+é-clai-re nous de la vi-ve lu-miè-re, é-clai-re nous,_____
+toi qui re-çus no-tre ar-den-te pri-è-re tout à toi, nous vi-vrons, nous vi-vrons, grand Dieu, nous vi-vrons,________
+dans ta foi, dans ta foi, é-clai-re nous de ta lu-miè-re,____
+nous vi-vrons dans ta foi, nous vi-vrons dans ta foi,___
+nous vi-vrons, nous vi-vrons, nous vi-vrons dans ta foi, grand Dieu,____
+nous vi-vrons dans ta foi, nous vi-vrons nous vi-vrons dans ta foi,____
+nous vi-vrons dans ta foi, dans ta foi,__
+le jour à nos yeux é-tin-cel-le, la nuit suit l'an-ge re-bel-le,_____
+le jour é-tin-cel-le, le jour é-tin-cel-le.___
+
+[Ténor]
+# Ténor
+Le, a fui, le jour e-tin-cel-le, e-tin-cel-le le la nuit a fui, la nuit, la nuit a fui._____
+Grand Dieu, tout à toi, tout à toi nous vi-vrons dans ta foi,___
+nous vi-vrons nous vi-vrons dans ta foi, é-clai-re nous de ta lu-miè-re, et nous vi-vrons dans ta foi,_____
+grand Dieu tout à toi, grand Dieu tout à toi, nous vi-vrons dans ta foi, tout à toi,____
+nous vi-vrons, nous vi-vrons dans ta foi, tout à toi, nous vi-vrons nous vi-vrons, nous vi-vrons dans ta foi,_____
+nous vi-vrons dans ta foi, nous vi-vrons dans ta foi, dans ta foi, grand Dieu,____
+tout à toi, grand Dieu, grand Dieu, nous vi-vrons, dans ta foi,___
+nous vi-vrons nous vi-vrons dans ta foi, grand Dieu, nous vi-vrons, dans ta foi, nous vi-vrons,____
+nous vi-vrons, nous vi-vrons dans ta foi, nous vi-vrons dans ta foi, nous vi-vrons nous vi-vrons dans ta foi dans ta foi,______
+nous vi-vrons nous vi-vrons dans ta foi, oui nous vi-vrons dans ta foi, grand Dieu nous vi-vrons dans ta foi, grand Dieu,______
+Dieu, qui re-çus no-tre ar-den-te pri-è-re.__
+é-clai-re nous de la vi-ve lu-miè-re, é-clai-re nous, nous vi-vrons,___
+grand Dieu, grand Dieu, dans ta foi, dans ta foi, é-clai-re nous de ta lu-miè-re,___
+nous vi-vrons nous vi-vrons dans ta foi, Dieu, dans ta foi, grand Dieu, nous vi-vrons dans ta foi,____
+foi, dans ta foi, nous vi-vrons dans ta foi dans ta foi, nous vi-vrons dans ta foi, dans ta foi,____
+le jour à nos yeux é-tin-cel-le, la nuit suit l'an-ge re-bel-le, le jour é-tin-cel-le, le jour,____
+é-tin-cel-le, é-tin-cel-le._
+
+[Basse]
+# Basse
+Le jour e-tin-cel-le, la nuit a fui, le jour e-tin-cel-le, la nuit a fui, le jour, le jour le jour e-tin-cel-le, la nuit, la nuit a fui._____
+Grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, é-clai-re nous de ta vi-ve lu-miè-re, et tout à toi nous vi-vrons, dans ta foi,_____
+nous vi-vrons nous vi-vrons dans ta foi, é-clai-re nous de ta lu-miè-re, et nous vi-vrons dans ta foi,____
+grand Dieu tout à toi, grand Dieu tout à toi, nous vi-vrons dans ta foi,___
+tout à toi, nous vi-vrons nous vi-vrons dans ta foi, grand Dieu nous vi-vrons, nous vi-vrons, dans ta foi, nous vi-vrons dans ta foi, nous, vi-vrons nous vi-vrons dans ta foi, tout à toi,______
+nous vi-vrons nous vi-vrons dans ta foi, grand Dieu, nous vi-vrons dans ta foi, nous vi-vrons,___
+nous vi-vrons, dans ta foi, nous vi-vrons, nous vi-vrons dans ta foi, tout à toi,__
+nous vi-vrons dans ta foi, nous vi-vrons, dans ta foi, nous vi-vrons dans ta foi,__
+grand Dieu, nous vi-vrons nous vi-vrons dans ta foi, grand Dieu, qui re-çus no-tre ar-den-te pri-è-re, é-clai-re nous de la vi-ve lu-miè-re, é-clai-re nous,____
+toi qui re-çus no-tre ar-den-te pri-è-re, grand Dieu, nous vi-vrons, dans ta foi,__
+grand Dieu, nous vi-vrons, foi, dans ta foi, é-clai-re nous de ta lu-miè-re,__
+grand Dieu, nous vi-vrons nous vi-vrons dans ta foi, nous vi-vrons,_
+dans ta foi, nous vi-vrons dans ta foi dans ta foi, nous vi-vrons dans ta foi, dans ta foi,__
+le jour à nos yeux é-tin-cel-le, la nuit suit l'an-ge re-bel-le, le jour é-tin-cel-le, le jour,___
+é-tin-cel-le, é-tin-cel-le._
+

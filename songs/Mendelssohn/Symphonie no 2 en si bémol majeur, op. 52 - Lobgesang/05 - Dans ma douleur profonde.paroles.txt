@@ -10,65 +10,65 @@
 #   [Ténor] — Ténor — 152 notes
 #   [Basse] — Basse — 148 notes
 #
-# NOTE : l'alignement des « _ » est une approximation automatique
-# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
-# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+# Alignement syllabes↔notes par programme (DP conscient des silences).
+# « _ » = la syllabe tient une note de plus ; « ~ » = élision (2 syllabes/note).
+# ⚠️ Correspondance texte/pistes incertaine (chœur = sous-ensemble, solos très mélismatiques) : à vérifier sur la partition.
 
 [Soprano solo]
 # Soprano solo (air)
-Dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur__________________
-et le mai-tre du mon-de, ex-au-ça le pé-cheur.__________________
-Dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,___________________________
-j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de, ex-au-ça le pé-cheur.__________________________
-Heu-reux qui se con-fie, aux mains du Sei-gneur!_______________
-qui se con-fie aux mains du Sei-gneur!____________
-ex-au-ça le pé-cheur. Heu-reux qui se con-fie, aux mains du Sei-gneur!_______________________
+Dans ma dou-leur_________ pro-fon-de,_________ j'in-vo-quai__________ le Sei-gneur__
+et le mai-tre_ du mon-de, ex-au-ça le pé-cheur.___
+Dans ma dou-leur___ pro-fon-de, j'in-vo-quai_ le Sei-gneur,____ j'in-vo-quai__________ le Sei-gneur,______
+j'in-vo-quai____________ le Sei-gneur,_ et le mai-tre____________ du mon-de, ex-au-ça_______ le pé-cheur.___
+Heu-reux____ qui se con-fie,______ aux mains___________ du Sei-gneur!___
+qui se con-fie___ aux mains__ du Sei-gneur!_
+ex-au-ça_____ le pé-cheur.___ Heu-reux_ qui se con-fie, aux mains______ du Sei-gneur!_
 
 [Soprano II]
 # Soprano II (écho)
-ma dou-leur pro-fon-de, j'in-vo-quis le Sei-gneur,______________________________________
-j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_____________________________________
-aux mains du Sei-gneur dans ma dou-leur pro-fon-de,_____________________________________
-j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur._____________________________________
+ma____________ dou-leur__________ pro-fon-de,__________ j'in-vo-quis__ le___________ Sei-gneur,_________
+j'in-vo-quai_ le Sei-gneur,_______________ j'in-vo-quai_______ le Sei-gneur,_______
+aux___ mains_____ du Sei-gneur______________ dans_____ ma dou-leur____ pro-fon__-de,___
+j'in-vo-quai________ le Sei-gneur,_______________ j'in-vo-quai_____ le Sei-gneur._
 
 [Soprano]
 # Soprano (chœur)
-Heu-reux qui se con-fie, aux mains du Sei-gneur!_
-j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de, ex-au-ça le pé-cheur,__
-ex-au-ça le pé-cheur, ex-au-ça le pé-cheur.__
+Heu-reux qui se con-fie, aux mains du Sei-gneur!
+j'in-vo-quai le Sei-gneur,__ et le mai-tre du mon-de, ex-au-ça le pé-cheur,
+ex-au-ça le pé-cheur, ex-au-ça le pé-cheur.
 Heu-reux qui se con-fie,
-j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_
-aux mains du Sei-gneur, aux mains du Sei-gneur, aux mains du_
+j'in-vo-quai le Sei-gneur, j'in-vo-quai_ le Sei-gneur,_ j'in-vo-quai_ le Sei-gneur,
+aux mains_ du Sei-gneur,_ aux mains du Sei-gneur, aux mains du
 
 [Alto]
 # Alto
-Heu-reux qui se con-fie, aux mains du Sei-gneur!__
-j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de,__
-ex-au-ça le pé-cheur, ex-au-ça ex-au-ça le pé-cheur.__
+Heu-reux qui se con-fie,___ aux mains du Sei-gneur!_
+j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur, et le mai-tre du mon-de,
+ex-au-ça le pé-cheur,_ ex-au-ça ex-au-ça le pé-cheur.
 Heu-reux qui se con-fie,
-j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,_
-et le mai-tre du mon-de, ex-au-ça le pé-cheur. Heu-reux qui se_
+j'in-vo-quai_ le Sei-gneur,_ j'in-vo-quai le Sei-gneur,
+et le mai-tre du mon-de, ex-au-ça le pé-cheur._ Heu-reux qui se
 
 [Ténor]
 # Ténor
-Heu-reux qui se con-fie,____
-dans ma dou-leur pro-fon-de, j'in-vo-quai le Sei-gneur, j'in-vo-quai le Sei-gneur,____________
-j'in-vo-quai le Sei-gneur dans ma dou-leur pro-fon-de,________
-j'in-vo-quai le Sei-gneur, et le cré-a-teur,_______
-le mai-tre du mon-de du mon-de, ex-au-ça le pé-cheur,_________
-qui se con-fie, qui se con-fie, aux mains du Sei-gneur!_______
-aux mains du Sei-gneur! Heu-reux,____
-Heu-reux qui se con-fie aux mains du Sei-gneur.______
+Heu-reux___ qui se con-fie,_
+dans ma dou-leur_____ pro-fon-de, j'in-vo-quai le Sei-gneur,__ j'in-vo-quai___ le Sei-gneur,__
+j'in-vo-quai le Sei-gneur_______ dans ma dou-leur pro-fon-de,
+j'in-vo-quai__ le Sei-gneur, et le cré-a-teur,_____
+le mai-tre__ du mon-de du mon-de, ex-au-ça___ le pé-cheur,____
+qui se con-fie, qui se con-fie, aux mains du Sei-gneur!____
+aux mains____ du Sei-gneur! Heu-reux,____
+Heu-reux_____ qui se con-fie aux mains_ du Sei-gneur.
 
 [Basse]
 # Basse
-Heu-reux qui se con-fie aux mains du Sei-gneur!____
-Heu-reux qui se con-fie,__
-se con-fie, aux mains du Sei-gneur. Dans ma dou-leur pro-fon-de,_____
-dans ma dou-leur j'in-vo-quai le Sei-gneur dans ma dou-leur pro-fon-de,______
-j'in-vo-quai le Sei-gneur, et le cré-a-teur,___
-le mai-tre du mon-de du mon-de, ex-au-ça le pé-cheur,____
-ex-au-ça le pé-cheur. Heu-reux qui se con-fie,___
-qui se con-fie, qui se con-fie, aux mains du Sei-gneur!____
-Heu-reux qui se con-fie, aux mains aux mains du Sei-gneur.____
+Heu-reux___ qui se con-fie__ aux mains____ du Sei-gneur!_
+Heu-reux qui se con-fie,___
+se con-fie, aux mains du Sei-gneur.___ Dans ma dou-leur__ pro-fon-de,
+dans ma dou-leur_ j'in-vo-quai__ le Sei-gneur dans ma dou-leur___ pro-fon-de,
+j'in-vo-quai__ le Sei-gneur, et le cré-a-teur,
+le mai-tre_ du mon-de du mon-de, ex-au-ça le pé-cheur,
+ex-au-ça le pé-cheur. Heu-reux_ qui se con-fie,_
+qui se con-fie,___ qui se con-fie,_ aux mains_ du Sei-gneur!_
+Heu-reux qui se con-fie, aux mains aux mains du Sei-gneur.
 

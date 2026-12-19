@@ -6,9 +6,69 @@ import { loadPiano, sampleFor } from "./piano";
 
 let ctx = null;
 let masterBus = null;
+let silentEl = null;
 
 // Les échantillons du Mini Piano sont normalisés à -20 dB RMS.
 const SAMPLE_GAIN = 3.8;
+
+// Génère un WAV d'une seconde de silence (8 kHz, 8 bits) sans fichier externe.
+function makeSilentWavUrl() {
+  const sampleRate = 8000;
+  const n = sampleRate;
+  const buf = new ArrayBuffer(44 + n);
+  const view = new DataView(buf);
+  const w = (off, s) => {
+    for (let i = 0; i < s.length; i++) view.setUint8(off + i, s.charCodeAt(i));
+  };
+  w(0, "RIFF");
+  view.setUint32(4, 36 + n, true);
+  w(8, "WAVE");
+  w(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true);
+  view.setUint32(24, sampleRate, true);
+  view.setUint32(28, sampleRate, true);
+  view.setUint16(32, 1, true);
+  view.setUint16(34, 8, true);
+  w(36, "data");
+  view.setUint32(40, n, true);
+  for (let i = 0; i < n; i++) view.setUint8(44 + i, 128);
+  return URL.createObjectURL(new Blob([buf], { type: "audio/wav" }));
+}
+
+// Contournement du mode silencieux iOS : Web Audio est coupé quand le
+// commutateur de sonnerie est en position silencieuse. La lecture d'un
+// élément média (ici une seconde de silence en boucle, quasi inaudible)
+// bascule la session audio en mode « lecture », qui ignore ce commutateur.
+// Sans effet sur les navigateurs qui ne mute pas Web Audio (Android, desktop).
+function bypassSilentSwitch() {
+  // Uniquement iOS : le commutateur de sonnerie y coupe Web Audio. Ailleurs
+  // (Android, desktop) il ne ferait qu'occuper un pipeline média pour rien.
+  const isIOS =
+    /iP(hone|ad|od)/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (!isIOS) return;
+  try {
+    if (!silentEl) {
+      silentEl = document.createElement("audio");
+      silentEl.src = makeSilentWavUrl();
+      silentEl.loop = true;
+      silentEl.preload = "auto";
+      silentEl.setAttribute("playsinline", "true");
+    }
+    // Ne relance la lecture que si l'élément est vraiment en pause :
+    // audioContext() est appelé à chaque note, et un play() répété alors
+    // que le son du téléphone (notification, appel) occupe la session
+    // audio entre en conflit avec lui — rien ne joue, comme si l'app
+    // réessayait de lancer du son en boucle.
+    if (!silentEl.paused) return;
+    const p = silentEl.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+  } catch (err) {
+    /* rien : le mode silencieux ne pourra pas être contourné */
+  }
+}
 
 function audioContext() {
   if (!ctx) {
@@ -26,6 +86,7 @@ function audioContext() {
     loadPiano(ctx);
   }
   if (ctx.state === "suspended") ctx.resume();
+  bypassSilentSwitch();
   return ctx;
 }
 

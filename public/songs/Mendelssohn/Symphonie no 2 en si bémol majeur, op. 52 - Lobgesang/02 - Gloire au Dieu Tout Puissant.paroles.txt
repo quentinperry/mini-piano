@@ -11,170 +11,170 @@
 #   [Ténor] — Ténor — 389 notes
 #   [Basse] — Basse — 371 notes
 #
-# NOTE : l'alignement des « _ » est une approximation automatique
-# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
-# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+# Alignement syllabes↔notes par programme (DP conscient des silences).
+# « _ » = la syllabe tient une note de plus ; « ~ » = élision (2 syllabes/note).
+# ⚠️ Sources incomplètes (pages 51-66 non relues) : texte et mélismes à vérifier sur la partition.
 
 [Soprano solo]
 # Soprano solo
-Of-frons à Dieu, nos hom-ma-ges, et pro-ster-nons nous, en voy-ant ses ou-vra-ges,________
-Et que nos cœurs se sou-vien-nent de tous ses bien-faits, de tous ses bien-faits, et que son________
-bien-faits, et que son nom, ne pé-ris-se ja-mais._____
-Que son saint nom, et que son saint nom, ne pé-ris-se ja-mais, ne pé-ris-se ne pé-ris-se ja-mais,__________
-non ja-mais ja-mais, et pro-cla-mons tous ses bien-faits, of-frons à Dieu, nos hom-ma-ges,________
-et pro-ster-nons nous et pro-ster-nons nous, en voy-ant en voy-ant_____
-ses ou-vra-ges, en voy-ant ses ou-vra-ges, et pro-cla-mons tous ses bien-faits!_______
-Au Sei-gneur hon-neur, au Sei-gneur hon-neur et gloi-re,____
+Of-frons_ à Dieu,__ nos hom-ma-ges,_ et pro-ster-nons_ nous, en voy-ant ses ou-vra-ges,__
+Et que nos cœurs_ se sou-vien-nent__ de tous_ ses bien-faits,____ de tous____ ses bien-faits,_ et que son
+bien-faits, et que son nom,__ ne pé-ris-se ja-mais._
+Que son saint nom,__ et que son saint nom, ne pé-ris-se ja-mais, ne pé-ris-se ne pé-ris-se ja-mais,_
+non ja-mais__ ja-mais,_ et pro-cla-mons_ tous_ ses bien-faits,_ of-frons à Dieu,__ nos___ hom-ma-ges,_
+et pro-ster-nons nous et pro-ster-nons_ nous, en voy-ant_ en voy-ant__
+ses ou-vra-ges, en voy-ant__ ses ou-vra-ges, et pro-cla-mons_ tous___ ses bien-faits!_
+Au Sei-gneur hon-neur,__ au Sei-gneur__ hon-neur et gloi-re,__
 
 [Soprano I]
 # Soprano I (chœur 1)
-Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
-Que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,___
-Que tout ce qui res-pi-re, et vit sur ter-re, et vit sur ter-re, et vit sur ter-re,__
-à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re.__
-Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,___
-c'est sa bon-té qui nous ins-pi-re, sa bon-té nous ins-pi-re, sa bon-té nous ins-pi-re,___
-gloi-re au Sei-gneur hon-neur hon-neur, gloi-re au Sei-gneur au Sei-gneur gloi-re au Sei-gneur,__
-au Sei-gneur hon-neur hon-neur hon-neur et gloi-re! au Sei-gneur hon-neur hon-neur,__
-hon-neur et gloi-re, au Sei-gneur au Sei-gneur hon-neur hon-neur,__
-Chan-tons en chœur, sa gran-deur sa ma-gni-fi-cen-ce, et sa bon-té, et sa bon-té__
-sa gran-deur sa ma-gni-fi-cen-ce, gloi-re au Sei-gneur, gloi-re au Sei-gneur,__
-cour-bons nous de-vant sa puis-san-ce._
-Chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen-ce._
-Au Sei-gneur hon-neur hon-neur, chan-tons sa gloi-re et sa ma-gni-fi-cen-ce,_
-gloi-re hon-neur hon-neur, hon-neur gloi-re hon-neur hon-neur hon-neur à sa ma-gni-fi-cen-ce, et sa puis-san-ce.__
-Au Sei-gneur, hon-neur hon-neur au Sei-gneur, gloi-re au Sei-gneur,_
-au Sei-gneur, au Sei-gneur, au Sei-gneur, au Sei-gneur hon-neur,_
-au Sei-gneur, Que tout ce qui res-pi-re et vit sur ter-re,_
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,_
-Of-frons à Dieu, nos hom-ma-ges.
+Gloi-re gloi-re gloi-re au Dieu tout puis-sant,
+Gloi-re gloi-re au Dieu_ bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur_
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,
+Que tout ce qui res-pi-re, et vit sur ter-re, et vit sur ter-re, et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re.
+Pour e-xal-ter sa gran-deur, ac-cor-dons_ no-tre ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,_
+c'est sa bon-té qui nous ins-pi-re, sa bon-té nous ins-pi-re, sa bon-té nous ins-pi-re,
+gloi-re au Sei-gneur hon-neur_ hon-neur, gloi-re au Sei-gneur au Sei-gneur gloi-re au Sei-gneur,
+au Sei-gneur hon-neur hon-neur_ hon-neur_ et gloi-re! au Sei-gneur hon-neur_ hon-neur,
+hon-neur et gloi-re, au Sei-gneur au Sei-gneur__ hon-neur_ hon-neur,__
+Chan-tons__ en chœur, sa gran-deur sa ma-gni-fi-cen-ce, et sa bon-té, et sa bon-té
+sa gran-deur sa ma-gni-fi-cen-ce, gloi-re au Sei-gneur,_ gloi-re au Sei-gneur,_
+cour-bons_ nous de-vant_ sa puis-san-ce.
+Chan-tons_ en chœur,_ sa gran-deur, sa ma-gni-fi-cen-ce.
+Au Sei-gneur hon-neur hon-neur, chan-tons_ sa gloi-re et sa ma-gni-fi-cen-ce,
+gloi-re hon-neur hon-neur, hon-neur gloi-re hon-neur hon-neur_ hon-neur___ à sa ma-gni-fi-cen-ce, et sa puis-san-ce.
+Au Sei-gneur,_ hon-neur hon-neur__ au Sei-gneur,_ gloi-re au Sei-gneur,
+au Sei-gneur, au Sei-gneur,_ au Sei-gneur, au Sei-gneur hon-neur,_
+au Sei-gneur,___ Que tout ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur_ hon-neur gloi-re au Sei-gneur,
+Of-frons à Dieu,_ nos hom-ma-ges.
 Et que nos cœurs se sou-vien-nent.
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!
 
 [Soprano II]
 # Soprano II (chœur 2)
-Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
-Que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,___
-Que tout ce qui res-pi-re, et vit sur ter-re, et vit sur ter-re, et vit sur ter-re,__
-à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re.__
-Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,___
-c'est sa bon-té qui nous ins-pi-re, sa bon-té nous ins-pi-re, sa bon-té nous ins-pi-re,___
-gloi-re au Sei-gneur hon-neur hon-neur, gloi-re au Sei-gneur au Sei-gneur gloi-re au Sei-gneur,__
-au Sei-gneur hon-neur hon-neur hon-neur et gloi-re! au Sei-gneur hon-neur hon-neur,__
-hon-neur et gloi-re, au Sei-gneur au Sei-gneur hon-neur hon-neur,__
-Chan-tons en chœur, sa gran-deur sa ma-gni-fi-cen-ce, et sa bon-té, et sa bon-té__
-sa gran-deur sa ma-gni-fi-cen-ce, gloi-re au Sei-gneur, gloi-re au Sei-gneur,__
-cour-bons nous de-vant sa puis-san-ce._
-Chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen-ce._
-Au Sei-gneur hon-neur hon-neur, chan-tons sa gloi-re et sa ma-gni-fi-cen-ce,_
-gloi-re hon-neur hon-neur, hon-neur gloi-re hon-neur hon-neur hon-neur à sa ma-gni-fi-cen-ce, et sa puis-san-ce.__
-Au Sei-gneur, hon-neur hon-neur au Sei-gneur, gloi-re au Sei-gneur,_
-au Sei-gneur, au Sei-gneur, au Sei-gneur, au Sei-gneur hon-neur,_
-au Sei-gneur, Que tout ce qui res-pi-re et vit sur ter-re,_
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,_
-Of-frons à Dieu, nos hom-ma-ges.
-Et que nos cœurs se sou-vien-nent.
+Gloi-re gloi-re gloi-re au Dieu tout puis-sant,
+Gloi-re gloi-re au Dieu_ bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur_
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,
+Que tout ce qui res-pi-re, et vit sur ter-re, et vit sur ter-re, et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re.
+Pour e-xal-ter sa gran-deur, ac-cor-dons_ no-tre ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,_
+c'est sa bon-té qui nous ins-pi-re, sa bon-té nous ins-pi-re, sa bon-té nous ins-pi-re,
+gloi-re au Sei-gneur hon-neur_ hon-neur, gloi-re au Sei-gneur au Sei-gneur gloi-re au Sei-gneur,
+au Sei-gneur hon-neur hon-neur_ hon-neur_ et gloi-re! au Sei-gneur hon-neur_ hon-neur,
+hon-neur et gloi-re, au Sei-gneur au Sei-gneur__ hon-neur_ hon-neur,__
+Chan-tons__ en chœur, sa gran-deur sa ma-gni-fi-cen-ce, et sa bon-té, et sa bon-té
+sa gran-deur sa ma-gni-fi-cen-ce, gloi-re au Sei-gneur,_ gloi-re au Sei-gneur,_
+cour-bons_ nous de-vant_ sa puis-san-ce.
+Chan-tons_ en chœur,_ sa gran-deur, sa ma-gni-fi-cen-ce.
+Au Sei-gneur hon-neur hon-neur, chan-tons_ sa gloi-re et sa ma-gni-fi-cen-ce,
+gloi-re hon-neur hon-neur, hon-neur gloi-re hon-neur hon-neur_ hon-neur___ à sa ma-gni-fi-cen-ce, et sa puis-san-ce.
+Au Sei-gneur,_ hon-neur hon-neur__ au Sei-gneur,_ gloi-re au Sei-gneur,
+au Sei-gneur, au Sei-gneur,_ au Sei-gneur, au Sei-gneur hon-neur,
+au Sei-gneur, Que tout__ ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur_ gloi-re au Sei-gneur,
+Of-frons à Dieu, nos hom-ma-ges._
+Et que nos_ cœurs se sou-vien-nent._
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!
 
 [Alto I]
 # Alto I (chœur 1)
-Gloi-re gloi-re gloi-re au Dieu tout puis-sant,__
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur____
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!___
-Que tout ce qui res-pi-re et vit sur ter-re à la lou-an-ge joigne la pri-è-re,____
-à la lou-an-ge joi-gne la pri-è-re, à la lou-an-ge joi-gne la pri-è-re.____
-Pour e-xal-ter sa gran-deur, pre-nons la ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,____
-c'est sa bon-té qui nous ins-pi-re, ac-cor-dons no-tre ly-re, hon-neur,____
-gloi-re hon-neur gloi-re au Sei-gneur, gloi-re au Sei-gneur, hon-neur hon-neur,____
-hon-neur gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur gloi-re au Sei-gneur,____
-au Sei-gneur hon-neur hon-neur! au Sei-gneur hon-neur hon-neur, au Sei-gneur hon-neur et gloi-re au Sei-gneur au Sei-gneur au Sei-gneur!______
-chan-tons en chœur sa gran-deur sa ma-gni-fi-cen-ce,___
-hon-neur hon-neur gloi-re au Sei-gneur hon-neur, cour-bons nous de-vant sa puis-san-ce.___
-Au Sei-gneur hon-neur, hon-neur et gloi-re, hon-neur et gloi-re au Sei-gneur hon-neur hon-neur,___
-chan-tons en chœur chan-tons chan-tons en chœur sa ma-gni-fi-cen-ce.__
-au Sei-gneur, hon-neur hon-neur au Sei-gneur, gloi-re au Sei-gneur,__
-au Sei-gneur, au Sei-gneur, au Sei-gneur, hon-neur,_
-au Sei-gneur, Que tout ce qui res-pi-re et vit sur ter-re,__
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,___
-Of-frons à Dieu, nos hom-ma-ges._
-Et que nos cœurs se sou-vien-nent._
+Gloi-re gloi-re gloi-re au Dieu tout_ puis-sant,
+Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit sur ter-re à la lou-an-ge joigne la pri-è-re,
+à la lou-an-ge joi-gne la pri-è-re, à la lou-an-ge joi-gne_ la pri-è-re.
+Pour e-xal-ter sa gran-deur,_ pre-nons__ la ly-re, gloi-re au Sei-gneur,____ hon-neur hon-neur,
+c'est____ sa bon-té qui nous ins-pi-re, ac-cor-dons no-tre ly-re, hon-neur,
+gloi-re hon-neur_ gloi-re au Sei-gneur, gloi-re au Sei-gneur, hon-neur___ hon-neur,
+hon-neur gloi-re hon-neur au Sei-gneur___ gloi-re au Sei-gneur,_ hon-neur____ gloi-re au Sei-gneur,__
+au Sei-gneur hon-neur hon-neur!__ au Sei-gneur_ hon-neur_ hon-neur,__ au Sei-gneur hon-neur et gloi-re au Sei-gneur au Sei-gneur au Sei-gneur!
+chan-tons en chœur_ sa gran-deur sa ma-gni-fi-cen-ce,
+hon-neur hon-neur gloi-re au Sei-gneur hon-neur,_ cour-bons_ nous de-vant sa puis-san-ce.
+Au Sei-gneur hon-neur,_ hon-neur_ et gloi-re, hon-neur____ et gloi-re au Sei-gneur hon-neur hon-neur,
+chan-tons_ en chœur_ chan-tons chan-tons_ en chœur_ sa ma-gni-fi-cen-ce.
+au Sei-gneur, hon-neur hon-neur_ au Sei-gneur, gloi-re au Sei-gneur,_
+au Sei-gneur, au Sei-gneur, au Sei-gneur,_ hon-neur,_
+au Sei-gneur,__ Que tout_ ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,_
+Of-frons__ à Dieu, nos hom-ma-ges.__
+Et que nos__ cœurs se sou-vien-nent._
 et pro-ster-nons nous,
-et que son nom, ne pé-ris-se ja-mais!_
+et que son nom, ne pé-ris-se ja-mais!
 
 [Alto II]
 # Alto II (chœur 2)
-Gloi-re gloi-re gloi-re au Dieu tout puis-sant,__
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur____
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!___
-Que tout ce qui res-pi-re et vit sur ter-re à la lou-an-ge joigne la pri-è-re,____
-à la lou-an-ge joi-gne la pri-è-re, à la lou-an-ge joi-gne la pri-è-re.____
-Pour e-xal-ter sa gran-deur, pre-nons la ly-re, gloi-re au Sei-gneur, hon-neur hon-neur,____
-c'est sa bon-té qui nous ins-pi-re, ac-cor-dons no-tre ly-re, hon-neur,____
-gloi-re hon-neur gloi-re au Sei-gneur, gloi-re au Sei-gneur, hon-neur hon-neur,____
-hon-neur gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur gloi-re au Sei-gneur,____
-au Sei-gneur hon-neur hon-neur! au Sei-gneur hon-neur hon-neur, au Sei-gneur hon-neur et gloi-re au Sei-gneur au Sei-gneur au Sei-gneur!______
-chan-tons en chœur sa gran-deur sa ma-gni-fi-cen-ce,___
-hon-neur hon-neur gloi-re au Sei-gneur hon-neur, cour-bons nous de-vant sa puis-san-ce.____
-Au Sei-gneur hon-neur, hon-neur et gloi-re, hon-neur et gloi-re au Sei-gneur hon-neur hon-neur,___
-chan-tons en chœur chan-tons chan-tons en chœur sa ma-gni-fi-cen-ce.__
-au Sei-gneur, hon-neur hon-neur au Sei-gneur, gloi-re au Sei-gneur,__
-au Sei-gneur, au Sei-gneur, au Sei-gneur, hon-neur,_
-au Sei-gneur, Que tout ce qui res-pi-re et vit sur ter-re,__
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,___
-Of-frons à Dieu, nos hom-ma-ges._
-Et que nos cœurs se sou-vien-nent._
-et pro-ster-nons nous,
-et que son nom, ne pé-ris-se ja-mais!_
-
-[Ténor]
-# Ténor
-Gloi-re gloi-re gloi-re au Dieu tout puis-sant,_
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
-Que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,___
-que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,___
-à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re, joi-gne la pri-è-re.___
-au Sei-gneur c'est sa bon-té qui nous ins-pi-re gloi-re hon-neur, gloi-re au Sei-gneur, au Sei-gneur hon-neur,___
-hon-neur, et gloi-re, gloi-re au Sei-gneur, hon-neur hon-neur,__
-hon-neur gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur gloi-re au Sei-gneur,_
-au Sei-gneur hon-neur et gloi-re au Sei-gneur hon-neur, hon-neur hon-neur hon-neur et gloi-re au Sei-gneur au Sei-gneur au Sei-gneur!__
-Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re, ac-cor-dons no-tre ly-re, hon-neur au Sei-gneur,__
-chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen-ce, cour-bons nous de-vant sa puis-san-ce._
-Chan-tons en chœur, sa gran-deur sa ma-gni-fi-cen-ce, chan-tons en chœur chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen-ce.__
-Au Sei-gneur hon-neur hon-neur, chan-tons sa gloi-re chan-tons sa gloi-re chan-tons._
-au Sei-gneur, hon-neur hon-neur au Sei-gneur, au Sei-gneur,_
-au Sei-gneur, au Sei-gneur, au Sei-gneur hon-neur, au Sei-gneur,_
-Que tout ce qui res-pi-re et vit sur ter-re,_
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur_
-
-[Basse]
-# Basse
-Gloi-re gloi-re au Dieu tout puis-sant,_
-Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur__
-sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!__
-Que tout ce qui res-pi-re et vit sur ter-re sur ter-re, à la lou-an-ge joi-gne la pri-è-re,__
-joi-gne joi-gne la pri-è-re, joi-gne la pri-è-re, joi-gne la pri-è-re.__
-Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re, sa bon-té sa bon-té nous ins-pi-re,__
-au Sei-gneur, gloi-re au Sei-gneur, hon-neur hon-neur,_
-hon-neur gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur gloi-re au Sei-gneur,__
-au Sei-gneur hon-neur hon-neur, hon-neur hon-neur et gloi-re au Sei-gneur!__
-au Sei-gneur, au Sei-gneur hon-neur hon-neur,_
-chan-tons en chœur, sa gran-deur sa ma-gni-fi-cen-ce, hon-neur hon-neur, hon-neur,__
-cour-bons nous de-vant sa puis-san-ce. Chan-tons en chœur,_
-sa gran-deur, sa ma-gni-fi-cen-ce, Au Sei-gneur hon-neur hon-neur hon-neur et gloi-re!__
-Au Sei-gneur hon-neur hon-neur hon-neur et gloi-re hon-neur et gloi-re, gloi-re au Sei-gneur hon-neur hon-neur!_
-au Sei-gneur, hon-neur hon-neur au Sei-gneur, hon-neur hon-neur au Sei-gneur,_
-au Sei-gneur, au Sei-gneur, au Sei-gneur, au Sei-gneur,
-Que tout ce qui res-pi-re et vit sur ter-re,
-à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur hon-neur gloi-re au Sei-gneur,_
-Of-frons à Dieu, nos hom-ma-ges.
+Gloi-re gloi-re gloi-re au Dieu tout_ puis-sant,
+Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit sur ter-re à la lou-an-ge joigne la pri-è-re,
+à la lou-an-ge joi-gne la pri-è-re, à la lou-an-ge joi-gne_ la pri-è-re.
+Pour e-xal-ter sa gran-deur,_ pre-nons__ la ly-re, gloi-re au Sei-gneur,____ hon-neur hon-neur,
+c'est____ sa bon-té qui nous ins-pi-re, ac-cor-dons no-tre ly-re, hon-neur,
+gloi-re hon-neur_ gloi-re au Sei-gneur, gloi-re au Sei-gneur, hon-neur___ hon-neur,
+hon-neur gloi-re hon-neur au Sei-gneur___ gloi-re au Sei-gneur,_ hon-neur____ gloi-re au Sei-gneur,__
+au Sei-gneur hon-neur hon-neur!__ au Sei-gneur_ hon-neur_ hon-neur,__ au Sei-gneur hon-neur et gloi-re au Sei-gneur au Sei-gneur__ au Sei-gneur!
+chan-tons_ en chœur sa gran-deur sa ma-gni-fi-cen-ce,
+hon-neur hon-neur gloi-re au Sei-gneur_ hon-neur,_ cour-bons___ nous de-vant sa puis-san-ce.
+Au Sei-gneur_ hon-neur, hon-neur__ et gloi-re, hon-neur__ et gloi-re au Sei-gneur hon-neur_ hon-neur,_
+chan-tons en chœur_ chan-tons chan-tons en chœur_ sa ma-gni-fi-cen-ce.
+au Sei-gneur,__ hon-neur__ hon-neur__ au Sei-gneur,_ gloi-re au Sei-gneur,
+au Sei-gneur,_ au Sei-gneur,__ au Sei-gneur, hon-neur,
+au Sei-gneur, Que tout ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur_ hon-neur gloi-re au Sei-gneur,
+Of-frons à Dieu,_ nos hom-ma-ges.
 Et que nos cœurs se sou-vien-nent.
 et pro-ster-nons nous,
 et que son nom, ne pé-ris-se ja-mais!
+
+[Ténor]
+# Ténor
+Gloi-re gloi-re gloi-re au Dieu tout puis-sant,
+Gloi-re gloi-re au Dieu_ bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit_ sur ter-re, à la lou-an-ge joi-gne la pri-è-re,
+que tout ce qui res-pi-re et vit sur ter-re, à la lou-an-ge joi-gne la pri-è-re,
+à la lou-an-ge joi-gne la pri-è-re, joi-gne la pri-è-re, joi-gne la pri-è-re.
+au Sei-gneur_ c'est__ sa bon-té qui nous ins-pi-re gloi-re hon-neur, gloi-re au Sei-gneur, au Sei-gneur___ hon-neur,_
+hon-neur, et gloi-re, gloi-re au Sei-gneur, hon-neur hon-neur,_
+hon-neur__ gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur__ gloi-re au Sei-gneur,
+au Sei-gneur hon-neur et gloi-re au Sei-gneur__ hon-neur, hon-neur hon-neur hon-neur_ et gloi-re au Sei-gneur au Sei-gneur_ au Sei-gneur!__
+Pour e-xal-ter sa gran-deur, ac-cor-dons_ no-tre ly-re, ac-cor-dons no-tre ly-re, hon-neur au Sei-gneur,
+chan-tons_ en chœur,_ sa gran-deur, sa ma-gni-fi-cen-ce, cour-bons nous de-vant_ sa puis-san-ce.
+Chan-tons en chœur, sa gran-deur_ sa ma-gni-fi-cen-ce, chan-tons en chœur chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen-ce.
+Au Sei-gneur hon-neur hon-neur,_ chan-tons sa gloi-re chan-tons sa gloi-re chan-tons.
+au Sei-gneur,____ hon-neur_ hon-neur au Sei-gneur, au Sei-gneur,
+au Sei-gneur, au Sei-gneur, au Sei-gneur hon-neur, au Sei-gneur,
+Que tout ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne_ la pri-è-re, au Sei-gneur
+
+[Basse]
+# Basse
+Gloi-re gloi-re au Dieu tout puis-sant,
+Gloi-re gloi-re au Dieu bien-fai-sant, chan-tons a-vec re-con-nais-san-ce sa gran-deur
+sa ma-gni-fi-cen-ce, gloi-re à toi, Dieu tout puis-sant!
+Que tout ce qui res-pi-re et vit sur ter-re sur ter-re, à la lou-an-ge joi-gne la pri-è-re,
+joi-gne joi-gne la pri-è-re, joi-gne la pri-è-re, joi-gne_ la pri-è-re.
+Pour e-xal-ter sa gran-deur,_ ac-cor-dons_ no-tre ly-re, sa bon-té sa bon-té nous ins-pi-re,
+au Sei-gneur, gloi-re au Sei-gneur, hon-neur_ hon-neur,
+hon-neur gloi-re hon-neur au Sei-gneur gloi-re au Sei-gneur, hon-neur gloi-re au Sei-gneur,
+au Sei-gneur hon-neur hon-neur, hon-neur hon-neur et gloi-re au Sei-gneur!
+au Sei-gneur, au Sei-gneur hon-neur hon-neur,
+chan-tons en chœur, sa gran-deur sa ma-gni-fi-cen-ce, hon-neur hon-neur,__ hon-neur,_
+cour-bons_ nous de-vant_ sa puis-san-ce. Chan-tons en chœur,
+sa gran-deur, sa ma-gni-fi-cen-ce, Au Sei-gneur hon-neur_ hon-neur hon-neur et gloi-re!
+Au Sei-gneur hon-neur_ hon-neur hon-neur et gloi-re hon-neur et gloi-re, gloi-re au Sei-gneur hon-neur_ hon-neur!
+au Sei-gneur, hon-neur hon-neur au Sei-gneur, hon-neur hon-neur_ au Sei-gneur,
+au Sei-gneur,_ au Sei-gneur, au Sei-gneur, au Sei-gneur,
+Que tout__ ce qui res-pi-re et vit sur ter-re,
+à la lou-an-ge joi-gne la pri-è-re, au Sei-gneur_ hon-neur_ gloi-re au Sei-gneur,_
+Of-frons_ à Dieu, nos_ hom-ma-ges.
+Et que nos cœurs se sou-vien-nent.__
+et pro-ster-nons nous,
+et que son nom,_ ne pé-ris-se ja-mais!_
 

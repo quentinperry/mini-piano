@@ -5,24 +5,23 @@
 # Pistes vocales (noms SATB) et nombre de notes :
 #   [Ténor solo] — Ténor solo — 229 notes
 #
-# NOTE : l'alignement des « _ » est une approximation automatique
-# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
-# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+# Alignement syllabes↔notes par programme (DP conscient des silences).
+# « _ » = la syllabe tient une note de plus ; « ~ » = élision (2 syllabes/note).
 
 [Ténor solo]
 # Ténor solo
-Par-lez tous, vous dont il es-su-ya les pleurs,___
-dont il a-dou-cit les mal-heurs, de vos cha-grins,____
-de vos mi-sè-res, n'est il pas le con-so-la-teur____
-et le di-vin, le grand ré-pa-ra-teur?___
-Par-lez tous, a-do-rez le plus ten-dre des pè-res!____
-Il comp-te-ra les maux que vous au-rez souf-ferts,____
-et vos jours de dé-tres-se et vos cha-grins a-mers,___
-ne per-dez pas cou-ra-ge au sein de la souf-fran-ce,___
-vous en au-rez un jour, un jour, un jour la dou-ce ré-com-pen-se.____
-Il comp-te-ra les maux que vous au-rez souf-ferts,___
-et vos jours de dé-tres-se, et vos cha-grins a-mers,___
-ne per-dez pas cou-ra-ge au sein de la souf-fran-ce,___
-vous en au-rez un jour, un jour, la dou-ce ré-com-pen-se,___
-vous en au-rez un jour la dou-ce ré-com-pen-se.___
+Par-lez tous,_ vous dont il es-su-ya__ les pleurs,
+dont il a-dou-cit__ les mal-heurs,__ de vos_ cha-grins,
+de vos_______ mi-sè-res, n'est__ il pas______ le con-so-la-teur_
+et le di-vin, le grand_ ré-pa-ra-teur?
+Par-lez_ tous, a-do-rez_ le plus ten-dre___ des pè-res!_
+Il comp-te-ra les maux que vous au-rez souf-ferts,
+et vos jours de dé-tres-se et vos_ cha-grins a-mers,
+ne per-dez pas_ cou-ra-ge au sein de la souf-fran-ce,
+vous en au-rez un jour, un jour, un jour la dou-ce ré-com-pen-se.
+Il comp-te-ra les maux__ que vous au-rez souf-ferts,_
+et vos_ jours_ de dé-tres-se, et vos cha-grins a-mers,
+ne per-dez pas cou-ra-ge au sein_ de la souf-fran-ce,
+vous en au-rez__ un jour,____ un jour,_ la dou-ce ré-com-pen-se,
+vous en au-rez un jour_ la dou-ce ré-com-pen-se.
 

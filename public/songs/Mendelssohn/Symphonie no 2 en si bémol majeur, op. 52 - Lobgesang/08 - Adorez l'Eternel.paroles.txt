@@ -10,73 +10,79 @@
 #   [Ténor II] — Ténor II — 110 notes
 #   [Basse] — Basse — 110 notes
 #
-# NOTE : l'alignement des « _ » est une approximation automatique
-# (répartition proportionnelle en fin de ligne). À affiner à l'oreille
-# dans l'app : les avertissements « notes sans syllabe » guident la correction.
+# Alignement syllabes↔notes par programme (DP conscient des silences).
+# « _ » = la syllabe tient une note de plus ; « ~ » = élision (2 syllabes/note).
+# ⚠️ Les sopranos ont moins de notes (103/106) que de syllabes (107) : élisions placées automatiquement, à vérifier.
 
 [Soprano I]
 # Soprano I
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,__
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.__
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
-c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
-Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,_
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur_
-a-vec
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,
+c'est no-tre u-ni-que~ap-pui, no-tre u-ni-que~es-pé-ran-ce,
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+… fils ré-demp-teur, qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur, A-dou-cit la~ri-gueur
+avec re-con-nais-san-ce,
+lou-ons sa~bien-fai-san-ce…
 
 [Soprano II]
 # Soprano II
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
-c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,
+c'est no-tre u-ni-que~ap-pui, no-tre u-ni-que es-pé-ran-ce,
 Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
-a-vec re-con-nais-san-ce, lou-ons
+… fils ré-demp-teur, qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur, A-dou-cit la ri-gueur
+avec re-con-nais-san-ce,
+lou-ons sa bien-fai-san-ce…
 
 [Alto]
 # Alto
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,__
-c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,__
-Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,_
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
-a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce._
+A-do-rez l'E-ter-nel,_ dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble mor-tel,__ il com-prend la souf-fran-ce.
+Por-tons nos_ vœux vers lui,_ dès no-tre tén-dre en-fan-ce,
+c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
+Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
+… fils ré-demp-teur,_ qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur,_ A-dou-cit la ri-gueur_
+avec re-con-nais-san-ce,
+lou-ons sa bien-fai-san-ce…
 
 [Ténor I]
 # Ténor I
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
-c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,_
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.
+Por-tons nos vœux vers lui, dès no-tre tén-dre_ en-fan-ce,
+c'est_ no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
 Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
-a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+… fils ré-demp-teur,_ qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur,_ A-dou-cit la ri-gueur
+avec re-con-nais-san-ce,
+lou-ons sa bien-fai-san-ce…
 
 [Ténor II]
 # Ténor II
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble mor-tel, il com-prend la souf-fran-ce.
+Por-tons nos vœux vers lui, dès no-tre tén-dre_ en-fan-ce,
 c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
 Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
-a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+… fils ré-demp-teur,_ qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur,_ A-dou-cit la ri-gueur
+avec re-con-nais-san-ce,
+lou-ons sa bien-fai-san-ce…
 
 [Basse]
 # Basse
-A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,_
-Du plus fai-ble mor-tel, il com-prend la souf-fran-ce._
-Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,_
+A-do-rez l'E-ter-nel, dans sa ma-gni-fi-cen-ce,
+Du plus fai-ble_ mor-tel, il com-prend la souf-fran-ce.
+Por-tons nos vœux vers lui, dès no-tre tén-dre en-fan-ce,
 c'est no-tre u-ni-que ap-pui, no-tre u-ni-que es-pé-ran-ce,
 Gloi-re au Sei-gneur, gloi-re à l'es-prit cé-les-te,
-Fils ré-demp-teur, qui d'un des-tin fu-nes-te
-A-dou-cit la ri-gueur, a-dou-cit la ri-gueur
-a-vec re-con-nais-san-ce, lou-ons sa bien-fai-san-ce.
+… fils ré-demp-teur,_ qui d'un des-tin fu-nes-te,
+A-dou-cit la ri-gueur,_ A-dou-cit la ri-gueur
+avec re-con-nais-san-ce,
+lou-ons sa bien-fai-san-ce…
 

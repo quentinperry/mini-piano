@@ -115,6 +115,12 @@ function bypassSilentSwitch() {
       silentEl.preload = "auto";
       silentEl.setAttribute("playsinline", "true");
     }
+    // Ne relance la lecture que si l'élément est vraiment en pause :
+    // ensureAudio() est appelé à chaque geste (et à chaque note), et un
+    // play() répété alors que le son du téléphone (notification, appel)
+    // occupe la session audio entre en conflit avec lui — rien ne joue,
+    // comme si le mini piano réessayait de lancer du son en boucle.
+    if (!silentEl.paused) return;
     const p = silentEl.play();
     if (p && typeof p.catch === "function") p.catch(() => {});
   } catch (err) {

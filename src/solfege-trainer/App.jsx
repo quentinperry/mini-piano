@@ -6,6 +6,7 @@ import { RhythmQuiz } from "./components/RhythmQuiz";
 import { Lessons } from "./components/Lessons";
 import { Progress } from "./components/Progress";
 import { Logo } from "./components/Logo";
+import IOSAudioPreference from "../IOSAudioPreference";
 import { loadProgress, saveProgress, emptyProgress } from "./lib/storage";
 import "./styles.css";
 
@@ -88,6 +89,8 @@ export default function App() {
             Sauvegarde locale
           </div>
         </header>
+
+        <IOSAudioPreference />
 
         <nav className="segmented app-tabs" aria-label="Modules d'entraînement">
           {TABS.map((t) => (

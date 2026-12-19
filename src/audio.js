@@ -3,10 +3,10 @@
 // attaque percussive, décrément naturel). Une réverbération de salle discrète
 // est appliquée à la sortie.
 import { loadPiano, sampleFor } from "./piano";
+import { applyIOSAudioPreference } from "./audioSession";
 
 let ctx = null;
 let masterBus = null;
-let silentEl = null;
 
 // Abonnés aux changements d'état du contexte audio (running, suspended,
 // closed...) : le navigateur peut suspendre le contexte de son propre chef
@@ -69,7 +69,8 @@ export function onAudioStateChange(cb) {
   return () => stateListeners.delete(cb);
 }
 
-// Génère un WAV d'une seconde de silence (8 kHz, 8 bits) sans fichier externe.
+// WAV silencieux à usage unique pour débloquer le lecteur MIDI pendant un
+// geste utilisateur. Il ne doit jamais être lu en boucle.
 export function makeSilentWavUrl() {
   const sampleRate = 8000;
   const n = sampleRate;
@@ -95,42 +96,12 @@ export function makeSilentWavUrl() {
   return URL.createObjectURL(new Blob([buf], { type: "audio/wav" }));
 }
 
-// Contournement du mode silencieux iOS : Web Audio est coupé quand le
-// commutateur de sonnerie est en position silencieuse. La lecture d'un
-// élément média (ici une seconde de silence en boucle, quasi inaudible)
-// bascule la session audio en mode « lecture », qui ignore ce commutateur.
-// Sans effet sur les navigateurs qui ne mute pas Web Audio (Android, desktop).
-function bypassSilentSwitch() {
-  // Uniquement iOS : le commutateur de sonnerie y coupe Web Audio. Ailleurs
-  // (Android, desktop) il ne ferait qu'occuper un pipeline média pour rien.
-  const isIOS =
-    /iP(hone|ad|od)/.test(navigator.userAgent) ||
-    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  if (!isIOS) return;
-  try {
-    if (!silentEl) {
-      silentEl = document.createElement("audio");
-      silentEl.src = makeSilentWavUrl();
-      silentEl.loop = true;
-      silentEl.preload = "auto";
-      silentEl.setAttribute("playsinline", "true");
-    }
-    // Ne relance la lecture que si l'élément est vraiment en pause :
-    // ensureAudio() est appelé à chaque geste (et à chaque note), et un
-    // play() répété alors que le son du téléphone (notification, appel)
-    // occupe la session audio entre en conflit avec lui — rien ne joue,
-    // comme si le mini piano réessayait de lancer du son en boucle.
-    if (!silentEl.paused) return;
-    const p = silentEl.play();
-    if (p && typeof p.catch === "function") p.catch(() => {});
-  } catch (err) {
-    /* rien : le mode silencieux ne pourra pas être contourné */
-  }
-}
-
 // Crée (ou réveille) le contexte audio. À appeler dans un geste utilisateur.
 // Renvoie le contexte, ou null si l'audio est indisponible.
 export function ensureAudio() {
+  // Appliqué avant de créer ou réveiller le contexte. Sans API compatible,
+  // cette opération est sans effet et le comportement système est conservé.
+  applyIOSAudioPreference();
   if (!ctx) {
     try {
       // Profil "interactive" : tampons de sortie les plus courts possible,
@@ -177,7 +148,6 @@ export function ensureAudio() {
       /* rien */
     }
   }
-  bypassSilentSwitch();
   emitAudioState();
   return ctx;
 }

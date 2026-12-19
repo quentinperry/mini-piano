@@ -14,6 +14,7 @@ import { buildLyrics, lyricsSectionNames } from "./lyrics";
 import { Piano } from "./Piano";
 import { Lyrics } from "./LyricsPanel";
 import { Library } from "./Library";
+import IOSAudioPreference from "./IOSAudioPreference";
 
 // Tessitures chorales : base midi de chaque pupitre (mi = Do4).
 // Ténor par défaut.
@@ -1018,6 +1019,8 @@ export default function PianoApp() {
           )}
         </div>
       </header>
+
+      <IOSAudioPreference />
 
       {/* ---- Scène : note jouée + choix du pupitre et de l'octave ---- */}
       <section className="stage">

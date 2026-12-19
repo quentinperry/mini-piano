@@ -1,17 +1,68 @@
-// Synthèse audio locale via Web Audio API. Aucun fichier son externe.
+// Notes jouées avec les mêmes échantillons Salamander Grand Piano que le
+// Mini Piano. La synthèse locale prend le relais pendant le chargement ou
+// si un échantillon est indisponible.
 import { freqOfMidi } from "./theory";
+import { loadPiano, sampleFor } from "./piano";
 
 let ctx = null;
+let masterBus = null;
+
+// Les échantillons du Mini Piano sont normalisés à -20 dB RMS.
+const SAMPLE_GAIN = 3.8;
 
 function audioContext() {
-  if (!ctx) ctx = new window.AudioContext();
+  if (!ctx) {
+    ctx = new window.AudioContext({ latencyHint: "interactive" });
+    const limiter = ctx.createDynamicsCompressor();
+    limiter.threshold.value = -12;
+    limiter.knee.value = 24;
+    limiter.ratio.value = 8;
+    limiter.attack.value = 0.005;
+    limiter.release.value = 0.35;
+    masterBus = ctx.createGain();
+    masterBus.gain.value = 0.9;
+    masterBus.connect(limiter);
+    limiter.connect(ctx.destination);
+    loadPiano(ctx);
+  }
   if (ctx.state === "suspended") ctx.resume();
   return ctx;
 }
 
+function playSample(ac, midi, time, duration) {
+  const sample = sampleFor(midi);
+  if (!sample) return false;
+  try {
+    const source = ac.createBufferSource();
+    const gain = ac.createGain();
+    const end = time + Math.max(0.08, duration);
+    const attackEnd = time + 0.003;
+    const releaseStart = Math.max(attackEnd + 0.002, end - 0.08);
+    source.buffer = sample.buffer;
+    source.playbackRate.value = sample.rate;
+    gain.gain.setValueAtTime(0.0001, time);
+    gain.gain.linearRampToValueAtTime(0.25 * SAMPLE_GAIN, attackEnd);
+    gain.gain.setValueAtTime(0.25 * SAMPLE_GAIN, releaseStart);
+    gain.gain.exponentialRampToValueAtTime(0.0001, end);
+    source.connect(gain);
+    gain.connect(masterBus || ac.destination);
+    source.onended = () => {
+      source.disconnect();
+      gain.disconnect();
+    };
+    source.start(time);
+    source.stop(end + 0.02);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function playNote(midi, when = 0, duration = 0.9) {
   const ac = audioContext();
-  const t = ac.currentTime + when;
+  const t = ac.currentTime + Math.max(0, when);
+  if (playSample(ac, midi, t, duration)) return;
+
   const osc = ac.createOscillator();
   const gain = ac.createGain();
   osc.type = "triangle";
@@ -20,7 +71,7 @@ export function playNote(midi, when = 0, duration = 0.9) {
   gain.gain.exponentialRampToValueAtTime(0.25, t + 0.02);
   gain.gain.exponentialRampToValueAtTime(0.0001, t + duration);
   osc.connect(gain);
-  gain.connect(ac.destination);
+  gain.connect(masterBus || ac.destination);
   osc.start(t);
   osc.stop(t + duration + 0.05);
 }
@@ -44,7 +95,7 @@ function rhythmClickAt(ac, time, frequency, duration = 0.045, volume = 0.12) {
   gain.gain.exponentialRampToValueAtTime(volume, time + 0.004);
   gain.gain.exponentialRampToValueAtTime(0.0001, time + duration);
   osc.connect(gain);
-  gain.connect(ac.destination);
+  gain.connect(masterBus || ac.destination);
   osc.start(time);
   osc.stop(time + duration + 0.02);
   rhythmOscillators.add(osc);

@@ -23,7 +23,9 @@ python3 $K/pages.py extraire partition.pdf $T/pages --premiere 44 --systemes 2
 
 `--premiere` est le numéro imprimé sur la première page. Regarder une page : si la musique est couchée, relancer avec `--rotation 90` (ou 270) ; ajuster `--systemes` au nombre de systèmes par page. Si le découpage traverse un système, le recadrer avec `pages.py zoom`.
 
-**Terminé quand** chaque système de chaque page est entier sur une image, et que les altérations et les points y sont lisibles.
+Si l'image reste floue au zoom, chercher une **meilleure source** avant de deviner : images d'origine du PDF (`pdfimages -list`, puis `-png`), autre exemplaire dans les fichiers ou les liens fournis, autre édition libre du même arrangement. À défaut, demander à l'utilisateur un scan plus net des pages concernées. Une autre source sert à lever un doute de lecture ; si elle donne un autre arrangement, la partition fournie l'emporte.
+
+**Terminé quand** chaque système de chaque page est entier sur une image, et que les altérations et les points y sont lisibles, ou que les passages illisibles sont dans la liste des doutes.
 
 ## 2. Établir la carte du morceau
 
@@ -31,11 +33,13 @@ Parcourir toutes les pages avant de noter la moindre note, et relever :
 
 - l'armure, le chiffrage, la levée, les tempos, avec la mesure de chaque changement ;
 - les portées : quelles voix, dans quelle clé, où une voix se divise, où une portée disparaît d'un système ;
-- les reprises, renvois et fins 1/2 ;
+- les reprises, renvois et fins 1/2, le nombre de couplets, le refrain, et qui chante quoi à chaque couplet ;
 - la langue à transcrire si le texte est imprimé en plusieurs langues (et sa ligne : dessus ou dessous) ;
 - la mesure par laquelle commence chaque système.
 
-Numéroter à partir de 1 pour la première mesure complète, 0 pour la levée. Une reprise s'écrit en toutes lettres : la mesure rejouée reçoit un nouveau numéro. Noter alors la correspondance avec les numéros imprimés en commentaire dans `voix.txt`.
+Numéroter à partir de 1 pour la première mesure complète, 0 pour la levée. Une mesure imprimée s'écrit une seule fois : reprises, couplets et fins 1/2 se règlent dans le `deroule` de `morceau.json`. Si la numérotation s'écarte des numéros imprimés, le noter en commentaire dans `voix.txt`.
+
+**Contrôler l'armure** contre la musique : tonalité des accords de début et de fin, altérations répétées sur les mêmes notes. Une armure peut être fausse ou périmée sur un système (reste d'une transposition, clé recopiée). Si toutes les notes concernées portent un bécarre, retenir la tonalité réelle dans `armure` et le signaler.
 
 Dans `public/songs/`, chercher si le morceau existe déjà. Un MIDI du même morceau sert de **référence** à l'étape 6. Il reste intact : le nouveau fichier prend un nom distinct, par exemple « Titre (chœur et piano) ».
 
@@ -68,6 +72,8 @@ Pièges, à vérifier à chaque fois :
 - **Deux voix sur une portée** : hampes en haut pour la voix I, en bas pour la voix II ; une seule tête sans double hampe se lit d'après les silences et le texte.
 - **Texte adapté** : le français a souvent plus de syllabes que l'original ; les petites notes ou hampes ajoutées valent pour lui. Suivre le rythme de la langue transcrite.
 - **Élision** : deux syllabes imprimées sous une seule note se relient par `~`.
+- **Voix divisée** : deux notes simultanées sous une même syllabe s'écrivent en accord (`g2g3:4`). Si les deux lignes ont des rythmes ou des paroles différents, en faire deux sections et deux pistes.
+- **Couplets** : vérifier chaque couplet séparément, car le nombre de syllabes change souvent. Une syllabe de moins se compense par `_`, une de plus par `~`, selon ce que montre la partition.
 - **Paroles sous-entendues** : quand le texte n'est imprimé que sous une voix, le recopier pour chaque voix de même rythme.
 
 Garder le texte imprimé ; corriger seulement les coquilles évidentes, et les noter.
@@ -85,11 +91,11 @@ Relever les nuances dans `nuances_piano`, assez basses pour laisser entendre les
 ## 5. Générer et contrôler la musique
 
 ```bash
-python3 outils/transcriptions/partition.py outils/transcriptions/<morceau> "public/songs/<Compositeur>/<Œuvre>/<Titre>.mid"
+python3 outils/transcriptions/partition.py outils/transcriptions/<morceau>
 python3 $K/controler.py outils/transcriptions/<morceau>
 ```
 
-Le programme garantit les durées et le compte des syllabes, **pas les hauteurs** : une note lue une ligne trop haut passe sans bruit. C'est le rôle de `controler.py`, qui liste :
+Sans second argument, le MIDI va à l'emplacement `fichier` de `morceau.json`. Le programme garantit les durées et le compte des syllabes, **pas les hauteurs** : une note lue une ligne trop haut passe sans bruit. C'est le rôle de `controler.py`, qui liste :
 
 - les mesures vides de chaque voix, à comparer aux silences de la partition ;
 - les notes hors ambitus et les grands sauts : souvent une clé ou une octave mal lue ;
@@ -102,6 +108,14 @@ python3 $K/pages.py zoom $T/pages/p44a.png 900 200 1500 600 $T/z.png
 ```
 
 **Terminé quand** chaque ligne est corrigée, confirmée par l'image ou inscrite dans la liste des doutes.
+
+Si `partition.py` ou `satb.py` a été modifié pour ce morceau, prouver que les autres n'ont pas bougé :
+
+```bash
+python3 outils/transcriptions/verifier.py
+```
+
+Tous doivent être « identique », sauf un changement voulu, à expliquer dans la PR.
 
 ## 6. Comparer à la référence
 
@@ -141,6 +155,6 @@ Le compte rendu, en français, donne :
 
 Trancher seul les choix courants et les signaler au compte rendu. Poser la question avant de continuer seulement si :
 
-- des pages manquent ou restent illisibles au zoom sur plusieurs mesures ;
+- des pages manquent, ou restent illisibles sur plusieurs mesures sans meilleure source ;
 - la partition contient plusieurs versions ou plusieurs langues, et la demande ne dit pas laquelle ;
 - le travail remplacerait un morceau existant.

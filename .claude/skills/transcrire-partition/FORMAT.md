@@ -16,6 +16,7 @@ Un dossier `outils/transcriptions/<morceau>/` contient `morceau.json`, `voix.txt
 ```json
 {
   "titre": "Titre inscrit dans le MIDI",
+  "fichier": "public/songs/<Compositeur>/<Œuvre>/<Titre>.mid",
   "source": "compositeur, œuvre, édition, pages",
   "armure": [[0, -2], [57, 1]],
   "chiffrage": [[0, "3/4"]],
@@ -37,6 +38,7 @@ Un dossier `outils/transcriptions/<morceau>/` contient `morceau.json`, `voix.txt
 - `levee` : durée de la levée en doubles croches, `0` s'il n'y en a pas. La levée est la mesure `0`.
 - `tempi` : toujours en **noires** par minute (blanche = 60 s'écrit `120`, noire pointée = 60 s'écrit `90`). Sans indication métronomique, choisir d'après le mouvement et le signaler.
 - `nuances_piano` : vélocité MIDI.
+- `deroule` (facultatif) : ordre des mesures jouées, voir « Reprises et couplets ».
 - `pistes` : une piste enchaîne une ou plusieurs sections de `voix.txt`. Une section peut servir à deux pistes, tant que les voix chantent à l'unisson.
 - `nom` : l'app reconnaît le pupitre au nom de la piste. Employer `Soprano`, `Alto`, `Ténor`, `Basse`, suivis de `I`/`II` en cas de division, et `Soprano solo` pour un soliste.
 
@@ -62,6 +64,35 @@ Avant `|`, les notes ; après, une syllabe par note **attaquée** (ni silence, n
 | `//` | la syllabe suivante ouvre un paragraphe |
 
 Les lignes trop longues sont coupées toutes seules après une virgule. Chaque ligne remplit exactement sa mesure, silences compris. Une mesure entière de silence peut être omise : `controler.py` liste ces mesures vides.
+
+Un accord note une voix divisée sur la même syllabe : `g2g3:4`. Une liaison reprend alors l'accord entier.
+
+### Reprises et couplets
+
+Chaque mesure s'écrit une fois. Les couplets s'ajoutent sur la même ligne, séparés par `|`, et `deroule` donne l'ordre joué :
+
+```
+[S]
+1 g4:4 a4:4 g4:4 | Dou- ce _ | Si- lent _
+2 e4:12 | nuit, | night,
+3 c5:4 b4:4 a4:4 | / Chan- tez No-
+4 g4:12 | ël !
+```
+
+```json
+"deroule": [
+  {"mesures": [1, 4], "couplet": 1, "silence": 12},
+  {"mesures": [1, 4], "couplet": 2}
+]
+```
+
+- Une mesure qui n'a qu'un seul texte (refrain) le garde à tous les couplets. Sinon, elle doit avoir le texte de chaque couplet qui la joue.
+- `couplet` vaut 1 par défaut. `silence` est une respiration en doubles croches après le passage.
+- Fins 1/2 : `{"mesures": [1, 8]}, {"mesures": [1, 7]}, {"mesures": [9, 9]}`, la mesure 8 étant la première fin et la 9 la seconde.
+- Avec une levée, chaque reprise rejoue la mesure `0`. La dernière mesure doit alors être raccourcie d'autant par un `chiffrage` (`[16, "3/4"]` pour une levée d'une noire à 4/4).
+- Un saut ne peut pas couper une note tenue, ni partir ou arriver au milieu d'une liaison : le programme le refuse.
+- Chaque saut ouvre un nouveau paragraphe de paroles. Sans `deroule`, le morceau est joué une fois, dans l'ordre.
+- Si la musique d'une voix change d'un couplet à l'autre, écrire ces mesures à part, à la suite, avec leurs propres numéros.
 
 ## piano.txt
 

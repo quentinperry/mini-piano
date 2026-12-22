@@ -1,4 +1,4 @@
-# Voix de « Gloire au Dieu tout-puissant » (format décrit dans lobgesang_02_gloire_au_dieu.py).
+# Voix de « Gloire au Dieu tout-puissant » (format : .claude/skills/transcrire-partition/FORMAT.md).
 # S et A : jusqu'à la mesure 139, chantés par Soprano I et II / Alto I et II.
 # T est noté comme sur la partition (clé de sol, une octave au-dessus du son réel).
 
@@ -81,7 +81,7 @@
 103 d5:16 | chœur,
 104 +d5:4 b4:3 b4:1 c5:4 d5:4 | sa gran- deur, sa
 105 e5:4 d5:3 d5:1 e5:4 f5:4 | ma- gni- fi- cen- _
-106 g5:4 | ce.
+106 g5:4 r:12 | ce.
 108 r:4 a4:3 b4:1 c5:2 f4:2 a4:2 c5:2 | // Au Sei- gneur hon- neur hon-
 109 f5:4 b4:4 c5:6 c5:2 | neur, / chan- tons sa
 110 d5:6 b4:2 e5:3 e5:1 e5:3 e5:1 | gloi- re~et sa ma- gni- fi-
@@ -92,18 +92,18 @@
 115 e5:4 d5:6 g4:2 c5:2 b4:2 | cen- ce, / et sa puis-
 116 a4:4 e5:8 d5:2 c5:2 | san- ce, sa puis-
 117 b4:4 g5:8 f5:2 e5:2 | san- ce, / hon- _
-118 d5:4 | neur,
+118 d5:4 r:12 | neur,
 119 r:4 b4:3 c5:1 d5:2 d5:2 e5:2 f5:2 | / au Sei- gneur hon- neur hon-
 120 g5:4 g5:4 f5:4 en5:4 | neur, / chan- tons sa
 121 e5:4 d5:4 c5:4 c5:3 c5:1 | gloire _ et sa gran-
-122 d5:4 | deur.
+122 d5:4 r:12 | deur.
 123 r:4 b4:3 c5:1 d5:2 d5:2 e5:2 f5:2 | // Au Sei- gneur hon- neur hon-
 124 g5:4 r:8 e5:3 f5:1 | neur, / au Sei-
 125 g5:4 r:8 g5:3 f5:1 | gneur, au Sei-
 126 en5:4 r:8 c5:3 d5:1 | gneur, au Sei-
 127 e5:4 r:8 c5:3 d5:1 | gneur, au Sei-
 128 e5:4 r:8 c5:3 d5:1 | gneur, au Sei-
-129 e5:4 | gneur.
+129 e5:4 r:12 | gneur.
 131 f4:4 g4:3 f4:1 b4:3 b4:1 b4:4 | // Que tout ce qui res- pi-
 132 c5:4 e5:3 d5:1 d5:8 | re~et vit sur ter-
 133 b4:4 c5:3 b4:1 e5:3 e5:1 e5:4 | re,~à la lou- an- ge joi-
@@ -112,7 +112,7 @@
 136 e5:6 e5:2 d5:8 | gneur hon- neur,
 137 d5:16 | gloi-
 138 c5:12 c5:4 | re~au Sei-
-139 b4:4 | gneur.
+139 b4:4 r:12 | gneur.
 
 [A]
 17 f4:8 d4:8 | Gloi- re
@@ -192,29 +192,29 @@
 104 d5:4 f4:3 f4:1 g4:4 b4:4 | gloi- re, hon- neur et
 105 b4:12 a-4:4 | gloi- _
 106 g4:4 e4:3 f4:1 g4:2 b3:2 e4:2 f4:2 | re, / au Sei- gneur hon- neur hon-
-107 g4:8 | neur,
+107 g4:8 r:8 | neur,
 108 r:4 f4:4 a4:6 a4:2 | / chan- tons en
 109 b4:12 a4:4 | chœur, chan-
 110 c5:4 b4:4 a4:4 g4:4 | tons, chan- tons en
 111 f4:4 d5:6 d5:2 c5:2 b4:2 | chœur / sa ma- gni- fi-
-112 a4:4 a4:4 | cen- ce.
+112 a4:4 a4:4 r:8 | cen- ce.
 113 r:4 f4:3 g4:1 a4:4 a4:4 | // Au Sei- gneur hon-
 114 b4:8 +b4:2 a4:2 g4:2 a4:2 | neur, _ au Sei-
 115 b4:2 f4:2 g4:2 f4:2 en4:8 | gneur, _ _ _ hon-
 116 f4:4 f4:3 g4:1 a4:6 a4:2 | neur / au Sei- gneur, hon-
 117 b4:4 b4:4 c5:6 c5:2 | neur, hon- neur, hon-
-118 d5:4 | neur,
+118 d5:4 r:12 | neur,
 119 r:4 b3:4 b4:6 b4:2 | / hon- neur, hon-
 120 b4:16 | neur
 121 +b4:4 b4:8 a4:3 a4:1 | à sa gran-
-122 b4:4 | deur.
+122 b4:4 r:12 | deur.
 123 r:4 b3:4 b4:6 b4:2 | // Gloi- re~au Sei-
 124 b4:4 r:8 b4:3 b4:1 | gneur, / au Sei-
 125 b4:4 r:8 b4:3 b4:1 | gneur, au Sei-
-126 b4:4 | gneur,
+126 b4:4 r:12 | gneur,
 127 r:4 f4:3 g4:1 a4:8 | au Sei- gneur,
 128 r:4 g4:3 a4:1 b4:6 b4:2 | / au Sei- gneur, hon-
-129 a4:4 | neur.
+129 a4:4 r:12 | neur.
 132 f4:4 g4:3 f4:1 b4:3 b4:1 b4:4 | // À la lou- an- ge joi-
 133 f4:4 g4:3 f4:1 e4:8 | gne la pri- è-
 134 b4:4 b4:3 b4:1 b4:8 | re, la pri- è-
@@ -222,7 +222,7 @@
 136 c5:6 c5:2 b4:8 | gneur hon- neur,
 137 b4:16 | gloi-
 138 a4:12 a4:4 | re~au Sei-
-139 b4:4 | gneur.
+139 b4:4 r:12 | gneur.
 
 [T]
 17 d5:8 b4:8 | Gloi- re
@@ -304,23 +304,23 @@
 108 +e5:4 c5:4 f5:6 f5:2 | chan- tons en
 109 f5:4 f5:3 f5:1 g5:4 e5:4 | chœur / sa gran- deur, sa
 110 d5:4 d5:3 d5:1 c5:8 | ma- gni- fi- cen-
-111 +c5:4 b4:4 | ce.
+111 +c5:4 b4:4 r:8 | ce.
 112 r:4 a4:3 b4:1 c5:2 f4:2 a4:2 c5:2 | // Au Sei- gneur hon- neur hon-
 113 f5:4 f5:4 e5:6 e5:2 | neur, / chan- tons sa
 114 d5:4 d5:2 d5:2 c5:6 c5:2 | gloi- re, chan- tons sa
 115 b4:4 b4:2 a4:2 g4:8 | gloi- re, chan- tons
-116 a4:4 a4:3 b4:1 c5:4 | _ le Sei- gneur.
+116 a4:4 a4:3 b4:1 c5:4 r:4 | _ le Sei- gneur.
 118 r:4 b4:3 c5:1 d5:2 f4:2 b4:2 d5:2 | // Au Sei- gneur hon- neur hon-
 119 f5:8 +f5:2 f5:2 e5:2 d5:2 | neur, hon- neur hon-
 120 e5:4 e5:4 d5:4 c5:4 | neur, / chan- tons sa
 121 g5:4 f5:8 e5:3 e5:1 | gloi- re, sa gran-
 122 d5:4 b4:3 c5:1 d5:2 f4:2 b4:2 d5:2 | deur, / au Sei- gneur hon- neur hon-
-123 f5:12 | neur,
+123 f5:12 r:4 | neur,
 124 r:4 e5:3 f5:1 g5:8 | / au Sei- gneur,
 125 +g5:4 e5:3 f5:1 g5:8 | au Sei- gneur,
 126 +g5:4 c5:3 d5:1 en5:4 g5:4 | au Sei- gneur hon-
 127 c5:4 r:8 f5:3 f5:1 | neur, / au Sei-
-128 b4:4 | gneur.
+128 b4:4 r:12 | gneur.
 129 f4:4 g4:3 f4:1 b4:3 b4:1 b4:4 | // Que tout ce qui res- pi-
 130 c5:4 e5:3 d5:1 d5:8 | re~et vit sur ter-
 131 c5:4 e5:3 c5:1 f5:8 | re~et vit sur ter-
@@ -331,7 +331,7 @@
 136 f5:6 f5:2 f5:8 | gneur hon- neur,
 137 f5:16 | gloi-
 138 e5:12 e5:4 | re~au Sei-
-139 d5:4 | gneur.
+139 d5:4 r:12 | gneur.
 
 [B]
 17 b3:16 | Gloi-
@@ -411,7 +411,7 @@
 103 r:4 f3:3 g3:1 a3:2 d3:2 f3:2 a3:2 | // Au Sei- gneur hon- neur hon-
 104 b3:4 b2:4 b2:6 b2:2 | neur, hon- neur et
 105 b3:16 | gloi-
-106 b3:4 | re !
+106 b3:4 r:12 | re !
 107 r:4 e3:3 f3:1 g3:2 c3:2 e3:2 g3:2 | // Au Sei- gneur hon- neur hon-
 108 c4:4 f3:4 e3:6 e3:2 | neur, hon- neur et
 109 d3:4 d3:4 e3:4 f3:4 | gloire, hon- neur et
@@ -434,7 +434,7 @@
 126 c3:4 r:8 b3:3 b3:1 | gneur, au Sei-
 127 a3:4 r:8 a3:3 a3:1 | gneur, au Sei-
 128 g3:4 r:8 g3:3 g3:1 | gneur, au Sei-
-129 f3:4 | gneur.
+129 f3:4 r:12 | gneur.
 130 f3:4 g3:3 f3:1 b3:3 b3:1 b3:4 | // Que tout ce qui res- pi-
 131 a3:4 b3:3 a3:1 d4:8 | re~et vit sur ter-
 132 a3:4 g3:3 a3:1 b3:8 | re,~à la lou- an-
@@ -444,7 +444,7 @@
 136 a3:6 a3:2 b3:8 | gneur hon- neur,
 137 f3:16 | gloi-
 138 f3:12 f3:4 | re~au Sei-
-139 b2:4 | gneur.
+139 b2:4 r:12 | gneur.
 
 [SOLO]
 140 d5:4 c5:3 b4:1 f5:4 d5:3 b4:1 | Of- frons à Dieu nos hom-
@@ -467,7 +467,7 @@
 157 d5:8 e5:2 e5:2 g5:3 f5:1 | faits, / de tous ses bien-
 158 f5:6 f4:2 f5:4 e5:4 | faits, / et que son
 159 d5:4 d5:3 d5:1 en5:4 d5:3 c#5:1 | nom ne pé- ris- se ja-
-160 c#5:4 | mais.
+160 c#5:4 r:12 | mais.
 161 r:12 a4:4 | // Et
 162 +a4:2 a4:2 d5:3 c#5:1 c#5:4 a4:4 | que son saint nom, / et
 163 +a4:2 a4:2 d5:3 c#5:1 c#5:4 a4:2 a4:2 | que son saint nom / ne pé-
@@ -489,72 +489,72 @@
 179 e5:4 g5:3 f5:1 f5:8 | tous ses bien- faits !
 180 b5:4 g5:3 e5:1 e5:4 d5:3 b4:1 | // et que son nom ne pé-
 181 d5:12 c5:3 c5:1 | ris- se ja-
-182 b4:4 | mais !
+182 b4:4 r:12 | mais !
 
 [S1]
 144 d5:4 c5:3 b4:1 f5:4 b4:3 b4:1 | // Of- frons à Dieu nos hom-
-145 b4:4 c5:4 d5:4 | ma- _ ges.
+145 b4:4 c5:4 d5:4 r:4 | ma- _ ges.
 154 r:8 f5:4 e5:3 d5:1 | // et que nos
 155 d5:4 d5:3 d5:1 g5:8 | cœurs se sou- vien-
-156 e5:4 | nent.
+156 e5:4 r:12 | nent.
 160 c#5:4 bn4:3 a4:1 en5:4 c#5:3 a4:1 | // Et que nos cœurs se sou-
-161 f5:8 en5:4 | vien- nent.
+161 f5:8 en5:4 r:4 | vien- nent.
 168 a4:4 g4:3 f4:1 c5:8 | // de ses bien- faits,
 169 b4:4 a4:3 g4:1 d5:8 | de ses bien- faits.
 172 r:12 f5:4 | // et
-173 +f5:2 c5:2 e5:3 d5:1 d5:4 | pros- ter- nons nous,
+173 +f5:2 c5:2 e5:3 d5:1 d5:4 r:4 | pros- ter- nons nous,
 178 c5:4 e5:3 d5:1 d5:8 | // et pro- cla- mons,
 180 d5:4 c5:3 c5:1 c5:4 b4:3 b4:1 | // et que son nom ne pé-
 181 b4:12 a4:3 a4:1 | ris- se ja-
-182 b4:4 | mais !
+182 b4:4 r:12 | mais !
 
 [S2]
 144 b4:4 a4:3 b4:1 b4:4 f4:3 f4:1 | // Of- frons à Dieu nos hom-
-145 g4:4 a4:4 b4:4 | ma- _ ges.
+145 g4:4 a4:4 b4:4 r:4 | ma- _ ges.
 154 r:8 f5:4 e5:3 d5:1 | // et que nos
 155 d5:4 c5:3 c5:1 bn4:8 | cœurs se sou- vien-
-156 c5:4 | nent.
+156 c5:4 r:12 | nent.
 160 c#5:4 bn4:3 a4:1 en5:4 c#5:3 a4:1 | // Et que nos cœurs se sou-
-161 a4:4 d5:4 c#5:4 | vien- _ nent.
+161 a4:4 d5:4 c#5:4 r:4 | vien- _ nent.
 168 a4:4 g4:3 f4:1 c5:8 | // de ses bien- faits,
 169 b4:4 a4:3 g4:1 d5:8 | de ses bien- faits.
 172 r:12 f5:4 | // et
-173 +f5:2 c5:2 c5:3 b4:1 b4:4 | pros- ter- nons nous,
+173 +f5:2 c5:2 c5:3 b4:1 b4:4 r:4 | pros- ter- nons nous,
 178 c5:4 c5:3 b4:1 b4:8 | // et pro- cla- mons,
 180 b4:4 b4:3 b4:1 a4:4 b4:3 b4:1 | // et que son nom ne pé-
 181 f4:12 f4:3 f4:1 | ris- se ja-
-182 f4:4 | mais !
+182 f4:4 r:12 | mais !
 
 [A1]
 144 f4:4 f4:3 f4:1 b4:4 d4:3 d4:1 | // Of- frons à Dieu nos hom-
-145 e4:8 d4:4 | ma- ges.
+145 e4:8 d4:4 r:4 | ma- ges.
 154 r:8 f4:4 f4:3 f4:1 | // et que nos
 155 a-4:4 a-4:3 a-4:1 g4:8 | cœurs se sou- vien-
-156 g4:4 | nent.
+156 g4:4 r:12 | nent.
 160 c#5:4 bn4:3 a4:1 c#5:4 a4:3 a4:1 | // Et que nos cœurs se sou-
-161 a4:8 a4:4 | vien- nent.
+161 a4:8 a4:4 r:4 | vien- nent.
 168 a4:4 g4:3 f4:1 c5:8 | // de ses bien- faits,
 169 b4:4 a4:3 g4:1 d5:8 | de ses bien- faits.
 172 r:12 f4:4 | // et
-173 +f4:2 f4:2 f4:3 f4:1 f4:4 | pros- ter- nons nous,
+173 +f4:2 f4:2 f4:3 f4:1 f4:4 r:4 | pros- ter- nons nous,
 178 g4:4 a4:3 b4:1 b4:8 | // et pro- cla- mons,
 180 f4:4 g4:3 g4:1 f4:4 f4:3 f4:1 | // et que son nom ne pé-
 181 f4:12 f4:3 f4:1 | ris- se ja-
-182 b3:4 | mais !
+182 b3:4 r:12 | mais !
 
 [A2]
 144 d4:4 e4:3 d4:1 d4:4 d4:3 d4:1 | // Of- frons à Dieu nos hom-
-145 e4:8 d4:4 | ma- ges.
+145 e4:8 d4:4 r:4 | ma- ges.
 154 r:8 f4:4 f4:3 f4:1 | // et que nos
 155 f4:4 f4:3 f4:1 g4:8 | cœurs se sou- vien-
-156 c4:4 | nent.
+156 c4:4 r:12 | nent.
 160 c#5:4 bn4:3 a4:1 a4:4 a4:3 a4:1 | // Et que nos cœurs se sou-
-161 a4:8 a3:4 | vien- nent.
+161 a4:8 a3:4 r:4 | vien- nent.
 168 a4:4 g4:3 f4:1 c5:8 | // de ses bien- faits,
 169 b4:4 a4:3 g4:1 d5:8 | de ses bien- faits.
 172 r:12 f4:4 | // et
-173 +f4:2 f4:2 f4:3 b3:1 b3:4 | pros- ter- nons nous,
+173 +f4:2 f4:2 f4:3 b3:1 b3:4 r:4 | pros- ter- nons nous,
 178 e4:4 f4:3 f4:1 b3:8 | // et pro- cla- mons,
 180 d4:4 e4:3 e4:1 f4:4 f4:3 f4:1 | // et que son nom ne pé-
 181 d4:12 e4:3 e4:1 | ris- se ja-
-182 d4:4 | mais !
+182 d4:4 r:12 | mais !

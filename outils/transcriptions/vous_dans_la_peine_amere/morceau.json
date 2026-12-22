@@ -1,0 +1,22 @@
+{
+  "titre": "Vous dans la peine amère qui l'invoquez comme un père (chœur)",
+  "fichier": "public/songs/Mendelssohn/Symphonie no 2 en si bémol majeur, op. 52 - Lobgesang/04 - Vous dans la peine amère qui l'invoquez comme un père (chœur).mid",
+  "source": "Mendelssohn, Lobgesang op. 52, n° 4 « Choeur », réduction chant et piano, version française, pp. 71-77. Mesures 1-2 imprimées (enchaînement avec le n° 3) laissées en silences.",
+  "armure": [[0, -2]],
+  "chiffrage": [[0, "4/4"]],
+  "levee": 0,
+  "derniere_mesure": 69,
+  "tempi": [[0, 66]],
+  "pistes": [
+    {"nom": "Soprano", "sections": ["S"]},
+    {"nom": "Alto", "sections": ["A"]},
+    {"nom": "Ténor", "sections": ["T"], "transposition": -12},
+    {"nom": "Basse", "sections": ["B"]}
+  ],
+  "entete_paroles": [
+    "Mendelssohn, Lobgesang op. 52, n° 4 — Vous dans la peine amère qui l'invoquez comme un père (chœur)",
+    "Paroles françaises de la réduction chant et piano, une syllabe par note du MIDI.",
+    "Fichier produit par outils/transcriptions/partition.py (dossier vous_dans_la_peine_amere).",
+    "« _ » = la syllabe tient une note de plus ; « ~ » = élision (deux syllabes sur une note)."
+  ]
+}

@@ -1,0 +1,49 @@
+# Mendelssohn, Lobgesang op. 52, n° 4 — Vous dans la peine amère qui l'invoquez comme un père (chœur)
+# Paroles françaises de la réduction chant et piano, une syllabe par note du MIDI.
+# Fichier produit par outils/transcriptions/partition.py (dossier vous_dans_la_peine_amere).
+# « _ » = la syllabe tient une note de plus ; « ~ » = élision (deux syllabes sur une note).
+
+[Soprano]
+Vous dans la pei-ne a-mè-re, qui l'in-vo-quez__ com-me un pè-re,
+Vous qu'il_ ra-che-ta par son sang,_ pri-ez le Dieu__ bien-fai-sant,
+louez Dieu, louez Dieu, Dieu_ tout puis-sant!
+Dans no-tre pei-ne a-me-re.
+Il comp-te-ra les maux, il comp-te-ra les maux__ que vous au-rez souf-ferts,___
+que vous au-rez_ souf-ferts, les maux_____ que vous au-rez souf-ferts,__
+vous qu'il ra-che-ta par son sang, pri-ez le Dieu_ bien-fai-sant,___
+Il vous don-na son sang, pri-ez, pri-ez, Dieu bien-fai-sant,
+Dieu bien-fai-sant._
+
+[Alto]
+Vous qu'il_ ra-che-ta par son sang,_____ pri-ez le Dieu bien-fai-sant,
+louez Dieu, louez Dieu, Dieu_ tout__ puis-sant!___
+Dans no-tre pei-ne a-me-re.___
+Il comp-te-ra les maux que vous au-rez souf-ferts,
+il comp-te-ra les maux_ que vous au-rez___ souf-ferts,__
+que vous au-rez__ souf-ferts,_
+Vous tous____ pri-ez, pri-ez le Dieu bien-fai-sant,
+Il vous don-na son sang, pri-ez, Dieu_ bien-fai-sant,
+Dieu_____ bien-fai-sant.___
+
+[Ténor]
+Vous dans____ la pei-ne a-mè-re,_____ qui l'in-vo-quez____ com-me un pè-re,
+pri-ez le Dieu puis-sant, pri-ez le Dieu bien-fai-sant,_
+louez_ Dieu,__ louez Dieu, Dieu tout puis-sant!_
+Il comp-te-ra les maux que vous au-rez souf-ferts,___
+que vous au-rez souf-ferts,
+que vous au-rez__ souf-ferts,____ les maux_______ souf-ferts,___
+Vous qu'il______ ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,_____
+pri-ez Dieu,
+pri-ez le Dieu__ bien-fai-sant, pri-ez, pri-ez, Dieu bien-fai-sant,_________
+Dieu_______ bien-fai-sant._
+
+[Basse]
+Vous qu'il_____ ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,
+louez Dieu, louez Dieu, Dieu tout_________ puis-sant!____
+In-vo-quez-le tous, com-me un pè-re, com-me un pè-re,
+Il comp-te-ra les maux__ que vous au-rez souf-ferts,
+maux que vous au-rez__ souf-ferts, que vous au-rez souf-ferts,
+tous les maux,
+Vous qu'il ra-che-ta par son sang, pri-ez le Dieu bien-fai-sant,__
+pri-ez le Dieu bien-fai-sant, pri-ez, pri-ez, Dieu__ bien-fai-sant,
+Dieu___ bien-fai-sant.__

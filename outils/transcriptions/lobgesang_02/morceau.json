@@ -1,0 +1,29 @@
+{
+  "titre": "Lobgesang, n° 2 - Gloire au Dieu tout-puissant",
+  "source": "Mendelssohn, Lobgesang op. 52, n° 2, réduction chant et piano, version française, pp. 44-66",
+  "armure": [[0, -2]],
+  "chiffrage": [[0, "4/4"]],
+  "levee": 4,
+  "derniere_mesure": 185,
+  "tempi": [[0, 100], [32, 108], [50, 132], [139, 104]],
+  "nuances_piano": [
+    [0, 48], [8, 58], [13, 66], [17, 78], [140, 46], [144, 70], [145, 52], [154, 68], [156, 50],
+    [160, 72], [162, 50], [168, 72], [170, 46], [172, 66], [174, 50], [178, 72], [179, 52],
+    [180, 72], [181, 52], [182, 72], [183, 60], [184, 50], [185, 40]
+  ],
+  "pistes": [
+    {"nom": "Soprano solo", "sections": ["SOLO"]},
+    {"nom": "Soprano I", "sections": ["S", "S1"]},
+    {"nom": "Soprano II", "sections": ["S", "S2"]},
+    {"nom": "Alto I", "sections": ["A", "A1"]},
+    {"nom": "Alto II", "sections": ["A", "A2"]},
+    {"nom": "Ténor", "sections": ["T"], "transposition": -12},
+    {"nom": "Basse", "sections": ["B"]}
+  ],
+  "entete_paroles": [
+    "Mendelssohn, Lobgesang op. 52, n° 2 — Gloire au Dieu tout-puissant (chœur et piano)",
+    "Paroles françaises de la réduction chant et piano, une syllabe par note du MIDI.",
+    "Fichier produit par outils/transcriptions/partition.py (dossier lobgesang_02).",
+    "« _ » = la syllabe tient une note de plus ; « ~ » = élision (deux syllabes sur une note)."
+  ]
+}

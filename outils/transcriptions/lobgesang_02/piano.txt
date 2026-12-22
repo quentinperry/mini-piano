@@ -1,4 +1,4 @@
-# Accompagnement de piano (format décrit dans lobgesang_02_gloire_au_dieu.py) : mesure main droite @ main gauche
+# Accompagnement de piano (format : .claude/skills/transcrire-partition/FORMAT.md) : mesure main droite @ main gauche
 
 0 r:4 @ r:3 d2d3:1
 1 r:16 @ d2d3;*3 d2d3:3 d2d3f3a3:1

@@ -1,0 +1,208 @@
+# Voix de « Vous dans la peine amère » (Mendelssohn, Lobgesang op. 52, n° 4).
+# Mesures 1-2 : silences (les notes imprimées sont l'enchaînement avec le morceau précédent, ignorées).
+# T : le ténor chante d'abord seul (ouverture), puis avec le chœur ; écrit en clé de sol, transposition -12.
+
+[S]
+1 r:16 |
+2 r:16 |
+24 g4:4 g4:2 g4:2 g4:4 b-4:4 | / Vous dans la pei- ne
+25 d5:6 e-5:2 d5:8 | a- mè- re,
+26 c#5:4 d5:4 b-4:6 b-4:2 | qui l'in- vo- quez
+27 a4:6 g4:2 g4:4 f#4:4 | _ _ com- me
+28 g4:4 b-4:4 a4:8 | un pè- re,
+29 a4:4 d5:4 c#5:8 | / Vous qu'il _
+30 +c#5:4 f5:4 d5:4 en5:4 | ra- che- ta
+31 c#5:8 d5:8 | par son
+34 a4:4 a4:2 a4:2 a4:4 g4:4 | sang, _ pri- ez le
+35 f4:6 en4:2 d4:8 | Dieu _ _
+37 r:12 g4:4 | bien-
+38 f5:4 e-5:4 d5:4 c5:4 | fai- sant, / louez Dieu,
+39 c5:4 bn4:8 bn4:4 | louez Dieu, Dieu
+40 c5:12 c5:4 | _ tout
+41 e-5:4 d5:4 c5:4 b-4:4 | puis- sant! / Dans no-
+42 a4:4 g5:4 f5:4 e-5:4 | tre pei- ne a-
+43 e-5:4 d5:4 r:4 b-4:4 | me- re. / Il
+44 c#5:4 c#5:4 c#5:4 c#5:4 | comp- te- ra les
+45 c#5:4 c5:8 c5:4 | maux, il comp-
+46 c5:4 c5:4 f5:4 e-5:4 | te- ra les maux
+47 e-5:8 d5:8 | _ _
+48 +d5:4 c5:4 c5:4 b-4:4 | que vous au-
+49 b-4:4 a4:4 a4:4 g4:4 | rez souf- ferts, _
+50 g4:4 g4:2 g4:2 g4:4 b-4:4 | _ _ / que vous au-
+51 d5:6 e-5:2 d5:8 | rez _ souf-
+52 c5:4 b-4:4 a4:4 c5:4 | ferts, les maux _
+53 bn4:4 c5:4 d5:2 bn4:2 g4:4 | _ _ _ _ que
+54 g5:8 f5:4 e-5:4 | vous au- rez
+55 d5:4 f5:4 e-5:6 d5:2 | souf- ferts, _ _
+56 c5:4 c5:4 b-4:4 a4:4 | / vous qu'il ra- che-
+57 a4:8 b-4:8 | ta par
+58 g5:8 f5:4 e-5:4 | son sang, pri-
+59 d5:4 f5:4 e-5:6 d5:2 | ez le Dieu _
+60 c5:4 c5:4 b-4:4 a4:4 | bien- fai- sant, _
+61 a4:8 g4:8 | _ _
+63 r:12 g4:4 | / Il
+64 g4:4 g4:4 g4:4 g4:4 | vous don- na son
+65 d5:8 b-4:4 g4:4 | sang, pri- ez,
+66 g4:4 a4:4 bn4:4 c5:4 | pri- ez, Dieu bien-
+67 d5:6 d5:2 d5:4 c5:4 | fai- sant, Dieu bien-
+68 b-4:12 a4:4 | fai- sant.
+69 g4:8 r:8 | _
+
+[A]
+1 r:16 |
+2 r:16 |
+24 g4:4 g4:2 g4:2 g4:4 g4:4 | / Vous qu'il _ ra- che-
+25 a4:6 a4:2 d4:8 | ta par son
+26 g4:4 g4:4 g4:6 g4:2 | sang, _ _ _
+27 en4:6 en4:2 d4:4 d4:4 | _ _ pri- ez
+28 d4:4 g4:4 g4:8 | le Dieu bien-
+29 f4:4 f4:4 g4:8 | fai- sant, / louez
+30 a4:8 f4:4 g4:4 | Dieu, louez Dieu,
+31 en4:8 f4:8 | Dieu _
+34 f4:4 f4:2 f4:2 f4:4 en4:4 | tout _ _ puis- sant!
+35 d4:6 c#4:2 d4:8 | _ _ _
+36 r:12 f4:4 | / Dans
+37 a-4:4 g4:4 f4:4 e-4:4 | no- tre pei- ne
+38 f4:4 g4:4 a-4:6 a-4:2 | a- me- re. _
+39 g4:6 a-4:2 g4:8 | _ _ / Il
+40 r:4 g4:4 c5:4 b-4:4 | comp- te- ra
+41 a4:4 b-4:4 c5:8 | les maux que
+42 +c5:4 a4:4 r:4 f4:4 | vous au-
+43 a-4:4 a-4:4 a-4:4 a-4:4 | rez souf- ferts, / il
+44 a-4:4 g4:4 f4:4 en4:4 | comp- te- ra les
+45 en4:8 f4:8 | maux _
+46 +f4:8 f#4:8 | que
+47 f4:4 c5:4 b-4:4 a-4:4 | vous au- rez _
+48 g4:4 g4:4 r:8 | _ _
+49 r:4 f#4:4 f#4:6 g4:2 | souf- ferts, _
+50 g4:4 r:8 d4:4 | _ que
+51 f#4:6 f#4:2 f#4:4 g4:4 | vous au- rez _
+52 g4:16 | _
+53 +g4:8 g4:4 r:4 | souf-
+54 c5:6 b-4:2 a4:4 g4:4 | ferts, _ / Vous tous
+55 f4:4 a-4:4 g4:6 g4:2 | _ _ _ _
+56 g4:4 g4:4 g4:4 g4:4 | pri- ez, pri- ez
+57 f#4:8 g4:8 | le Dieu
+58 b-4:8 a4:4 g4:4 | bien- fai- sant,
+59 f4:4 a-4:4 g4:4 f4:4 | / Il vous don- na
+60 e-4:4 g4:4 g4:4 g4:4 | son sang, pri- ez,
+61 f#4:8 g4:8 | Dieu _
+63 r:12 g4:4 | bien-
+64 g4:4 g4:4 g4:4 g4:4 | fai- sant, Dieu _
+65 b-4:8 g4:4 g4:4 | _ _ _
+66 g4:16 | _
+67 +g4:6 g4:2 g4:4 a4:4 | bien- fai- sant.
+68 g4:8 f#4:8 | _ _
+69 g4:8 r:8 | _
+
+[T]
+1 r:16 |
+2 r:16 |
+3 r:12 b-4:4 | / Vous
+4 g5:8 f5:8 | dans _
+5 e-5:8 d5:8 | _ _
+6 c5:16 | _
+7 e-5:12 e-5:4 | la pei-
+8 d5:16 | ne
+9 +d5:4 a4:4 b-4:4 d5:2 c5:2 | a- mè- re, _
+10 b-4:8 a4:6 g4:2 | _ _ _
+11 g4:8 r:8 | _
+12 d5:12 a4:4 | qui l'in-
+13 b-4:8 r:8 | vo-
+14 d5:12 a4:4 | quez _
+15 b-4:8 r:4 d4:4 | _ _
+16 g4:4 a4:4 b-4:4 c5:4 | _ com- me un
+17 d5:16 | pè-
+18 g4:4 r:12 | re,
+20 g4:4 g4:2 g4:2 g4:4 b-4:4 | / pri- ez le Dieu puis-
+21 d5:6 e-5:2 d5:8 | sant, pri- ez
+22 c5:4 b-4:4 a4:4 c5:4 | le Dieu bien- fai-
+23 b-4:6 a4:2 g4:4 f#4:4 | sant, _ / louez _
+24 r:8 d5:4 d5:2 d5:2 | Dieu, _ _
+25 d5:4 c5:4 b-4:8 | louez Dieu, Dieu
+26 b-4:4 g4:4 en5:6 en5:2 | tout puis- sant! _
+27 en5:4 c#5:4 a4:4 a4:4 | / Il comp- te- ra
+28 d5:4 d5:4 en5:8 | les maux que
+29 a4:4 b-4:4 b-4:8 | vous au- rez
+30 a4:8 d5:4 b-4:4 | souf- ferts, _
+31 a4:8 a4:8 | _ _
+35 r:12 d5:4 | que
+36 f5:4 e-5:4 d5:4 c5:4 | vous au- rez souf-
+37 c5:4 bn4:8 c5:4 | ferts, / que vous
+38 d5:4 e-5:4 f5:6 f5:2 | au- rez _ _
+39 e-5:4 d5:8 f5:4 | souf- ferts, _
+40 e-5:4 d5:4 c5:8 | _ _ _
+41 +c5:4 d5:4 e-5:4 g5:4 | les maux _
+42 f5:4 e-5:4 d5:4 c5:4 | _ _ _ _
+43 b-4:8 b-4:8 | _ _
+44 r:4 b-4:4 b-4:4 b-4:4 | souf- ferts, _
+45 b-4:8 c5:8 | _ _
+48 g4:4 g4:2 g4:2 g4:4 b-4:4 | / Vous qu'il _ _ _
+49 d5:6 e-5:2 d5:8 | _ _ _
+50 +d5:4 c5:4 c5:4 b-4:4 | ra- che- ta
+51 b-4:4 a4:4 a4:4 g4:4 | par son sang, pri-
+52 r:4 g4:4 e-5:4 c5:4 | ez le Dieu
+53 f5:4 e-5:4 d5:8 | bien- fai- sant,
+54 e-5:6 d5:2 c5:4 c5:4 | _ _ _ _
+55 d5:8 r:4 f5:4 | _ pri-
+56 e-5:4 c5:4 d5:4 e-5:4 | ez Dieu, / pri- ez
+57 c5:8 b-4:8 | le Dieu
+58 e-5:6 d5:2 c5:4 c5:4 | _ _ bien- fai-
+59 d5:4 c5:4 b-4:4 a-4:4 | sant, pri- ez, pri-
+60 g4:4 g4:4 b-4:4 e-5:4 | ez, Dieu bien- fai-
+61 d5:6 c5:2 b-4:4 g4:4 | sant, _ _ _
+62 g4:4 g4:4 g4:4 g4:4 | _ _ _ _
+63 d5:8 b-4:4 r:4 | _ _
+65 r:12 g4:4 | Dieu
+66 bn4:4 c5:4 d5:4 e-5:4 | _ _ _ _
+67 f5:6 f5:2 e-5:4 e-5:4 | _ _ _ bien-
+68 d5:12 c5:4 | fai- sant.
+69 b-4:8 r:8 | _
+
+[B]
+1 r:16 |
+2 r:16 |
+24 g3:4 g3:2 g3:2 b-3:4 g3:4 | / Vous qu'il _ _ _
+25 f#3:6 f#3:2 g3:8 | _ _ ra-
+26 en3:4 d3:4 c#3:4 d3:4 | che- ta par son
+27 c#3:4 a2:4 d3:4 d3:4 | sang, pri- ez le
+28 b-2:4 g2:4 c#3:8 | Dieu bien- fai-
+29 d3:4 d3:4 en3:8 | sant, / louez Dieu,
+30 f3:8 b-3:4 g3:4 | louez Dieu, Dieu
+31 a3:8 d3:8 | tout _
+32 d3:4 d3:2 d3:2 d3:4 f3:4 | _ _ _ _ _
+33 a3:6 b-3:2 a3:8 | _ _ _
+34 +a3:4 f3:4 b-3:4 b-3:4 | puis- sant! _
+35 a3:6 a3:2 d3:8 | _ _ _
+37 r:12 c3:4 | / In-
+38 a-3:4 g3:4 f3:4 f3:4 | vo- quez- le tous,
+39 g3:8 g3:4 g3:4 | com- me un
+40 c4:4 b-3:4 a3:4 g3:4 | pè- re, com- me
+41 f3:16 | un
+42 +f3:4 f3:4 g3:4 a3:4 | pè- re, / Il
+43 b-3:8 b-2:4 b-2:4 | comp- te- ra
+44 e-3:8 f3:4 g3:4 | les maux _
+45 a-3:12 a-3:4 | _ que
+46 a3:8 a3:8 | vous au-
+47 b-3:8 b-3:4 b-2:4 | rez souf- ferts,
+48 e-3:8 d3:8 | / maux que
+49 c3:8 b-2:8 | vous au-
+50 e-3:4 e-3:2 e-3:2 d3:4 d3:4 | rez _ _ souf- ferts,
+51 c3:6 c3:2 b-2:8 | que vous au-
+52 e-3:4 d3:4 c3:4 e-3:4 | rez souf- ferts, tous
+53 d3:4 c3:4 bn2:8 | les maux, / Vous
+54 c3:4 e-3:4 f3:4 a3:4 | qu'il ra- che- ta
+55 b-3:8 bn3:8 | par son
+56 c4:4 e-3:4 d3:4 c3:4 | sang, pri- ez le
+57 d3:8 g3:8 | Dieu bien-
+58 g3:8 a3:4 a3:4 | fai- sant, _
+59 b-3:12 b-2:4 | _ / pri-
+60 e-3:4 e-3:4 d3:4 c3:4 | ez le Dieu bien-
+61 d3:8 g2:4 g3:4 | fai- sant, pri-
+62 g3:4 g3:4 g3:4 g3:4 | ez, pri- ez, Dieu
+63 b-3:8 g3:4 r:4 | _ _
+65 r:12 g3:4 | bien-
+66 f3:4 e-3:4 d3:4 c3:4 | fai- sant, Dieu _
+67 bn2:6 bn2:2 c3:4 c3:4 | _ _ bien- fai-
+68 d3:8 d3:8 | sant. _
+69 g2:8 r:8 | _

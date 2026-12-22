@@ -1,6 +1,6 @@
 # Mendelssohn, Lobgesang op. 52, n° 2 — Gloire au Dieu tout-puissant (chœur et piano)
 # Paroles françaises de la réduction chant et piano, une syllabe par note du MIDI.
-# Fichier produit par outils/transcriptions/lobgesang_02_gloire_au_dieu.py.
+# Fichier produit par outils/transcriptions/partition.py (dossier lobgesang_02).
 # « _ » = la syllabe tient une note de plus ; « ~ » = élision (deux syllabes sur une note).
 
 [Soprano solo]

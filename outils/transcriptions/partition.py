@@ -1,6 +1,7 @@
 """Partition chœur + piano transcrite en texte -> MIDI avec paroles + .paroles.txt.
 
-Usage : python3 outils/transcriptions/partition.py <dossier> "public/songs/.../Titre.mid"
+Usage : python3 outils/transcriptions/partition.py <dossier> [sortie.mid]
+Sans second argument, écrit le « fichier » indiqué dans morceau.json.
 
 <dossier> contient morceau.json, voix.txt et, s'il y a un accompagnement,
 piano.txt. Format : .claude/skills/transcrire-partition/FORMAT.md
@@ -18,6 +19,8 @@ from fractions import Fraction
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from satb import PPQ, meta, vlq  # noqa: E402
+
+RACINE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../.."))
 
 SIX = PPQ // 4  # durées comptées en doubles croches
 NATUREL = {"c": 0, "d": 2, "e": 4, "f": 5, "g": 7, "a": 9, "b": 11}
@@ -49,6 +52,7 @@ class Morceau:
         for m in range(1, self.derniere + 1):
             num, den = map(int, en_vigueur(c["chiffrage"], m).split("/"))
             self.debuts[m + 1] = self.debuts[m] + duree(str(Fraction(16 * num, den)))
+        self.passages = self._lire_deroule()
         self.voix = self._lire_voix()
         self.piano = self._lire_piano()
 
@@ -87,10 +91,76 @@ class Morceau:
         deja.append(m)
         return m
 
+    # ----- déroulé : ordre dans lequel les mesures écrites sont jouées -----
+
+    def _lire_deroule(self):
+        """[(première, dernière, couplet, silence après)]"""
+        toutes = [self.premiere, self.derniere]
+        out = []
+        for p in self.cfg.get("deroule", [{"mesures": toutes}]):
+            inconnues = set(p) - {"mesures", "couplet", "silence"}
+            assert not inconnues, f"déroulé : clés inconnues {sorted(inconnues)}"
+            a, b = p["mesures"]
+            assert self.premiere <= a <= b <= self.derniere, f"déroulé : mesures {a}-{b} hors du morceau"
+            out.append((a, b, p.get("couplet", 1), duree(str(p.get("silence", 0)))))
+        jouees = {m for a, b, _, _ in out for m in range(a, b + 1)}
+        oubli = sorted(set(range(self.premiere, self.derniere + 1)) - jouees)
+        assert not oubli, f"déroulé : mesures jamais jouées {oubli}"
+        return out
+
+    def _enchaine(self, i):
+        """Le passage i suit-il le précédent sans saut ni silence ?"""
+        return 0 < i < len(self.passages) and self.passages[i - 1][1] + 1 == self.passages[i][0] \
+            and not self.passages[i - 1][3]
+
+    def jouer(self):
+        """[(indice, première, dernière, couplet, décalage)] : temps joué = temps écrit + décalage."""
+        t, out = 0, []
+        for i, (a, b, couplet, silence) in enumerate(self.passages):
+            out.append((i, a, b, couplet, t - self.debut(a)))
+            t += self.debut(b + 1) - self.debut(a) + silence
+        return out
+
+    def derouler(self, notes, quoi):
+        """Notes (début, durée, …) dans l'ordre joué : [(indice, couplet, décalage, note)]"""
+        out = []
+        for i, a, b, couplet, dec in self.jouer():
+            x, y = self.debut(a), self.debut(b + 1)
+            for n in notes:
+                s, e = n[0], n[0] + n[1]
+                assert not s < x < e or self._enchaine(i), f"{quoi} : note tenue coupée par le saut à la mesure {a}"
+                if x <= s < y:
+                    assert e <= y or self._enchaine(i + 1), f"{quoi} : note tenue coupée par le saut après la mesure {b}"
+                    out.append((i, couplet, dec, n))
+        return out
+
+    def table_jouee(self, table):
+        """Table [[mesure, valeur], …] -> [(temps joué, valeur)], sans répétition."""
+        out = []
+        for _, a, b, _, dec in self.jouer():
+            for m in range(a, b + 1):
+                v = en_vigueur(table, m)
+                if not out or out[-1][1] != v:
+                    out.append((self.debut(m) + dec, v))
+        return out
+
     # ----- voix -----
 
+    def _syllabes(self, texte, attaques, ou):
+        """Une (marque, syllabe) par note attaquée."""
+        out, marque = [], ""
+        for mot in re.sub(r" ([!?;:])", r"~\1", texte).split():
+            if mot in ("/", "//"):
+                marque = mot
+            else:
+                out.append((marque, mot))
+                marque = ""
+        assert len(out) >= attaques, f"{ou} : il manque des syllabes ({len(out)} pour {attaques} notes)"
+        assert len(out) == attaques and not marque, f"{ou} : syllabes en trop {[s for _, s in out[attaques:]] or marque}"
+        return out
+
     def _lire_voix(self):
-        """{section: [(début, durée, hauteur, (marque, syllabe))]}"""
+        """{section: [(début, durée, hauteurs, ((marque, syllabe) par couplet))]}"""
         sections, cur, deja, nom = {}, None, [], ""
         for ligne in self._lignes("voix.txt"):
             if ligne.startswith("["):
@@ -98,44 +168,67 @@ class Morceau:
                 assert nom not in sections, f"section [{nom}] en double"
                 cur, deja = sections.setdefault(nom, []), []
                 continue
-            musique, _, texte = ligne.partition("|")
+            musique, *textes = ligne.split("|")
             num, *notes = musique.split()
             m = self._numero(num, deja, f"[{nom}]")
             ou = f"[{nom}] mesure {m}"
-            syl = re.sub(r" ([!?;:])", r"~\1", texte).split()
-            t, marque = self.debut(m), ""
+            attaques = sum(not n.startswith(("r:", "+")) for n in notes)
+            couplets = [self._syllabes(x, attaques, f"{ou}, couplet {i}" if len(textes) > 1 else ou)
+                        for i, x in enumerate(textes or [""], 1)]
+            voulus = {c for a, b, c, _ in self.passages if a <= m <= b}
+            assert len(couplets) == 1 or voulus <= set(range(1, len(couplets) + 1)), (
+                f"{ou} : {len(couplets)} couplets écrits, le déroulé demande {sorted(voulus)}")
+            assert len(couplets) == 1 or len(couplets) <= max(voulus), (
+                f"{ou} : {len(couplets)} couplets écrits, le déroulé s'arrête au {max(voulus)}")
+            paroles = iter(zip(*couplets))
+            t = self.debut(m)
             for tok in notes:
                 liee = tok.startswith("+")
                 h, d = tok.lstrip("+").split(":")
                 d = duree(d)
                 if h != "r":
-                    (hauteur,) = self.accord(h, m)
+                    hauteurs = self.accord(h, m)
                     if liee:
                         assert cur, f"{ou} : liaison sans note ({tok})"
                         s0, d0, h0, x0 = cur[-1]
-                        assert h0 == hauteur and s0 + d0 == t, f"{ou} : liaison sans note ({tok})"
+                        assert h0 == hauteurs and s0 + d0 == t, f"{ou} : liaison sans note ({tok})"
                         cur[-1] = (s0, d0 + d, h0, x0)
                     else:
-                        while syl and syl[0] in ("/", "//"):
-                            marque = syl.pop(0)
-                        assert syl, f"{ou} : il manque des syllabes"
-                        cur.append((t, d, hauteur, (marque, syl.pop(0))))
-                        marque = ""
+                        cur.append((t, d, hauteurs, next(paroles)))
                 t += d
-            assert not syl, f"{ou} : syllabes en trop {syl}"
             assert t == self.debut(m + 1), f"{ou} : {t - self.debut(m)} doubles croches au lieu de {self.longueur(m)}"
         return sections
 
     def pistes(self):
-        """[(nom, notes)] : sections enchaînées et transposées à la hauteur réelle."""
+        """[(nom, notes)] telles qu'écrites : sections enchaînées, à la hauteur réelle."""
         out = []
         for p in self.cfg["pistes"]:
             tr = p.get("transposition", 0)
-            notes = [(s, d, h + tr, x) for sec in p["sections"] for s, d, h, x in self.voix[sec]]
+            notes = [(s, d, tuple(q + tr for q in h), x) for sec in p["sections"] for s, d, h, x in self.voix[sec]]
             for a, b in zip(notes, notes[1:]):
                 assert a[0] + a[1] <= b[0], f"{p['nom']} : sections qui se chevauchent, mesure {self.mesure_de(b[0])}"
-            out.append((p["nom"], couper_lignes(notes)))
+            out.append((p["nom"], notes))
         return out
+
+    def pistes_jouees(self):
+        """[(nom, notes)] dans l'ordre joué, chaque note avec sa (marque, syllabe)."""
+        out = []
+        for nom, notes in self.pistes():
+            jouees, avant = [], None
+            for i, couplet, dec, (s, d, h, x) in self.derouler(notes, nom):
+                marque, syl = x[0] if len(x) == 1 else x[couplet - 1]
+                if avant is not None and i != avant and not self._enchaine(i):
+                    marque = "//"
+                avant = i
+                jouees.append((s + dec, d, h, (marque, syl)))
+            out.append((nom, couper_lignes(jouees)))
+        return out
+
+    def piano_joue(self):
+        """[(début, fin, hauteur, vélocité)] dans l'ordre joué."""
+        nuances = self.cfg.get("nuances_piano", [[0, 66]])
+        return [(s + dec, s + d + dec, h, en_vigueur(nuances, self.mesure_de(s)))
+                for _, _, dec, (s, d, h) in self.derouler([(s, e - s, h) for s, e, h in self.piano], "piano")]
 
     # ----- piano -----
 
@@ -263,26 +356,24 @@ def paroles_texte(notes):
 def ecrire(mo, chemin):
     c = mo.cfg
     tete = [(0, 0, meta(3, c["titre"].encode("utf-8")))]
-    for m, ch in c["chiffrage"]:
+    for s, ch in mo.table_jouee(c["chiffrage"]):
         num, den = map(int, ch.split("/"))
-        tick = 0 if m <= 1 else round(mo.debut(m) * SIX)
-        tete.append((tick, 1, meta(0x58, bytes([num, den.bit_length() - 1, 24, 8]))))
-    for m, k in c["armure"]:
-        tete.append((0 if m <= 1 else round(mo.debut(m) * SIX), 1, meta(0x59, bytes([k % 256, 0]))))
-    for m, bpm in c["tempi"]:
-        tete.append((round(mo.debut(m) * SIX), 2, meta(0x51, round(60_000_000 / bpm).to_bytes(3, "big"))))
+        tete.append((round(s * SIX), 1, meta(0x58, bytes([num, den.bit_length() - 1, 24, 8]))))
+    for s, k in mo.table_jouee(c["armure"]):
+        tete.append((round(s * SIX), 1, meta(0x59, bytes([k % 256, 0]))))
+    for s, bpm in mo.table_jouee(c["tempi"]):
+        tete.append((round(s * SIX), 2, meta(0x51, round(60_000_000 / bpm).to_bytes(3, "big"))))
     pistes, texte = [piste(tete)], [f"# {x}" for x in c["entete_paroles"]]
-    voix = mo.pistes()
+    voix = mo.pistes_jouees()
     for canal, (nom, notes) in zip(CANAUX, voix):
         ev = [(0, 0, meta(3, nom.encode("utf-8")))]
-        ev += evenements([(s, s + d, h, NOTE_VOIX) for s, d, h, _ in notes], canal)
+        ev += evenements([(s, s + d, q, NOTE_VOIX) for s, d, h, _ in notes for q in h], canal)
         pistes.append(piste(ev + paroles_midi(notes)))
         texte.append(f"\n[{nom}]\n{paroles_texte(notes)}".rstrip())
         print(f"{nom} : {len(notes)} notes")
     if mo.piano:
-        nuances = c.get("nuances_piano", [[0, 66]])
         ev = [(0, 0, meta(3, b"Piano"))]
-        ev += evenements([(s, e, h, en_vigueur(nuances, mo.mesure_de(s))) for s, e, h in mo.piano], CANAUX[len(voix)])
+        ev += evenements(mo.piano_joue(), CANAUX[len(voix)])
         pistes.append(piste(ev))
         print(f"Piano : {len(mo.piano)} notes")
     with open(chemin, "wb") as f:
@@ -292,9 +383,10 @@ def ecrire(mo, chemin):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
     try:
-        ecrire(Morceau(sys.argv[1]), sys.argv[2])
+        morceau = Morceau(sys.argv[1])
+        ecrire(morceau, sys.argv[2] if len(sys.argv) == 3 else os.path.join(RACINE, morceau.cfg["fichier"]))
     except AssertionError as e:
         sys.exit(f"ERREUR {e}")

@@ -98,6 +98,10 @@ chaque piste.
 
 ### Vérifier l'alignement
 
+L'[éditeur de paroles](https://quentinperry.github.io/mini-piano/editeur-paroles/)
+montre chaque syllabe sous sa note et permet de corriger directement : ouvrir le
+morceau, corriger, puis « Télécharger .paroles.txt » et déposer le fichier ici.
+
 Sous les paroles, l'app signale un décalage : « 12 notes de la piste sans
 syllabe » (il manque du texte, ou une vocalise sans `_`) ou « 3 syllabes de
 plus que de notes » (syllabe en trop, ou `_` en trop). Le plus simple est de

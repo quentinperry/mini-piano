@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/generate-sw-manifest.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test src/editeur-paroles/doc.test.js"
   },
   "dependencies": {
     "react": "^18.3.1",

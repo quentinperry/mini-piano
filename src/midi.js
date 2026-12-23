@@ -199,11 +199,13 @@ export function parseMidi(buffer) {
         velocity: n.velocity,
         start: tickToSec(n.startTick),
         end: tickToSec(n.endTick),
+        tick: n.startTick,
+        endTick: n.endTick,
       }))
       .sort((a, b) => a.start - b.start);
     for (const n of notes) if (n.end > duration) duration = n.end;
     const lyrics = t.lyrics.map((l) => ({ time: tickToSec(l.tick), text: l.text }));
-    tracks.push({ name: t.name || "Piste " + (i + 1), notes, lyrics });
+    tracks.push({ name: t.name || "Piste " + (i + 1), index: i, notes, lyrics });
   });
   if (tracks.length === 0) {
     throw new Error("Ce fichier MIDI ne contient aucune note.");

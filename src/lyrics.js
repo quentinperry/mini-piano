@@ -124,14 +124,14 @@ function tokenizeLine(text) {
 }
 
 // Notes d'une piste regroupées par attaque (un accord = un seul temps).
-function noteOnsets(notes) {
+export function noteOnsets(notes) {
   const out = [];
   for (const n of notes) {
     const last = out[out.length - 1];
     if (last && n.start - last.start < 0.03) {
       if (n.end > last.end) last.end = n.end;
     } else {
-      out.push({ start: n.start, end: n.end });
+      out.push({ start: n.start, end: n.end, tick: n.tick });
     }
   }
   return out;
@@ -284,7 +284,7 @@ export function linesFromMidiLyrics(rawEvents, notes = []) {
     const breakAfter = /[\r\n]$/.test(t);
     t = t.replace(/[\r\n]+/g, "");
     const word = t.replace(/\s+$/, "");
-    const clean = word.replace(/-$/, "");
+    const clean = word.replace(/-$/, "").replace(/~/g, " "); // « ~ » : élision
     const next = events[idx + 1];
     // Sans marques de fin de ligne dans le fichier, les lignes suivent la
     // musique : respiration, ponctuation, majuscule, longueur.

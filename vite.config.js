@@ -68,6 +68,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: fileURLToPath(new URL("./index.html", import.meta.url)),
+        "editeur-paroles": fileURLToPath(new URL("./editeur-paroles/index.html", import.meta.url)),
         "solfege-trainer": fileURLToPath(new URL("./solfege-trainer/index.html", import.meta.url)),
       },
     },

@@ -15,7 +15,7 @@ notes en notation solfège (Do, Ré, Mi…), avec un son de piano synthétisé e
 - L'écran reste allumé pendant la lecture d'un morceau
 - Éditeur de paroles (page séparée, [`/editeur-paroles/`](https://quentinperry.github.io/mini-piano/editeur-paroles/)) : ouvre un MIDI, une partition MusicXML (`.mxl`, `.musicxml`) ou un morceau de la bibliothèque, montre chaque syllabe sous sa note et ce que déplace chaque correction ; écoute, brouillon gardé sur l'appareil, export en `.paroles.txt` ou dans le fichier d'origine (code dans `src/editeur-paroles/`, vérifié par `npm test`)
 - Outil `outils/pdf2paroles` : extrait les paroles d'une partition PDF par pupitre et les aligne sur le MIDI (voir son README)
-- Bibliothèque de morceaux intégrés : les fichiers MIDI déposés dans `public/songs/`, rangés en dossiers (compositeur, œuvre…), avec fil d'Ariane, recherche et dernier dossier retenu (voir « Ajouter des morceaux intégrés »)
+- Bibliothèque de morceaux intégrés : les fichiers MIDI déposés dans un dossier Google Drive, rangés en dossiers (compositeur, œuvre…), avec fil d'Ariane, recherche et dernier dossier retenu (voir « Ajouter des morceaux intégrés »)
 - Notation solfège + équivalent international + fréquence affichée
 - Son de vrai piano : échantillons du *Salamander Grand Piano* (Alexander Holm, CC BY 3.0), une note toutes les tierces mineures du La1 au Do7 (≈ 0,9 Mo, téléchargés au premier son puis disponibles hors ligne), avec une réverbération de salle discrète ; timbre « Synthé » au choix (synthèse Web Audio, rien à télécharger), utilisé aussi le temps du chargement
 - Jouable à la souris, au toucher, ou au clavier **AZERTY** : rangée du bas pour les blanches (Q S D F G H J K L M W X C V B), rangée du haut pour les noires
@@ -25,16 +25,22 @@ notes en notation solfège (Do, Ré, Mi…), avec un son de piano synthétisé e
 
 ## Ajouter des morceaux intégrés
 
-La bibliothèque de l'app liste automatiquement les fichiers `.mid` / `.midi`
-du dossier `public/songs/` de la branche `main`, sous-dossiers compris — aucun
-changement de code n'est nécessaire :
+Les morceaux se gèrent dans le
+[dossier Google Drive de la bibliothèque](https://drive.google.com/drive/folders/14VwHgwUYLGm80a9_9wH8wKsG_0ESoVCq) :
+y ajouter, renommer, déplacer ou supprimer des `.mid`, des `.paroles.txt` et
+des dossiers suffit. Le dossier doit rester partagé en lecture avec « Tous les
+utilisateurs disposant du lien ».
 
-1. Sur GitHub, ouvrez le dossier `public/songs/` (branche `main`), puis le
-   sous-dossier voulu (par ex. `Mozart/Messe en ut mineur K. 427/`).
-2. « Add file » → « Upload files », déposez vos `.mid`, validez le commit.
-3. Le morceau apparaît dans la bibliothèque en une à deux minutes, le temps
-   de la mise en ligne automatique du site (qui refait aussi l'index de la
-   bibliothèque : l'app n'interroge pas l'API GitHub).
+- Le site relit Drive **toutes les heures** (GitHub peut avoir un peu de
+  retard). Pour publier tout de suite : onglet Actions → « Deploy site » →
+  « Run workflow ».
+- Si Drive est inaccessible, vide, ou a perdu plus de la moitié des morceaux
+  en ligne, rien n'est publié. Si c'est voulu, cocher « force » dans
+  « Run workflow ».
+- Les paroles doivent être de vrais fichiers `.txt`, pas des Google Docs.
+- `public/songs/` dans le dépôt n'est **plus publié** : c'est une copie qui
+  sert au développement et aux tests. `node scripts/sync-drive.mjs` la remplace
+  par le contenu de Drive.
 
 Le nom du fichier sert de titre (« 04 Qui tollis.mid » s'affichera « 04 Qui
 tollis ») ; un numéro en tête fixe l'ordre. Le rangement en dossiers et les
@@ -53,7 +59,7 @@ Puis ouvrez l'URL affichée (http://localhost:5173).
 
 ## Déploiement automatique
 
-Toute poussée sur la branche `main` déclenche GitHub Actions : le site est
+Toute poussée sur la branche `main` (et, toutes les heures, la relecture de Google Drive) déclenche GitHub Actions : le site est
 compilé (Vite) puis publié sur la branche `gh-pages`, qui sert
 https://quentinperry.github.io/mini-piano/ — une à deux minutes. Modifier un
 fichier de `src/` directement sur github.com suffit : le déploiement suit
@@ -77,7 +83,8 @@ src/midi.js       Analyse et lecture de fichiers MIDI (pause, reprise, navigatio
 src/songs.js      Morceaux intégrés : découverte de la liste, chargement
 src/styles.css    Style visuel
 public/           Manifeste PWA, icône, service worker, morceaux (public/songs/)
-public/songs/    Fichiers .mid proposés dans le menu « Morceaux intégrés »
+public/songs/     Copie locale des morceaux (la référence est sur Google Drive)
+scripts/sync-drive.mjs  Copie de Google Drive vers public/songs/ avant le build
 ```
 
 Aucune dépendance externe au-delà de React : tout le son est généré

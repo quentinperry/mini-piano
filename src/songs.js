@@ -1,8 +1,7 @@
-// Morceaux intégrés : le dossier « public/songs/ » du dépôt héberge les
-// fichiers, éventuellement rangés en sous-dossiers. Celui qui gère le
-// répertoire y dépose simplement des .mid via l'interface GitHub — aucun
-// réglage côté code : la mise en ligne automatique (1 à 2 min) publie les
-// fichiers avec le site, et le service worker les garde pour le hors-ligne.
+// Morceaux intégrés : ils sont rangés dans un dossier Google Drive partagé,
+// recopié dans « public/songs/ » à chaque mise en ligne (toutes les heures,
+// voir scripts/sync-drive.mjs). L'app ne lit que la copie publiée avec le
+// site, et le service worker la garde pour le hors-ligne.
 
 // Index de la bibliothèque : fabriqué à chaque mise en ligne du site (voir
 // vite.config.js), il liste tous les fichiers de « public/songs/ »,

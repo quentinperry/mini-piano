@@ -1,12 +1,9 @@
 # Morceaux intégrés
 
-L'application propose automatiquement tous les fichiers MIDI déposés dans ce dossier : vous êtes au bon endroit.
-
-Pour en ajouter un :
-
-1. Ouvrir le dossier où le ranger (voir ci-dessous), puis « Add file » → « Upload files »,
-   déposer un ou plusieurs `.mid`, valider le commit.
-2. Le morceau apparaît dans la bibliothèque de l'app en une à deux minutes.
+**Les morceaux publiés viennent du
+[dossier Google Drive](https://drive.google.com/drive/folders/14VwHgwUYLGm80a9_9wH8wKsG_0ESoVCq)**,
+relu toutes les heures : c'est là qu'il faut ajouter, renommer ou supprimer.
+Les fichiers de ce dossier GitHub sont une copie de travail, non publiée.
 
 Le nom du fichier sert de titre (« 04 Qui tollis.mid » s'affichera « 04 Qui tollis ») ;
 espaces et accents bienvenus, un numéro en tête fixe l'ordre. Tout fichier non-MIDI
@@ -31,10 +28,7 @@ songs/
     └── Hymne à la nuit.paroles.txt
 ```
 
-Sur GitHub, un dossier se crée en ajoutant un fichier : « Add file » →
-« Create new file », puis taper `Brahms/Requiem/` avant le nom du fichier (le
-`/` crée le dossier). Pour déplacer un fichier existant, l'éditer (crayon) et
-changer son chemin dans le champ du nom. Les paroles restent toujours **dans le
+Les paroles restent toujours **dans le
 même dossier** que leur MIDI.
 
 ## Pistes et pupitres
@@ -55,8 +49,7 @@ terminé par `.paroles.txt` :
 01 Kyrie.paroles.txt   ← paroles du Kyrie
 ```
 
-Pour le créer sur GitHub : dans le dossier du morceau, « Add file » →
-« Create new file », nom `01 Kyrie.paroles.txt`, coller le texte, valider. La bibliothèque affiche alors
+Le déposer dans Drive à côté du MIDI (un vrai fichier `.txt`, pas un Google Doc). La bibliothèque affiche alors
 « paroles » à côté du titre.
 
 ### Le principe : une syllabe par note
@@ -100,7 +93,7 @@ chaque piste.
 
 L'[éditeur de paroles](https://quentinperry.github.io/mini-piano/editeur-paroles/)
 montre chaque syllabe sous sa note et permet de corriger directement : ouvrir le
-morceau, corriger, puis « Télécharger .paroles.txt » et déposer le fichier ici.
+morceau, corriger, puis « Télécharger .paroles.txt » et déposer le fichier dans Drive.
 
 Sous les paroles, l'app signale un décalage : « 12 notes de la piste sans
 syllabe » (il manque du texte, ou une vocalise sans `_`) ou « 3 syllabes de
@@ -108,7 +101,7 @@ plus que de notes » (syllabe en trop, ou `_` en trop). Le plus simple est de
 jouer le morceau en suivant les paroles : là où ça se décale, il manque ou il
 y a en trop une syllabe ou un `_` juste avant.
 
-Pour essayer un texte **avant** de le déposer ici, ouvrez le morceau dans
+Pour essayer un texte **avant** de le déposer dans Drive, ouvrez le morceau dans
 l'app puis touchez « Ajouter des paroles » (ou « Autres paroles… ») et
 choisissez le fichier sur votre appareil.
 

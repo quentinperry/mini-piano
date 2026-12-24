@@ -8,7 +8,7 @@ import { startPlayback } from "./playback.js";
 import Notes, { staffLayout } from "./Notes.jsx";
 
 const plural = (n, one, many = one + "s") => `${n} ${n > 1 ? many : one}`;
-const UPLOAD = "https://github.com/quentinperry/mini-piano/upload/main/public/songs/";
+const DRIVE = "https://drive.google.com/drive/folders/14VwHgwUYLGm80a9_9wH8wKsG_0ESoVCq";
 
 function download(data, name) {
   const url = URL.createObjectURL(new Blob([data], { type: name.endsWith(".txt") ? "text/plain;charset=utf-8" : "application/octet-stream" }));
@@ -404,7 +404,7 @@ function Editor({ song }) {
   const saveText = () => {
     const suffix = verse === song.verses[0] ? "" : ` - couplet ${verse}`;
     download(text.replace(/\s*$/, "\n"), `${song.base}${suffix}.paroles.txt`);
-    if (song.folder) setMessage({ text: "Pour mettre à jour l'app, dépose ce fichier dans le dossier du morceau :", link: UPLOAD + song.folder.map(encodeURIComponent).join("/") });
+    if (song.folder) setMessage({ text: `Pour mettre à jour l'app, dépose ce fichier dans Google Drive, dossier « ${song.folder.join(" / ")} » :`, link: DRIVE });
   };
   const saveSong = async () => {
     try {

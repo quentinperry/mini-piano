@@ -142,7 +142,7 @@ Le script relit le morceau avec le code de l'app, vérifie que chaque syllabe to
 
 ## 8. Livrer
 
-Le commit contient le dossier de transcription, le `.mid` et le `.paroles.txt`, et rien d'autre : ni PDF, ni images, ni fichiers temporaires. Vérifier avec `git status`. Pousser sur une branche et ouvrir une PR en brouillon. La fusion met le site en ligne : elle attend la demande de l'utilisateur.
+Le commit contient le dossier de transcription, le `.mid` et le `.paroles.txt`, et rien d'autre : ni PDF, ni images, ni fichiers temporaires. Vérifier avec `git status`. Pousser sur une branche et ouvrir une PR en brouillon. La fusion attend la demande de l'utilisateur. Elle ne publie pas le morceau : la bibliothèque en ligne vient de Google Drive (voir `README.md`). Envoyer le `.mid` et le `.paroles.txt` à l'utilisateur et lui indiquer le dossier Drive où les déposer.
 
 Le compte rendu, en français, donne :
 

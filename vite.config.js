@@ -19,8 +19,8 @@ function listSongs(dir = SONGS_DIR) {
 }
 
 // Index de la bibliothèque, fabriqué à chaque build (donc à chaque mise en
-// ligne, déclenchée par tout ajout de fichier sur main) : l'app n'a plus
-// besoin de l'API GitHub, limitée à 60 demandes par heure et par adresse IP
+// ligne). Sans date : à contenu égal, la synchronisation horaire ne republie rien.
+// L'app n'a plus besoin de l'API GitHub, limitée à 60 demandes par heure et par adresse IP
 // (vite atteinte quand tout un chœur partage le Wi-Fi d'une répétition).
 // MIDI contenant des paroles intégrées (méta-événements « lyric » FF 05),
 // pour signaler « paroles » dans la bibliothèque sans fichier .paroles.txt.
@@ -52,7 +52,7 @@ function songsIndex() {
       this.emitFile({
         type: "asset",
         fileName: "songs/index.json",
-        source: JSON.stringify({ files: listSongs(), midiLyrics: midiWithLyrics(listSongs()), generated: new Date().toISOString() }),
+        source: JSON.stringify({ files: listSongs(), midiLyrics: midiWithLyrics(listSongs()) }),
       });
     },
   };

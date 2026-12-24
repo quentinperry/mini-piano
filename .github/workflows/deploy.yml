@@ -2,11 +2,27 @@
 # du site sur la branche gh-pages, sans aucune étape manuelle. Le dossier
 # public/ est copié tel quel dans le build : service worker, manifeste PWA,
 # icône et morceaux (public/songs/) partent avec le site.
+#
+# Les morceaux viennent de Google Drive (scripts/sync-drive.mjs), relu à
+# chaque passage : toutes les heures, à chaque poussée, ou tout de suite avec
+# « Run workflow ». Si Drive est illisible, rien n'est publié et le site en
+# ligne reste tel quel.
 name: Deploy site
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publier même si plus de la moitié des morceaux a disparu de Drive"
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy
 
 permissions:
   contents: write
@@ -20,6 +36,9 @@ jobs:
         with:
           node-version: 22
       - run: npm install --no-fund --no-audit
+      - run: node scripts/sync-drive.mjs
+        env:
+          FORCE_SYNC: ${{ inputs.force }}
       - run: npm run build
       - uses: JamesIves/github-pages-deploy-action@v4
         with:

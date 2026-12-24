@@ -1218,7 +1218,13 @@ export default function PianoApp() {
         </section>
 
         <section className="panel panel-midi" aria-labelledby="midi-title">
-          <h2 id="midi-title" className="panel-title">S'entraîner sur un morceau</h2>
+          <div className="panel-head">
+            <h2 id="midi-title" className="panel-title">S'entraîner sur un morceau</h2>
+            <a className="editor-link" href={`${import.meta.env.BASE_URL}editeur-paroles/`}>
+              <LyricsIcon size={16} />
+              Éditeur de paroles
+            </a>
+          </div>
 
           <div className="source-row">
             <Library

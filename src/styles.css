@@ -1203,6 +1203,22 @@ button {
   margin-right: auto;
 }
 
+/* Renvoi vers l'éditeur de paroles. */
+.editor-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.editor-link:hover {
+  color: var(--ink);
+}
+
 .mini-play {
   flex: none;
   align-self: center;

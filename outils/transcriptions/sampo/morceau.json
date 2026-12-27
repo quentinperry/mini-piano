@@ -1,0 +1,183 @@
+{
+  "titre": "Hey Let's Go (Sampo)",
+  "fichier": "public/songs/Joe Hisaishi/Hey Let's Go (Sampo).mid",
+  "source": "Joe Hisaishi, Sampo (Mon voisin Totoro). Instruments et mélodie repris d'un MIDI instrumental fourni ; alto, ténor et basse arrangés d'après ses accords ; 3e strophe ajoutée en rejouant les mesures 31-50 du fichier",
+  "armure": [
+    [
+      0,
+      0
+    ]
+  ],
+  "chiffrage": [
+    [
+      0,
+      "4/4"
+    ]
+  ],
+  "levee": 0,
+  "derniere_mesure": 76,
+  "tempi": [
+    [
+      0,
+      120
+    ]
+  ],
+  "pistes": [
+    {
+      "nom": "Soprano",
+      "sections": [
+        "S"
+      ]
+    },
+    {
+      "nom": "Alto",
+      "sections": [
+        "A"
+      ]
+    },
+    {
+      "nom": "Ténor",
+      "sections": [
+        "T"
+      ]
+    },
+    {
+      "nom": "Basse",
+      "sections": [
+        "B"
+      ]
+    },
+    {
+      "nom": "Flûte",
+      "sections": [
+        "Flute"
+      ],
+      "programme": 73,
+      "nuances": [
+        [
+          0,
+          68
+        ],
+        [
+          11,
+          54
+        ],
+        [
+          75,
+          68
+        ]
+      ]
+    },
+    {
+      "nom": "Flûte à bec",
+      "sections": [
+        "Bec"
+      ],
+      "programme": 74,
+      "nuances": [
+        [
+          0,
+          64
+        ],
+        [
+          11,
+          50
+        ],
+        [
+          75,
+          64
+        ]
+      ]
+    },
+    {
+      "nom": "Glockenspiel",
+      "sections": [
+        "Glock"
+      ],
+      "programme": 9,
+      "nuances": [
+        [
+          0,
+          62
+        ],
+        [
+          11,
+          48
+        ],
+        [
+          75,
+          62
+        ]
+      ]
+    },
+    {
+      "nom": "Guitare classique",
+      "sections": [
+        "Guitare"
+      ],
+      "programme": 24,
+      "nuances": [
+        [
+          0,
+          68
+        ],
+        [
+          11,
+          54
+        ],
+        [
+          75,
+          68
+        ]
+      ]
+    },
+    {
+      "nom": "Piano",
+      "sections": [
+        "Piano"
+      ],
+      "programme": 0,
+      "nuances": [
+        [
+          0,
+          66
+        ],
+        [
+          11,
+          52
+        ],
+        [
+          75,
+          66
+        ]
+      ]
+    },
+    {
+      "nom": "Tuba",
+      "sections": [
+        "Tuba"
+      ],
+      "programme": 58,
+      "nuances": [
+        [
+          0,
+          70
+        ],
+        [
+          11,
+          56
+        ],
+        [
+          75,
+          70
+        ]
+      ]
+    }
+  ],
+  "entete_paroles": [
+    "Joe Hisaishi — Hey Let's Go (Sampo), Mon voisin Totoro",
+    "Paroles japonaises en rōmaji, une syllabe par note du MIDI.",
+    "Fichier produit par outils/transcriptions/partition.py (dossier sampo).",
+    "« _ » = la syllabe tient une note de plus."
+  ]
+}

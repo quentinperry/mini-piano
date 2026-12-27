@@ -54,6 +54,7 @@ class Morceau:
             self.debuts[m + 1] = self.debuts[m] + duree(str(Fraction(16 * num, den)))
         self.passages = self._lire_deroule()
         self.voix = self._lire_voix()
+        self.voix.update(self._lire_instruments())
         self.piano = self._lire_piano()
 
     # ----- repères -----
@@ -203,6 +204,29 @@ class Morceau:
             assert t == self.debut(m + 1), f"{ou} : {t - self.debut(m)} doubles croches au lieu de {self.longueur(m)}"
         return sections
 
+    def _lire_instruments(self):
+        """instruments.txt (facultatif) -> {section: notes}, chaque note placée par sa position dans la mesure."""
+        if not os.path.exists(os.path.join(self.dossier, "instruments.txt")):
+            return {}
+        sections, deja, nom = {}, [], ""
+        for ligne in self._lignes("instruments.txt"):
+            if ligne.startswith("["):
+                nom, deja = ligne.strip("[]"), []
+                assert nom not in sections and nom not in self.voix, f"section [{nom}] en double"
+                sections[nom] = []
+                continue
+            num, *notes = ligne.split()
+            m = self._numero(num, deja, f"[{nom}]")
+            for tok in notes:
+                position, note = tok.split("@")
+                h, d = note.split(":")
+                position, d = duree(position), duree(d)
+                assert 0 <= position < self.longueur(m) and d > 0, f"[{nom}] mesure {m} : {tok} hors de la mesure"
+                sections[nom].append((self.debut(m) + position, d, self.accord(h, m), (("", "_"),)))
+        for notes in sections.values():
+            notes.sort(key=lambda n: n[0])
+        return sections
+
     def pistes(self):
         """[(nom, notes)] telles qu'écrites : sections enchaînées, à la hauteur réelle."""
         out = []
@@ -210,7 +234,7 @@ class Morceau:
             tr = p.get("transposition", 0)
             notes = [(s, d, tuple(q + tr for q in h), x) for sec in p["sections"] for s, d, h, x in self.voix[sec]]
             for a, b in zip(notes, notes[1:]):
-                assert a[0] + a[1] <= b[0], f"{p['nom']} : sections qui se chevauchent, mesure {self.mesure_de(b[0])}"
+                assert "programme" in p or a[0] + a[1] <= b[0], f"{p['nom']} : sections qui se chevauchent, mesure {self.mesure_de(b[0])}"
             out.append((p["nom"], notes))
         return out
 

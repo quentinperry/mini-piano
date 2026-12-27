@@ -1,0 +1,84 @@
+# Joe Hisaishi — Hey Let's Go (Sampo), Mon voisin Totoro
+# Paroles japonaises en rōmaji, une syllabe par note du MIDI.
+# Fichier produit par outils/transcriptions/partition.py (dossier sampo).
+# « _ » = la syllabe tient une note de plus.
+
+[Soprano]
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Sa-ka-mi-chi ton_-ne-ru ku-sap_-pa-ra
+Ip-pon-ba-shi ni de-ko-bo-ko ja-ri-mi-chi
+Ku-mo no su ku-gut-te ku-da-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Mi-tsu-ba-chi ga bun_-bun_ ha-na ba-ta-ke
+Hi-na-ta ni to-ka-ge he-bi wa hi_-ru_-ne
+Bat_-ta ga ton_-de ma-ga-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Ki-tsu-ne mo ta-nu-ki mo de-te o-i-de
+Tan-ken-shi-yo-u ha-ya-shi no o-ku ma-de
+To-mo-da-chi ta-ku-san u-re-shi-i na
+To-mo-da-chi ta-ku-san u-re-shi-i na
+
+[Alto]
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Sa-ka-mi-chi ton_-ne-ru ku-sap_-pa-ra
+Ip-pon-ba-shi ni de-ko-bo-ko ja-ri-mi-chi
+Ku-mo no su ku-gut-te ku-da-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Mi-tsu-ba-chi ga bun_-bun_ ha-na ba-ta-ke
+Hi-na-ta ni to-ka-ge he-bi wa hi_-ru_-ne
+Bat_-ta ga ton_-de ma-ga-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Ki-tsu-ne mo ta-nu-ki mo de-te o-i-de
+Tan-ken-shi-yo-u ha-ya-shi no o-ku ma-de
+To-mo-da-chi ta-ku-san u-re-shi-i na
+To-mo-da-chi ta-ku-san u-re-shi-i na
+
+[Ténor]
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Sa-ka-mi-chi ton_-ne-ru ku-sap_-pa-ra
+Ip-pon-ba-shi ni de-ko-bo-ko ja-ri-mi-chi
+Ku-mo no su ku-gut-te ku-da-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Mi-tsu-ba-chi ga bun_-bun_ ha-na ba-ta-ke
+Hi-na-ta ni to-ka-ge he-bi wa hi_-ru_-ne
+Bat_-ta ga ton_-de ma-ga-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Ki-tsu-ne mo ta-nu-ki mo de-te o-i-de
+Tan-ken-shi-yo-u ha-ya-shi no o-ku ma-de
+To-mo-da-chi ta-ku-san u-re-shi-i na
+To-mo-da-chi ta-ku-san u-re-shi-i na
+
+[Basse]
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Sa-ka-mi-chi ton_-ne-ru ku-sap_-pa-ra
+Ip-pon-ba-shi ni de-ko-bo-ko ja-ri-mi-chi
+Ku-mo no su ku-gut-te ku-da-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Mi-tsu-ba-chi ga bun_-bun_ ha-na ba-ta-ke
+Hi-na-ta ni to-ka-ge he-bi wa hi_-ru_-ne
+Bat_-ta ga ton_-de ma-ga-ri-mi-chi
+
+A-ru-kou a-ru-kou wa-ta-shi wa gen_-ki
+A-ru-ku no da-i-su-ki don_-don_ i-ko-u
+Ki-tsu-ne mo ta-nu-ki mo de-te o-i-de
+Tan-ken-shi-yo-u ha-ya-shi no o-ku ma-de
+To-mo-da-chi ta-ku-san u-re-shi-i na
+To-mo-da-chi ta-ku-san u-re-shi-i na

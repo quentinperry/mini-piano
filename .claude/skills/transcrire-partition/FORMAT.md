@@ -97,6 +97,18 @@ Chaque mesure s'écrit une fois. Les couplets s'ajoutent sur la même ligne, sé
 - Chaque saut ouvre un nouveau paragraphe de paroles. Sans `deroule`, le morceau est joué une fois, dans l'ordre.
 - Si la musique d'une voix change d'un couplet à l'autre, écrire ces mesures à part, à la suite, avec leurs propres numéros.
 
+## instruments.txt (facultatif)
+
+Pour des instruments repris d'un MIDI existant, où des notes de durées différentes se chevauchent. Chaque section `[X]` sert à une piste avec `"programme"`. Une note s'écrit `position@hauteur:durée`, la position étant comptée depuis le début de la mesure, en doubles croches :
+
+```
+[Fl]
+1 8/3@g4:4/3 4@c5e5:4/3
+2 0@f5:20
+```
+
+Une note peut dépasser la barre de mesure ; les silences ne s'écrivent pas.
+
 ## piano.txt
 
 ```

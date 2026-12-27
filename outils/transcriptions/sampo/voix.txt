@@ -1,0 +1,271 @@
+# Soprano = piste « Mélodie » du MIDI d'origine. Alto, ténor et basse : arrangement écrit
+# d'après les accords du piano, dans le rythme de la mélodie. Hauteurs réelles partout.
+# Strophes : mesures 11-30, 31-50, 51-70 ; reprise de la dernière phrase : 71-74.
+
+[S]
+11 e4:4 g4:4 c5:8 | // A- ru- kou
+12 g4:4 a4:4 g4:8 | a- ru- kou
+13 r:3 c4:1 e4:3 g4:1 c5:4 b4:3 a4:1 | wa- ta- shi wa gen- _
+14 g4:12 r:4 | ki
+15 a4:3 a4:1 a4:3 a4:4 c5:1 b4:3 a4:1 | / A- ru- ku no da- i- su-
+16 g4:12 r:4 | ki
+17 a4:3 g4:1 a4:3 g4:1 d4:4 e4:4 | don- _ don _ i- ko-
+18 c4:12 r:4 | u
+19 a-4:3 a-4:1 a-4:3 a-4:9 | / Sa- ka- mi- chi
+20 g4:3 g4:1 g4:3 g4:9 | ton- _ ne- ru
+21 f4:4 f4:4 f4:4 d4:3 e4:1 | ku- sap- _ pa- ra
+22 +e4:12 r:4 |
+23 c4:4 c5:4 b4:4 g4:3 a4:1 | / Ip- pon- ba- shi ni
+24 +a4:8 r:3 a4:1 b4:3 c5:1 | de- ko- bo-
+25 d5:4 c5:4 b4:4 a4:4 | ko ja- ri- mi-
+26 g4:12 r:4 | chi
+27 c5:3 b4:1 c5:3 g4:1 e4:3 c5:4 b4:1 | / Ku- mo no su ku- gut- te
+28 +b4:8 r:4 g4:3 g4:1 | ku- da-
+29 a4:4 r:4 b4:4 r:4 | ri- mi-
+30 c5:12 r:4 | chi
+31 e4:4 g4:4 c5:8 | // A- ru- kou
+32 g4:4 a4:4 g4:8 | a- ru- kou
+33 r:3 c4:1 e4:3 g4:1 c5:4 b4:3 a4:1 | wa- ta- shi wa gen- _
+34 g4:12 r:4 | ki
+35 a4:3 a4:1 a4:3 a4:4 c5:1 b4:3 a4:1 | / A- ru- ku no da- i- su-
+36 g4:12 r:4 | ki
+37 a4:3 g4:1 a4:3 g4:1 d4:4 e4:4 | don- _ don _ i- ko-
+38 c4:12 r:4 | u
+39 a-4:3 a-4:1 a-4:3 a-4:5 a-4:4 | / Mi- tsu- ba- chi ga
+40 g4:3 g4:1 g4:3 g4:9 | bun- _ bun _
+41 f4:4 f4:4 f4:4 d4:3 e4:1 | ha- na ba- ta- ke
+42 +e4:12 r:4 |
+43 c4:4 c5:4 b4:4 g4:3 a4:1 | / Hi- na- ta ni to-
+44 a4:4 a4:4 r:3 a4:1 b4:3 c5:1 | ka- ge he- bi wa
+45 d5:4 c5:4 b4:4 a4:4 | hi- _ ru- _
+46 g4:12 r:4 | ne
+47 c5:3 b4:1 c5:3 g4:1 e4:3 c5:4 b4:1 | / Bat- _ ta ga ton- _ de
+48 +b4:8 r:4 g4:3 g4:1 | ma- ga-
+49 a4:4 r:4 b4:4 r:4 | ri- mi-
+50 c5:12 r:4 | chi
+51 e4:4 g4:4 c5:8 | // A- ru- kou
+52 g4:4 a4:4 g4:8 | a- ru- kou
+53 r:3 c4:1 e4:3 g4:1 c5:4 b4:3 a4:1 | wa- ta- shi wa gen- _
+54 g4:12 r:4 | ki
+55 a4:3 a4:1 a4:3 a4:4 c5:1 b4:3 a4:1 | / A- ru- ku no da- i- su-
+56 g4:12 r:4 | ki
+57 a4:3 g4:1 a4:3 g4:1 d4:4 e4:4 | don- _ don _ i- ko-
+58 c4:12 r:4 | u
+59 a-4:3 a-4:1 a-4:3 a-4:9 | / Ki- tsu- ne mo
+60 g4:3 g4:1 g4:3 g4:9 | ta- nu- ki mo
+61 f4:4 f4:4 f4:4 d4:3 e4:1 | de- te o- i- de
+62 +e4:12 r:4 |
+63 c4:4 c5:4 b4:4 g4:3 a4:1 | / Tan- ken- shi- yo- u
+64 +a4:8 r:3 a4:1 b4:3 c5:1 | ha- ya- shi
+65 d5:4 c5:4 b4:4 a4:4 | no o- ku ma-
+66 g4:12 r:4 | de
+67 c5:3 b4:1 c5:3 g4:1 e4:3 c5:4 b4:1 | / To- mo- da- chi ta- ku- san
+68 +b4:8 r:4 g4:3 g4:1 | u- re-
+69 a4:4 r:4 b4:4 r:4 | shi- i
+70 c5:12 r:4 | na
+71 c5:3 b4:1 c5:3 g4:1 e4:3 c5:4 b4:1 | / To- mo- da- chi ta- ku- san
+72 +b4:8 r:4 g4:3 g4:1 | u- re-
+73 a4:4 r:4 b4:4 r:4 | shi- i
+74 c5:16 | na
+75 +c5:16 |
+
+[A]
+11 c4:4 e4:4 g4:8 | // A- ru- kou
+12 d4:4 d4:4 d4:8 | a- ru- kou
+13 r:3 c4:1 c4:3 e4:1 g4:4 g4:3 e4:1 | wa- ta- shi wa gen- _
+14 d4:12 r:4 | ki
+15 f4:3 f4:1 f4:3 f4:4 a4:1 g4:3 f4:1 | / A- ru- ku no da- i- su-
+16 e4:12 r:4 | ki
+17 f4:3 d4:1 f4:3 d4:1 b3:4 b3:4 | don- _ don _ i- ko-
+18 g3:12 r:4 | u
+19 f4:3 f4:1 f4:3 f4:9 | / Sa- ka- mi- chi
+20 e4:3 e4:1 e4:3 e4:9 | ton- _ ne- ru
+21 d4:4 d4:4 d4:4 d4:3 c4:1 | ku- sap- _ pa- ra
+22 +c4:12 r:4 |
+23 c4:4 a4:4 g4:4 e4:3 f4:1 | / Ip- pon- ba- shi ni
+24 +f4:8 r:3 f4:1 g4:3 a4:1 | de- ko- bo-
+25 a4:4 a4:4 f#4:4 f#4:4 | ko ja- ri- mi-
+26 d4:12 r:4 | chi
+27 g4:3 g4:1 g4:3 e4:1 c4:3 g4:4 g4:1 | / Ku- mo no su ku- gut- te
+28 +g4:8 r:4 d4:3 d4:1 | ku- da-
+29 f4:4 r:4 g4:4 r:4 | ri- mi-
+30 g4:12 r:4 | chi
+31 c4:4 e4:4 g4:8 | // A- ru- kou
+32 d4:4 d4:4 d4:8 | a- ru- kou
+33 r:3 c4:1 c4:3 e4:1 g4:4 g4:3 e4:1 | wa- ta- shi wa gen- _
+34 d4:12 r:4 | ki
+35 f4:3 f4:1 f4:3 f4:4 a4:1 g4:3 f4:1 | / A- ru- ku no da- i- su-
+36 e4:12 r:4 | ki
+37 f4:3 d4:1 f4:3 d4:1 b3:4 b3:4 | don- _ don _ i- ko-
+38 g3:12 r:4 | u
+39 f4:3 f4:1 f4:3 f4:5 f4:4 | / Mi- tsu- ba- chi ga
+40 e4:3 e4:1 e4:3 e4:9 | bun- _ bun _
+41 d4:4 d4:4 d4:4 d4:3 c4:1 | ha- na ba- ta- ke
+42 +c4:12 r:4 |
+43 c4:4 a4:4 g4:4 e4:3 f4:1 | / Hi- na- ta ni to-
+44 f4:4 f4:4 r:3 f4:1 g4:3 a4:1 | ka- ge he- bi wa
+45 a4:4 a4:4 f#4:4 f#4:4 | hi- _ ru- _
+46 d4:12 r:4 | ne
+47 g4:3 g4:1 g4:3 e4:1 c4:3 g4:4 g4:1 | / Bat- _ ta ga ton- _ de
+48 +g4:8 r:4 d4:3 d4:1 | ma- ga-
+49 f4:4 r:4 g4:4 r:4 | ri- mi-
+50 g4:12 r:4 | chi
+51 c4:4 e4:4 g4:8 | // A- ru- kou
+52 d4:4 d4:4 d4:8 | a- ru- kou
+53 r:3 c4:1 c4:3 e4:1 g4:4 g4:3 e4:1 | wa- ta- shi wa gen- _
+54 d4:12 r:4 | ki
+55 f4:3 f4:1 f4:3 f4:4 a4:1 g4:3 f4:1 | / A- ru- ku no da- i- su-
+56 e4:12 r:4 | ki
+57 f4:3 d4:1 f4:3 d4:1 b3:4 b3:4 | don- _ don _ i- ko-
+58 g3:12 r:4 | u
+59 f4:3 f4:1 f4:3 f4:9 | / Ki- tsu- ne mo
+60 e4:3 e4:1 e4:3 e4:9 | ta- nu- ki mo
+61 d4:4 d4:4 d4:4 d4:3 c4:1 | de- te o- i- de
+62 +c4:12 r:4 |
+63 c4:4 a4:4 g4:4 e4:3 f4:1 | / Tan- ken- shi- yo- u
+64 +f4:8 r:3 f4:1 g4:3 a4:1 | ha- ya- shi
+65 a4:4 a4:4 f#4:4 f#4:4 | no o- ku ma-
+66 d4:12 r:4 | de
+67 g4:3 g4:1 g4:3 e4:1 c4:3 g4:4 g4:1 | / To- mo- da- chi ta- ku- san
+68 +g4:8 r:4 d4:3 d4:1 | u- re-
+69 f4:4 r:4 g4:4 r:4 | shi- i
+70 g4:12 r:4 | na
+71 g4:3 g4:1 g4:3 e4:1 c4:3 g4:4 g4:1 | / To- mo- da- chi ta- ku- san
+72 +g4:8 r:4 d4:3 d4:1 | u- re-
+73 f4:4 r:4 g4:4 r:4 | shi- i
+74 g4:16 | na
+75 +g4:16 |
+
+[T]
+11 g3:4 c4:4 e4:8 | // A- ru- kou
+12 b3:4 c4:4 b3:8 | a- ru- kou
+13 r:3 g3:1 g3:3 c4:1 e4:4 d4:3 c4:1 | wa- ta- shi wa gen- _
+14 b3:12 r:4 | ki
+15 c4:3 c4:1 c4:3 c4:4 c4:1 d4:3 c4:1 | / A- ru- ku no da- i- su-
+16 b3:12 r:4 | ki
+17 c4:3 b3:1 c4:3 b3:1 g3:4 g3:4 | don- _ don _ i- ko-
+18 e3:12 r:4 | u
+19 c4:3 c4:1 c4:3 c4:9 | / Sa- ka- mi- chi
+20 c4:3 c4:1 c4:3 c4:9 | ton- _ ne- ru
+21 a-3:4 a-3:4 a-3:4 a-3:3 g3:1 | ku- sap- _ pa- ra
+22 +g3:12 r:4 |
+23 a3:4 e4:4 e4:4 b3:3 c4:1 | / Ip- pon- ba- shi ni
+24 +c4:8 r:3 c4:1 d4:3 c4:1 | de- ko- bo-
+25 f#4:4 d4:4 d4:4 c4:4 | ko ja- ri- mi-
+26 b3:12 r:4 | chi
+27 e4:3 d4:1 e4:3 c4:1 g3:3 e4:4 d4:1 | / Ku- mo no su ku- gut- te
+28 +d4:8 r:4 b3:3 b3:1 | ku- da-
+29 c4:4 r:4 d4:4 r:4 | ri- mi-
+30 e4:12 r:4 | chi
+31 g3:4 c4:4 e4:8 | // A- ru- kou
+32 b3:4 c4:4 b3:8 | a- ru- kou
+33 r:3 g3:1 g3:3 c4:1 e4:4 d4:3 c4:1 | wa- ta- shi wa gen- _
+34 b3:12 r:4 | ki
+35 c4:3 c4:1 c4:3 c4:4 c4:1 d4:3 c4:1 | / A- ru- ku no da- i- su-
+36 b3:12 r:4 | ki
+37 c4:3 b3:1 c4:3 b3:1 g3:4 g3:4 | don- _ don _ i- ko-
+38 e3:12 r:4 | u
+39 c4:3 c4:1 c4:3 c4:5 c4:4 | / Mi- tsu- ba- chi ga
+40 c4:3 c4:1 c4:3 c4:9 | bun- _ bun _
+41 a-3:4 a-3:4 a-3:4 a-3:3 g3:1 | ha- na ba- ta- ke
+42 +g3:12 r:4 |
+43 a3:4 e4:4 e4:4 b3:3 c4:1 | / Hi- na- ta ni to-
+44 c4:4 c4:4 r:3 c4:1 d4:3 c4:1 | ka- ge he- bi wa
+45 f#4:4 d4:4 d4:4 c4:4 | hi- _ ru- _
+46 b3:12 r:4 | ne
+47 e4:3 d4:1 e4:3 c4:1 g3:3 e4:4 d4:1 | / Bat- _ ta ga ton- _ de
+48 +d4:8 r:4 b3:3 b3:1 | ma- ga-
+49 c4:4 r:4 d4:4 r:4 | ri- mi-
+50 e4:12 r:4 | chi
+51 g3:4 c4:4 e4:8 | // A- ru- kou
+52 b3:4 c4:4 b3:8 | a- ru- kou
+53 r:3 g3:1 g3:3 c4:1 e4:4 d4:3 c4:1 | wa- ta- shi wa gen- _
+54 b3:12 r:4 | ki
+55 c4:3 c4:1 c4:3 c4:4 c4:1 d4:3 c4:1 | / A- ru- ku no da- i- su-
+56 b3:12 r:4 | ki
+57 c4:3 b3:1 c4:3 b3:1 g3:4 g3:4 | don- _ don _ i- ko-
+58 e3:12 r:4 | u
+59 c4:3 c4:1 c4:3 c4:9 | / Ki- tsu- ne mo
+60 c4:3 c4:1 c4:3 c4:9 | ta- nu- ki mo
+61 a-3:4 a-3:4 a-3:4 a-3:3 g3:1 | de- te o- i- de
+62 +g3:12 r:4 |
+63 a3:4 e4:4 e4:4 b3:3 c4:1 | / Tan- ken- shi- yo- u
+64 +c4:8 r:3 c4:1 d4:3 c4:1 | ha- ya- shi
+65 f#4:4 d4:4 d4:4 c4:4 | no o- ku ma-
+66 b3:12 r:4 | de
+67 e4:3 d4:1 e4:3 c4:1 g3:3 e4:4 d4:1 | / To- mo- da- chi ta- ku- san
+68 +d4:8 r:4 b3:3 b3:1 | u- re-
+69 c4:4 r:4 d4:4 r:4 | shi- i
+70 e4:12 r:4 | na
+71 e4:3 d4:1 e4:3 c4:1 g3:3 e4:4 d4:1 | / To- mo- da- chi ta- ku- san
+72 +d4:8 r:4 b3:3 b3:1 | u- re-
+73 c4:4 r:4 d4:4 r:4 | shi- i
+74 e4:16 | na
+75 +e4:16 |
+
+[B]
+11 c3:4 c3:4 c3:8 | // A- ru- kou
+12 g2:4 g2:4 g2:8 | a- ru- kou
+13 r:3 c3:1 b2:3 b2:1 a2:4 g2:3 g2:1 | wa- ta- shi wa gen- _
+14 g2:12 r:4 | ki
+15 f3:3 f3:1 f3:3 f3:4 f3:1 f3:3 f3:1 | / A- ru- ku no da- i- su-
+16 e3:12 r:4 | ki
+17 d3:3 d3:1 d3:3 d3:1 g2:4 g2:4 | don- _ don _ i- ko-
+18 c3:12 r:4 | u
+19 f3:3 f3:1 f3:3 f3:9 | / Sa- ka- mi- chi
+20 c3:3 c3:1 c3:3 c3:9 | ton- _ ne- ru
+21 f3:4 f3:4 f3:4 f3:3 c3:1 | ku- sap- _ pa- ra
+22 +c3:12 r:4 |
+23 a2:4 a2:4 e3:4 e3:3 f3:1 | / Ip- pon- ba- shi ni
+24 +f3:8 r:3 f3:1 f3:3 e3:1 | de- ko- bo-
+25 d3:4 f#3:4 a3:4 d3:4 | ko ja- ri- mi-
+26 g2:12 r:4 | chi
+27 c3:3 c3:1 c3:3 c3:1 c3:3 c3:4 e3:1 | / Ku- mo no su ku- gut- te
+28 +e3:8 r:4 e3:3 e3:1 | ku- da-
+29 f3:4 r:4 g2:4 r:4 | ri- mi-
+30 c3:12 r:4 | chi
+31 c3:4 c3:4 c3:8 | // A- ru- kou
+32 g2:4 g2:4 g2:8 | a- ru- kou
+33 r:3 c3:1 b2:3 b2:1 a2:4 g2:3 g2:1 | wa- ta- shi wa gen- _
+34 g2:12 r:4 | ki
+35 f3:3 f3:1 f3:3 f3:4 f3:1 f3:3 f3:1 | / A- ru- ku no da- i- su-
+36 e3:12 r:4 | ki
+37 d3:3 d3:1 d3:3 d3:1 g2:4 g2:4 | don- _ don _ i- ko-
+38 c3:12 r:4 | u
+39 f3:3 f3:1 f3:3 f3:5 f3:4 | / Mi- tsu- ba- chi ga
+40 c3:3 c3:1 c3:3 c3:9 | bun- _ bun _
+41 f3:4 f3:4 f3:4 f3:3 c3:1 | ha- na ba- ta- ke
+42 +c3:12 r:4 |
+43 a2:4 a2:4 e3:4 e3:3 f3:1 | / Hi- na- ta ni to-
+44 f3:4 f3:4 r:3 f3:1 f3:3 e3:1 | ka- ge he- bi wa
+45 d3:4 f#3:4 a3:4 d3:4 | hi- _ ru- _
+46 g2:12 r:4 | ne
+47 c3:3 c3:1 c3:3 c3:1 c3:3 c3:4 e3:1 | / Bat- _ ta ga ton- _ de
+48 +e3:8 r:4 e3:3 e3:1 | ma- ga-
+49 f3:4 r:4 g2:4 r:4 | ri- mi-
+50 c3:12 r:4 | chi
+51 c3:4 c3:4 c3:8 | // A- ru- kou
+52 g2:4 g2:4 g2:8 | a- ru- kou
+53 r:3 c3:1 b2:3 b2:1 a2:4 g2:3 g2:1 | wa- ta- shi wa gen- _
+54 g2:12 r:4 | ki
+55 f3:3 f3:1 f3:3 f3:4 f3:1 f3:3 f3:1 | / A- ru- ku no da- i- su-
+56 e3:12 r:4 | ki
+57 d3:3 d3:1 d3:3 d3:1 g2:4 g2:4 | don- _ don _ i- ko-
+58 c3:12 r:4 | u
+59 f3:3 f3:1 f3:3 f3:9 | / Ki- tsu- ne mo
+60 c3:3 c3:1 c3:3 c3:9 | ta- nu- ki mo
+61 f3:4 f3:4 f3:4 f3:3 c3:1 | de- te o- i- de
+62 +c3:12 r:4 |
+63 a2:4 a2:4 e3:4 e3:3 f3:1 | / Tan- ken- shi- yo- u
+64 +f3:8 r:3 f3:1 f3:3 e3:1 | ha- ya- shi
+65 d3:4 f#3:4 a3:4 d3:4 | no o- ku ma-
+66 g2:12 r:4 | de
+67 c3:3 c3:1 c3:3 c3:1 c3:3 c3:4 e3:1 | / To- mo- da- chi ta- ku- san
+68 +e3:8 r:4 e3:3 e3:1 | u- re-
+69 f3:4 r:4 g2:4 r:4 | shi- i
+70 c3:12 r:4 | na
+71 c3:3 c3:1 c3:3 c3:1 c3:3 c3:4 e3:1 | / To- mo- da- chi ta- ku- san
+72 +e3:8 r:4 e3:3 e3:1 | u- re-
+73 f3:4 r:4 g2:4 r:4 | shi- i
+74 c3:16 | na
+75 +c3:16 |

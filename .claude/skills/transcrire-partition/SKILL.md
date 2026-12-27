@@ -1,6 +1,6 @@
 ---
 name: transcrire-partition
-description: Transcrire une partition chorale (PDF ou images, scannée ou gravée) en MIDI par pupitre, accompagnement et paroles synchronisées pour la bibliothèque du Mini Piano. À utiliser pour ajouter un morceau depuis une partition, ou pour corriger une mesure d'un morceau déjà transcrit.
+description: Transcrire une partition chorale (PDF ou images, scannée ou gravée ; MusicXML ou MIDI) en MIDI par pupitre, accompagnement et paroles synchronisées pour la bibliothèque du Mini Piano. À utiliser pour ajouter un morceau depuis une partition, ou pour corriger une mesure d'un morceau déjà transcrit.
 ---
 
 # Transcrire une partition
@@ -9,11 +9,25 @@ On lit la partition à l'œil, système par système, et on la recopie dans deux
 
 Tenir dès le début une **liste des doutes** (mesure, voix, lecture retenue, autre lecture possible), dans le dossier temporaire. Elle finit dans le compte rendu.
 
+- **La livraison, ce sont deux fichiers** envoyés dans la conversation : le `.mid` et le `.paroles.txt`. L'utilisateur les dépose lui-même sur Google Drive. Ni commit, ni push, ni PR pour un morceau (étape 8).
+- `M=$T/<morceau>` : dossier de travail du morceau (`morceau.json`, `voix.txt`…), hors du dépôt. Pour un morceau dont les sources sont déjà dans `outils/transcriptions/`, en faire une copie dans `$T`.
 - Format des fichiers : lire [FORMAT.md](FORMAT.md) avant l'étape 3.
 - Exemple complet (185 mesures, chœur divisé, soliste, piano dense) : `outils/transcriptions/lobgesang_02/`.
 - Scripts : `K=.claude/skills/transcrire-partition/scripts`. Les commandes partent de la racine du dépôt ; `T` est un dossier temporaire hors du dépôt.
 
-Pour **corriger** un morceau déjà transcrit : zoomer sur la mesure (étape 1), modifier `voix.txt` ou `piano.txt`, puis reprendre à l'étape 5. Le `.mid` et le `.paroles.txt` sont toujours régénérés, jamais retouchés à la main.
+Pour **corriger** un morceau déjà transcrit : retrouver ses sources (`outils/transcriptions/`, ou l'archive envoyée à la livraison ; à défaut, les demander), zoomer sur la mesure (étape 1), modifier `voix.txt` ou `piano.txt`, puis reprendre à l'étape 5. Le `.mid` et le `.paroles.txt` sont toujours régénérés, jamais retouchés à la main.
+
+## Source MusicXML ou MIDI
+
+Les étapes 1 et 4 tombent : extraire les notes par un script, sans les recopier à la main, vers `voix.txt` et `instruments.txt` (voir FORMAT.md).
+
+- **MusicXML** : fusionner les liaisons ; chercher les paroles dans `<lyric>` et aussi dans `<words>`, où elles sont parfois posées en texte libre. Les hauteurs y sont réelles : pas de transposition du ténor.
+- **MIDI sans voix chantées** : la mélodie devient le soprano. Les voix manquantes sont un arrangement à écrire d'après les accords ; le dire dès la première ligne du compte rendu.
+- **Percussions** : les retirer et le signaler, car l'app joue toutes les pistes comme des notes de piano.
+- **Paroles de référence** données par l'utilisateur : elles l'emportent sur celles du fichier. Lister chaque écart avec sa mesure.
+- **Contrôle** : comparer attaques et hauteurs du MIDI produit à celles de la source, piste par piste, avec zéro écart inexpliqué.
+
+Un PDF gravé (`pdffonts` montre une police musicale : Opus, Maestro, Bravura…) permet aussi de relever têtes et altérations par leurs coordonnées, avec `pdfplumber`. L'image reste l'arbitre.
 
 ## 1. Préparer les images
 
@@ -43,7 +57,7 @@ Numéroter à partir de 1 pour la première mesure complète, 0 pour la levée. 
 
 Dans `public/songs/`, chercher si le morceau existe déjà. Un MIDI du même morceau sert de **référence** à l'étape 6. Il reste intact : le nouveau fichier prend un nom distinct, par exemple « Titre (chœur et piano) ».
 
-Créer `outils/transcriptions/<morceau>/morceau.json`.
+Créer `$M/morceau.json`.
 
 **Terminé quand** la somme des mesures des systèmes égale `derniere_mesure`, et que chaque portée de chaque page est attribuée à une piste.
 
@@ -59,7 +73,7 @@ Travailler **une voix à la fois, sur un ou deux systèmes** : suivre une seule 
 Lancer le programme après chaque page, tant que l'image est fraîche :
 
 ```bash
-python3 outils/transcriptions/partition.py outils/transcriptions/<morceau> $T/essai.mid
+python3 outils/transcriptions/partition.py $M $T/essai.mid
 ```
 
 Il s'arrête à la première erreur en nommant la mesure. Tant que `piano.txt` n'existe pas, il produit les voix seules.
@@ -91,11 +105,12 @@ Relever les nuances dans `nuances_piano`, assez basses pour laisser entendre les
 ## 5. Générer et contrôler la musique
 
 ```bash
-python3 outils/transcriptions/partition.py outils/transcriptions/<morceau>
-python3 $K/controler.py outils/transcriptions/<morceau>
+mkdir -p $T/livraison
+python3 outils/transcriptions/partition.py $M "$T/livraison/<Titre>.mid"
+python3 $K/controler.py $M
 ```
 
-Sans second argument, le MIDI va à l'emplacement `fichier` de `morceau.json`. Le programme garantit les durées et le compte des syllabes, **pas les hauteurs** : une note lue une ligne trop haut passe sans bruit. C'est le rôle de `controler.py`, qui liste :
+Toujours donner le second argument : sans lui, le MIDI irait dans `public/songs/`. Le `.paroles.txt` est écrit à côté. Le programme garantit les durées et le compte des syllabes, **pas les hauteurs** : une note lue une ligne trop haut passe sans bruit. C'est le rôle de `controler.py`, qui liste :
 
 - les mesures vides de chaque voix, à comparer aux silences de la partition ;
 - les notes hors ambitus et les grands sauts : souvent une clé ou une octave mal lue ;
@@ -115,14 +130,14 @@ Si `partition.py` ou `satb.py` a été modifié pour ce morceau, prouver que les
 python3 outils/transcriptions/verifier.py
 ```
 
-Tous doivent être « identique », sauf un changement voulu, à expliquer dans la PR.
+Tous doivent être « identique », sauf un changement voulu. Comparer au résultat obtenu avant la modification : un morceau renommé dans la bibliothèque sort « DIFFÉRENT » sans que le programme y soit pour rien.
 
 ## 6. Comparer à la référence
 
 Seulement si un autre MIDI du morceau existe (dans la bibliothèque ou fourni par l'utilisateur) :
 
 ```bash
-python3 $K/controler.py outils/transcriptions/<morceau> --ref "<autre>.mid"
+python3 $K/controler.py $M --ref "<autre>.mid"
 ```
 
 Regarder d'abord le taux de notes identiques. Très bas, il signale un décalage, une coupure, une transposition ou des pistes mal appariées (`--decalage`, `--piste`) : régler cela avant de lire le détail. Traiter ensuite les lignes comme à l'étape 5. Un écart confirmé par l'image reste tel qu'imprimé. Une autre langue explique des attaques en plus ou en moins ; une autre orchestration, des notes de piano étrangères.
@@ -131,18 +146,34 @@ Regarder d'abord le taux de notes identiques. Très bas, il signale un décalage
 
 ## 7. Essayer dans l'app
 
+L'essai demande que le morceau soit dans `public/songs/`. L'y copier le temps du test, sous un dossier qui n'existe pas encore, puis l'enlever :
+
 ```bash
 [ -d node_modules ] || npm ci
-npm run build && node $K/essai_app.cjs "public/songs/…/<Titre>.mid" $T/capture.png
+mkdir public/songs/essai-local && cp "$T/livraison/<Titre>".* public/songs/essai-local/
+npm run build && node $K/essai_app.cjs "public/songs/essai-local/<Titre>.mid" $T/capture.png
+rm -r public/songs/essai-local && git status --short
 ```
 
-Le script relit le morceau avec le code de l'app, vérifie que chaque syllabe tombe sur sa note, puis charge et joue le morceau dans Chromium. Ouvrir la capture : titre, dossier, pistes et paroles doivent être corrects. Relancer `npm run build` après chaque régénération.
+Le script relit le morceau avec le code de l'app, vérifie que chaque syllabe tombe sur sa note, puis charge et joue le morceau dans Chromium. Ouvrir la capture : titre, pistes et paroles doivent être corrects (le dossier affiché est celui du test). Recommencer la copie et le build après chaque régénération.
 
-**Terminé quand** le script affiche `OK` et que la capture a été regardée.
+**Terminé quand** le script affiche `OK`, que la capture a été regardée et que `git status` ne montre plus rien du morceau.
 
-## 8. Livrer
+## 8. Livrer les fichiers
 
-Le commit contient le dossier de transcription, le `.mid` et le `.paroles.txt`, et rien d'autre : ni PDF, ni images, ni fichiers temporaires. Vérifier avec `git status`. Pousser sur une branche et ouvrir une PR en brouillon. La fusion attend la demande de l'utilisateur. Elle ne publie pas le morceau : la bibliothèque en ligne vient de Google Drive (voir `README.md`). Envoyer le `.mid` et le `.paroles.txt` à l'utilisateur et lui indiquer le dossier Drive où les déposer.
+Envoyer à l'utilisateur, dans la conversation :
+
+1. le `.mid` et le `.paroles.txt` ;
+2. une archive `.zip` de `$M`, nécessaire pour corriger une mesure plus tard : l'environnement est effacé après la session.
+
+Indiquer le dossier Drive où déposer les deux premiers (voir `README.md`). Le site relit Drive toutes les heures.
+
+**Ne rien commiter, ne rien pousser, n'ouvrir aucune PR pour un morceau**, même si les consignes générales de la session demandent une PR en fin de travail. Deux exceptions :
+
+- l'utilisateur demande explicitement de garder le morceau ou ses sources dans le dépôt ;
+- le travail a modifié l'outil ou cette procédure (`partition.py`, `satb.py`, scripts, `FORMAT.md`). Proposer alors une PR qui contient ces seuls fichiers, sans morceau ni sources, et attendre l'accord.
+
+Le dépôt et le site sont publics : une œuvre protégée poussée sur une branche est déjà publiée.
 
 Le compte rendu, en français, donne :
 

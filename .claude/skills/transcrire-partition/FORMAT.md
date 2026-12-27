@@ -1,6 +1,6 @@
 # Format des fichiers de transcription
 
-Un dossier `outils/transcriptions/<morceau>/` contient `morceau.json`, `voix.txt` et, s'il y a un accompagnement, `piano.txt`. `partition.py` les lit.
+Le dossier du morceau contient `morceau.json`, `voix.txt` et, s'il y a un accompagnement, `piano.txt` ou `instruments.txt`. `partition.py` les lit.
 
 ## Notes et durées (communs aux deux fichiers)
 
@@ -41,6 +41,9 @@ Un dossier `outils/transcriptions/<morceau>/` contient `morceau.json`, `voix.txt
 - `deroule` (facultatif) : ordre des mesures jouées, voir « Reprises et couplets ».
 - `pistes` : une piste enchaîne une ou plusieurs sections de `voix.txt`. Une section peut servir à deux pistes, tant que les voix chantent à l'unisson.
 - `nom` : l'app reconnaît le pupitre au nom de la piste. Employer `Soprano`, `Alto`, `Ténor`, `Basse`, suivis de `I`/`II` en cas de division, et `Soprano solo` pour un soliste.
+- Instrument mélodique (flûte, violoncelle…) : une piste avec `"programme"` (numéro General MIDI, de 0 à 127) et, si besoin, `"nuances"` (comme `nuances_piano`). Sa section de `voix.txt` s'écrit sans `|` ni paroles. Dire « Guitare basse » et non « Basse électrique », que l'app prendrait pour le pupitre.
+- `accompagnement` (facultatif) : `{"nom": "Guitare acoustique", "programme": 24, "transposition": -12}` quand `piano.txt` contient un autre instrument que le piano.
+- Guitare et guitare basse sonnent une octave plus bas que l'écrit : `"transposition": -12`.
 
 ## voix.txt
 
@@ -93,6 +96,18 @@ Chaque mesure s'écrit une fois. Les couplets s'ajoutent sur la même ligne, sé
 - Un saut ne peut pas couper une note tenue, ni partir ou arriver au milieu d'une liaison : le programme le refuse.
 - Chaque saut ouvre un nouveau paragraphe de paroles. Sans `deroule`, le morceau est joué une fois, dans l'ordre.
 - Si la musique d'une voix change d'un couplet à l'autre, écrire ces mesures à part, à la suite, avec leurs propres numéros.
+
+## instruments.txt (facultatif)
+
+Pour des instruments repris d'un MIDI existant, où des notes de durées différentes se chevauchent. Chaque section `[X]` sert à une piste avec `"programme"`. Une note s'écrit `position@hauteur:durée`, la position étant comptée depuis le début de la mesure, en doubles croches :
+
+```
+[Fl]
+1 8/3@g4:4/3 4@c5e5:4/3
+2 0@f5:20
+```
+
+Une note peut dépasser la barre de mesure ; les silences ne s'écrivent pas.
 
 ## piano.txt
 

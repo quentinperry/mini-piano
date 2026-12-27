@@ -54,6 +54,7 @@ class Morceau:
             self.debuts[m + 1] = self.debuts[m] + duree(str(Fraction(16 * num, den)))
         self.passages = self._lire_deroule()
         self.voix = self._lire_voix()
+        self.voix.update(self._lire_instruments())
         self.piano = self._lire_piano()
 
     # ----- repères -----
@@ -162,6 +163,7 @@ class Morceau:
     def _lire_voix(self):
         """{section: [(début, durée, hauteurs, ((marque, syllabe) par couplet))]}"""
         sections, cur, deja, nom = {}, None, [], ""
+        instruments = {x for p in self.cfg["pistes"] if "programme" in p for x in p["sections"]}
         for ligne in self._lignes("voix.txt"):
             if ligne.startswith("["):
                 nom = ligne.strip("[]")
@@ -173,6 +175,9 @@ class Morceau:
             m = self._numero(num, deja, f"[{nom}]")
             ou = f"[{nom}] mesure {m}"
             attaques = sum(not n.startswith(("r:", "+")) for n in notes)
+            if nom in instruments:
+                assert not textes, f"{ou} : paroles sous un instrument"
+                textes = [" ".join("_" * attaques)]
             couplets = [self._syllabes(x, attaques, f"{ou}, couplet {i}" if len(textes) > 1 else ou)
                         for i, x in enumerate(textes or [""], 1)]
             voulus = {c for a, b, c, _ in self.passages if a <= m <= b}
@@ -199,6 +204,29 @@ class Morceau:
             assert t == self.debut(m + 1), f"{ou} : {t - self.debut(m)} doubles croches au lieu de {self.longueur(m)}"
         return sections
 
+    def _lire_instruments(self):
+        """instruments.txt (facultatif) -> {section: notes}, chaque note placée par sa position dans la mesure."""
+        if not os.path.exists(os.path.join(self.dossier, "instruments.txt")):
+            return {}
+        sections, deja, nom = {}, [], ""
+        for ligne in self._lignes("instruments.txt"):
+            if ligne.startswith("["):
+                nom, deja = ligne.strip("[]"), []
+                assert nom not in sections and nom not in self.voix, f"section [{nom}] en double"
+                sections[nom] = []
+                continue
+            num, *notes = ligne.split()
+            m = self._numero(num, deja, f"[{nom}]")
+            for tok in notes:
+                position, note = tok.split("@")
+                h, d = note.split(":")
+                position, d = duree(position), duree(d)
+                assert 0 <= position < self.longueur(m) and d > 0, f"[{nom}] mesure {m} : {tok} hors de la mesure"
+                sections[nom].append((self.debut(m) + position, d, self.accord(h, m), (("", "_"),)))
+        for notes in sections.values():
+            notes.sort(key=lambda n: n[0])
+        return sections
+
     def pistes(self):
         """[(nom, notes)] telles qu'écrites : sections enchaînées, à la hauteur réelle."""
         out = []
@@ -206,7 +234,7 @@ class Morceau:
             tr = p.get("transposition", 0)
             notes = [(s, d, tuple(q + tr for q in h), x) for sec in p["sections"] for s, d, h, x in self.voix[sec]]
             for a, b in zip(notes, notes[1:]):
-                assert a[0] + a[1] <= b[0], f"{p['nom']} : sections qui se chevauchent, mesure {self.mesure_de(b[0])}"
+                assert "programme" in p or a[0] + a[1] <= b[0], f"{p['nom']} : sections qui se chevauchent, mesure {self.mesure_de(b[0])}"
             out.append((p["nom"], notes))
         return out
 
@@ -227,8 +255,16 @@ class Morceau:
     def piano_joue(self):
         """[(début, fin, hauteur, vélocité)] dans l'ordre joué."""
         nuances = self.cfg.get("nuances_piano", [[0, 66]])
-        return [(s + dec, s + d + dec, h, en_vigueur(nuances, self.mesure_de(s)))
+        tr = self.cfg.get("accompagnement", {}).get("transposition", 0)
+        return [(s + dec, s + d + dec, h + tr, en_vigueur(nuances, self.mesure_de(s)))
                 for _, _, dec, (s, d, h) in self.derouler([(s, e - s, h) for s, e, h in self.piano], "piano")]
+
+    def instrument_joue(self, p):
+        """[(début, fin, hauteur, vélocité)] d'une piste d'instrument, dans l'ordre joué."""
+        nuances, tr = p.get("nuances", [[0, 66]]), p.get("transposition", 0)
+        notes = [n for sec in p["sections"] for n in self.voix[sec]]
+        return [(s + dec, s + d + dec, q + tr, en_vigueur(nuances, self.mesure_de(s)))
+                for _, _, dec, (s, d, h, _) in self.derouler(notes, p["nom"]) for q in h]
 
     # ----- piano -----
 
@@ -319,9 +355,9 @@ def piste(ev):
     return b"MTrk" + struct.pack(">I", len(out)) + out
 
 
-def evenements(notes, canal):
+def evenements(notes, canal, programme=0):
     """notes : [(début, fin, hauteur, vélocité)] en doubles croches."""
-    ev = [(0, 1, bytes([0xC0 | canal, 0]))]
+    ev = [(0, 1, bytes([0xC0 | canal, programme]))]
     for s, e, h, vel in notes:
         a, b = round(s * SIX), round(e * SIX)
         ev.append((a, 3, bytes([0x90 | canal, h, vel])))
@@ -365,17 +401,23 @@ def ecrire(mo, chemin):
         tete.append((round(s * SIX), 2, meta(0x51, round(60_000_000 / bpm).to_bytes(3, "big"))))
     pistes, texte = [piste(tete)], [f"# {x}" for x in c["entete_paroles"]]
     voix = mo.pistes_jouees()
-    for canal, (nom, notes) in zip(CANAUX, voix):
+    for canal, (nom, notes), p in zip(CANAUX, voix, c["pistes"]):
         ev = [(0, 0, meta(3, nom.encode("utf-8")))]
+        if "programme" in p:
+            pistes.append(piste(ev + evenements(mo.instrument_joue(p), canal, p["programme"])))
+            print(f"{nom} : {len(notes)} notes, instrument")
+            continue
         ev += evenements([(s, s + d, q, NOTE_VOIX) for s, d, h, _ in notes for q in h], canal)
         pistes.append(piste(ev + paroles_midi(notes)))
         texte.append(f"\n[{nom}]\n{paroles_texte(notes)}".rstrip())
         print(f"{nom} : {len(notes)} notes")
     if mo.piano:
-        ev = [(0, 0, meta(3, b"Piano"))]
-        ev += evenements(mo.piano_joue(), CANAUX[len(voix)])
+        acc = c.get("accompagnement", {})
+        nom = acc.get("nom", "Piano")
+        ev = [(0, 0, meta(3, nom.encode("utf-8")))]
+        ev += evenements(mo.piano_joue(), CANAUX[len(voix)], acc.get("programme", 0))
         pistes.append(piste(ev))
-        print(f"Piano : {len(mo.piano)} notes")
+        print(f"{nom} : {len(mo.piano)} notes")
     with open(chemin, "wb") as f:
         f.write(b"MThd" + struct.pack(">IHHH", 6, 1, len(pistes), PPQ) + b"".join(pistes))
     with open(os.path.splitext(chemin)[0] + ".paroles.txt", "w", encoding="utf-8") as f:

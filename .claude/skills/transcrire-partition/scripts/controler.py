@@ -65,7 +65,8 @@ def seul(mo, voix, mesures):
             else:
                 blancs.append([m, m])
         print(f"{nom_v} : mesures vides {', '.join(f'{a}-{b}' if a != b else str(a) for a, b in blancs) or 'aucune'}")
-        bas, haut = next((v for k, v in AMBITUS.items() if k in nom_v.lower()), (0, 127))
+        instrument = any(p["nom"] == nom_v and "programme" in p for p in mo.cfg["pistes"])
+        bas, haut = next((v for k, v in AMBITUS.items() if k in nom_v.lower() and not instrument), (0, 127))
         prec = None
         for s, d, h, _ in notes:
             m = mo.mesure_de(s)

@@ -41,6 +41,9 @@ Un dossier `outils/transcriptions/<morceau>/` contient `morceau.json`, `voix.txt
 - `deroule` (facultatif) : ordre des mesures jouées, voir « Reprises et couplets ».
 - `pistes` : une piste enchaîne une ou plusieurs sections de `voix.txt`. Une section peut servir à deux pistes, tant que les voix chantent à l'unisson.
 - `nom` : l'app reconnaît le pupitre au nom de la piste. Employer `Soprano`, `Alto`, `Ténor`, `Basse`, suivis de `I`/`II` en cas de division, et `Soprano solo` pour un soliste.
+- Instrument mélodique (flûte, violoncelle…) : une piste avec `"programme"` (numéro General MIDI, de 0 à 127) et, si besoin, `"nuances"` (comme `nuances_piano`). Sa section de `voix.txt` s'écrit sans `|` ni paroles. Dire « Guitare basse » et non « Basse électrique », que l'app prendrait pour le pupitre.
+- `accompagnement` (facultatif) : `{"nom": "Guitare acoustique", "programme": 24, "transposition": -12}` quand `piano.txt` contient un autre instrument que le piano.
+- Guitare et guitare basse sonnent une octave plus bas que l'écrit : `"transposition": -12`.
 
 ## voix.txt
 

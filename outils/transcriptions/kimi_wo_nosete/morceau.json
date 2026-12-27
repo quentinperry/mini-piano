@@ -1,0 +1,157 @@
+{
+  "titre": "Kimi wo Nosete",
+  "fichier": "public/songs/Joe Hisaishi/Kimi wo Nosete.mid",
+  "source": "Joe Hisaishi, Kimi wo Nosete (Le Château dans le ciel), arr. Carlos Castañón, SATB, flûte, violoncelle, guitare et guitare basse, PDF Sibelius de 7 pages",
+  "armure": [
+    [
+      0,
+      -2
+    ]
+  ],
+  "chiffrage": [
+    [
+      0,
+      "4/4"
+    ]
+  ],
+  "levee": 0,
+  "derniere_mesure": 101,
+  "tempi": [
+    [
+      0,
+      100
+    ]
+  ],
+  "nuances_piano": [
+    [
+      0,
+      52
+    ]
+  ],
+  "accompagnement": {
+    "nom": "Guitare acoustique",
+    "programme": 24,
+    "transposition": -12
+  },
+  "pistes": [
+    {
+      "nom": "Soprano",
+      "sections": [
+        "S"
+      ]
+    },
+    {
+      "nom": "Alto",
+      "sections": [
+        "A"
+      ]
+    },
+    {
+      "nom": "Ténor",
+      "sections": [
+        "T"
+      ],
+      "transposition": -12
+    },
+    {
+      "nom": "Basse",
+      "sections": [
+        "B"
+      ]
+    },
+    {
+      "nom": "Flûte",
+      "sections": [
+        "Fl"
+      ],
+      "programme": 73,
+      "nuances": [
+        [
+          0,
+          72
+        ]
+      ]
+    },
+    {
+      "nom": "Violoncelle",
+      "sections": [
+        "Vc"
+      ],
+      "programme": 42,
+      "nuances": [
+        [
+          0,
+          64
+        ],
+        [
+          27,
+          70
+        ],
+        [
+          35,
+          48
+        ],
+        [
+          50,
+          72
+        ],
+        [
+          59,
+          62
+        ],
+        [
+          67,
+          70
+        ],
+        [
+          84,
+          64
+        ],
+        [
+          100,
+          54
+        ]
+      ]
+    },
+    {
+      "nom": "Guitare basse",
+      "sections": [
+        "Bs"
+      ],
+      "programme": 33,
+      "transposition": -12,
+      "nuances": [
+        [
+          0,
+          62
+        ],
+        [
+          35,
+          50
+        ],
+        [
+          63,
+          56
+        ],
+        [
+          67,
+          66
+        ],
+        [
+          84,
+          62
+        ],
+        [
+          100,
+          54
+        ]
+      ]
+    }
+  ],
+  "entete_paroles": [
+    "Joe Hisaishi — Kimi wo Nosete, arr. Carlos Castañón",
+    "Paroles japonaises en rōmaji, une syllabe par note du MIDI.",
+    "Fichier produit par outils/transcriptions/partition.py (dossier kimi_wo_nosete).",
+    "« _ » = la syllabe tient une note de plus ; « ~ » = deux syllabes sur une note."
+  ]
+}

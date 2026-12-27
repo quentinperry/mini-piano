@@ -1,0 +1,188 @@
+# Joe Hisaishi — Kimi wo Nosete, arr. Carlos Castañón
+# Paroles japonaises en rōmaji, une syllabe par note du MIDI.
+# Fichier produit par outils/transcriptions/partition.py (dossier kimi_wo_nosete).
+# « _ » = la syllabe tient une note de plus ; « ~ » = deux syllabes sur une note.
+
+[Soprano]
+Uuu uuu uuu uuu uuu uuu
+Aa aa aa aa
+Uuu uu uu uu uu
+nu nu nu nu
+ki-mi ga i-ru ka-ra
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN_
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon-de
+
+Aa aa aa aa a
+At-su-i o-mo-i
+Aa aa_
+Aa aa aa aa a
+A-no ma-na-za shi
+
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o ka-ku-shi-te
+Ka-ga-ya-ku hi-to-mi
+Ki-ra-me-ku
+Aa aa aa aa
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+to de-a-u
+Bo-ku-ra o no-se-te
+
+Uu uu uu uu uu uu
+uu uu uu uu uu uu uu uu uu uu
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN_
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon-de
+
+Aa aa aa aa a
+At-su-i o-mo-i
+Aa aa_
+Aa aa aa aa a
+A-no ma-na-za shi
+
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o ka-ku-shi-te
+Ka-ga-ya-ku hi-to-mi
+Ki-ra-me-ku
+Aa aa aa aa
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+to de-a-u
+Bo-ku-ra o no-se-te
+Bo-ku-ra~o no-se-te
+
+[Alto]
+A-no chi-he-i-sen_
+Ka-ga-ya-ku no wa
+Do-ko ka ni ki-mi wo
+Ka-ku-shi-te i-ru ka-ra
+Ta-ku-san_ no hi ga
+Nat-su-ka-shi-i no wa
+a-no do-re ka hi-tot-su ni
+ki-mi ga i-ru ka-ra
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN_
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon-de_
+
+Aa aa aa aa a
+At-su-i o-mo-i
+Aa
+Aa aa aa aa a
+A-no ma-na-za shi
+
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o ka-ku-shi-te
+Ka-ga-ya-ku hi-to-mi
+Ki-ra-me-ku to-mo-shi-bi
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+It-su-ka ki-to de-a-u
+Bo-ku-ra o no-se-te
+
+Uu uu uu uu
+uu uu uu uu uu uu uu
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN_
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon-de_
+
+Aa aa aa aa a
+At-su-i o-mo-i
+Aa
+Aa aa aa aa a
+A-no ma-na-za shi
+
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o ka-ku-shi-te
+Ka-ga-ya-ku hi-to-mi
+Ki-ra-me-ku to-mo-shi-bi
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+It-su-ka ki-to de-a-u
+Bo-ku-ra o no-se-te
+Bo-ku-ra~o no-se-te
+
+[Ténor]
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uu nu nu nu nu nu
+ki-mi ga i-ru ka-ra
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN___
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon_ de
+
+Tou-san ga no-ko-shi-ta
+At-su-i o-mo-i
+Kaa-san ga ku-re-ta
+A-no ma-na-za shi
+
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+It-su-ka ki-to de-a-u
+Bo-ku-ra o no-se-te
+
+Uu uu uu uu
+uu uu uu uu uu
+
+Sa-a, de-ka-ke-yo-u!
+Hi-to-ki-re no PAN___
+NA-I-FU, RAN_ PU ka-ban ni
+Tsu-me-kon_ de
+
+Tou-san ga no-ko-shi-ta
+At-su-i o-mo-i
+Kaa-san ga ku-re-ta
+A-no ma-na-za shi
+
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Chi-ky-uu wa ma-wa-ru
+Ki-mi o no-se-te
+It-su-ka ki-to de-a-u
+Bo-ku-ra o no-se-te
+Bo-ku-ra~o no-se-te
+
+[Basse]
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uu uu~uu uu uu uu
+Uu uu uu uu uu uu
+Uu uu uu uu
+Uu uu
+
+Tou-san ga no-ko-shi-ta
+At-su-i o-mo-i
+Kaa-san ga ku-re-ta
+A-no ma-na-za shi
+
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uu uu~uu uu uu uu
+
+Uu uu uu uu uu uu
+Uu uu uu uu uu uu
+Uu uu uu uu
+Uu uu
+
+Tou-san ga no-ko-shi-ta
+At-su-i o-mo-i
+Kaa-san ga ku-re-ta
+A-no ma-na-za shi
+
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uuu uuu uuu uuu
+Uu uu uu uu uu uu uu uu uu

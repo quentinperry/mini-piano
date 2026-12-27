@@ -1,0 +1,118 @@
+{
+  "titre": "Ponyo on the Cliff by the Sea",
+  "fichier": "public/songs/Joe Hisaishi/Ponyo on the Cliff by the Sea.mid",
+  "source": "Joe Hisaishi, Gake no ue no Ponyo, arrangement SATB et piano de Da Diamond Hoe (nom d'arrangeur du fichier), MusicXML de 81 mesures",
+  "armure": [
+    [
+      0,
+      -1
+    ]
+  ],
+  "chiffrage": [
+    [
+      0,
+      "4/4"
+    ]
+  ],
+  "levee": 0,
+  "derniere_mesure": 81,
+  "tempi": [
+    [
+      0,
+      120
+    ]
+  ],
+  "pistes": [
+    {
+      "nom": "Soprano",
+      "sections": [
+        "S"
+      ]
+    },
+    {
+      "nom": "Alto",
+      "sections": [
+        "A"
+      ]
+    },
+    {
+      "nom": "Ténor",
+      "sections": [
+        "T"
+      ]
+    },
+    {
+      "nom": "Basse",
+      "sections": [
+        "B"
+      ]
+    },
+    {
+      "nom": "Piano",
+      "sections": [
+        "Piano"
+      ],
+      "programme": 0,
+      "nuances": [
+        [
+          0,
+          68
+        ],
+        [
+          4,
+          56
+        ],
+        [
+          12,
+          66
+        ],
+        [
+          16,
+          48
+        ],
+        [
+          28,
+          56
+        ],
+        [
+          30,
+          50
+        ],
+        [
+          34,
+          56
+        ],
+        [
+          42,
+          66
+        ],
+        [
+          50,
+          48
+        ],
+        [
+          62,
+          56
+        ],
+        [
+          64,
+          50
+        ],
+        [
+          68,
+          56
+        ],
+        [
+          76,
+          66
+        ]
+      ]
+    }
+  ],
+  "entete_paroles": [
+    "Joe Hisaishi — Ponyo on the Cliff by the Sea (Gake no ue no Ponyo), arrangement SATB",
+    "Paroles japonaises en rōmaji, une syllabe par note du MIDI.",
+    "Fichier produit par outils/transcriptions/partition.py (dossier ponyo).",
+    "« _ » = la syllabe tient une note de plus."
+  ]
+}

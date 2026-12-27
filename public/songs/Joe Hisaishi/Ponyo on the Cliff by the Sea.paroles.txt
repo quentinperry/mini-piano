@@ -1,0 +1,138 @@
+# Joe Hisaishi — Ponyo on the Cliff by the Sea (Gake no ue no Ponyo), arrangement SATB
+# Paroles japonaises en rōmaji, une syllabe par note du MIDI.
+# Fichier produit par outils/transcriptions/partition.py (dossier ponyo).
+# « _ » = la syllabe tient une note de plus.
+
+[Soprano]
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Pee-ta pee-ta, pyoon_ pyon_
+A-shit-te i-i na ka-ke-cha-o!
+Nii-gi nii-gi, buun_ bun_
+O-te-te wa i-i na tsu-nai-ja-o!
+
+Ooh_ ru to
+ooh__
+Paa-ku pa-ku chug-gyu!
+Paa-ku pa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Mi-te-i-ru
+
+Is-sho-ni wa-ra-u to hop-pe ga a-tsu-i yo
+Waa-ku wa-ku chug-gyu!
+Waa-ku wa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ga-ke no u-e ni yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, on-na no_ ko
+Man-ma-ru o-na-ka no gen-ki na ko
+
+[Alto]
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Pe-ta pe-ta, pyon_ pyon_
+I-i na ka-ke-cha-o!
+Ni-gi ni-gi, bun_ bun_
+I-i na tsu-nai-ja-o!
+
+Ooh_ ru to
+ooh_ ru yo
+Paa-ku pa-ku chug-gyu!
+Paa-ku pa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Ooh_ u to
+ooh_ i yo
+Waa-ku wa-ku chug-gyu!
+Waa-ku wa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ga-ke no u-e ni yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, on-na no_ ko
+Man-ma-ru o-na-ka no gen-ki na ko
+
+[Ténor]
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ooh______
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Tsu-nai-ja-o!
+
+A-no ko to ha-ne-ru to ko-ko-ro mo o-do-ru yo
+Paa-ku pa-ku chug-gyu!
+Paa-ku pa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ooh______
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Fuu-ku fu-ku i-i nio-i
+O-na-ka ga su-i-ta ta-be-cha-o!
+You-ku yo-ku mi-te mi-yo-u
+A-no ko mo kit_-to mi-te-i-ru
+
+Ooh_ u to
+ooh__
+Waa-ku wa-ku chug-gyu!
+Waa-ku wa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ooh______
+Po-nyo, po-nyo, po-nyo, on-na no_ ko
+Man-ma-ru o-na-ka no gen-ki na ko
+
+[Basse]
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Ooh_ ru to
+ooh_ ru yo
+Paa-ku pa-ku chug-gyu!
+Paa-ku pa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+A-o-i u-mi ka-ra yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, fu-ku-ran_-da
+Man-ma-ru o-na-ka no on-na no ko
+
+Fu-ku fu-ku, i-i nio-i
+Su-i-ta ta-be-cha-o!
+Yo-ku yo-ku mi-te mi-you
+Kit_-to mi-te-i-ru
+
+Ooh_ u to
+ooh_ i yo
+Waa-ku wa-ku chug-gyu!
+Waa-ku wa-ku chug-gyu!
+A-no ko ga da-i-su-ki mak_-kak_-ka no
+
+Po-nyo, po-nyo, po-nyo, sa-ka-na no ko
+Ga-ke no u-e ni yat__-te ki-ta
+Po-nyo, po-nyo, po-nyo, on-na no_ ko
+Man-ma-ru o-na-ka no gen-ki na ko

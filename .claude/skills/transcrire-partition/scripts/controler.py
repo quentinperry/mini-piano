@@ -74,7 +74,7 @@ def seul(mo, voix, mesures):
                 for q in h:
                     if not bas <= q <= haut:
                         print(f"  mesure {m} : {nom(q)} hors de l'ambitus habituel")
-                if prec and s == prec[0] and min(abs(x - y) for x in h for y in prec[1]) > 12:
+                if prec and not instrument and s == prec[0] and min(abs(x - y) for x in h for y in prec[1]) > 12:
                     print(f"  mesure {m} : saut {noms(prec[1])} -> {noms(h)}")
             prec = (s + d, h)
     if mo.piano:

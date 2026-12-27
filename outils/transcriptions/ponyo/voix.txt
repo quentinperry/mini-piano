@@ -1,0 +1,220 @@
+# Ponyo, arrangement SATB. Notes du MusicXML, hauteurs réelles (ténor compris).
+# Paroles : rōmaji de référence, posé d'après les kana de la partition.
+
+[S]
+4 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+5 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | sa- ka- na no ko / A-
+6 b4:2 g4:2 g4:2 b4:2 a4:2 f4:2 r:2 a4:2 | o- i u- mi ka- ra yat-
+7 g4:2 d4:2 e4:2 f4:2 g4:4 r:4 | _ _ te ki- ta
+8 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+9 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | fu- ku- ran- _ da / Man-
+10 b4:2 g4:2 g4:2 b4:2 a4:2 f4:2 r:2 a4:2 | ma- ru o- na- ka no on-
+11 g4:2 e4:2 r:2 f4:2 +f4:2 r:2 r:4 | na no ko
+16 f4:4 c4:2 f4:2 g4:4 r:4 | // Pee- ta pee- ta,
+17 g4:4 c4:2 g4:2 a4:4 r:4 | pyoon _ pyon _
+18 a4:3 f4:1 +f4:2 a4:2 b4:2 c5:2 d5:4 | / A- shit- te i- i na
+19 c5:3 a4:1 +a4:2 f4:2 g4:4 r:4 | ka- ke- cha- o!
+20 f4:4 c4:2 f4:2 g4:4 r:4 | / Nii- gi nii- gi,
+21 g4:4 c4:2 g4:2 a4:4 r:4 | buun _ bun _
+22 a4:3 f4:1 f4:2 a4:2 b4:2 c5:2 d5:4 | / O- te- te wa i- i na
+23 c5:3 a4:1 +a4:2 c4:2 f4:4 r:4 | tsu- nai- ja- o!
+24 g4:8 b4:8 | // Ooh _
+25 a4:8 c5:8 | ru to
+26 b4:8 d5:8 | / ooh _
+27 c5:16 | _
+28 f4:3 f4:1 e4:2 f4:2 d5:2 c5:2 r:4 | / Paa- ku pa- ku chug- gyu!
+29 d4:3 d4:1 d4:2 d4:2 c5:2 b4:2 r:4 | / Paa- ku pa- ku chug- gyu!
+30 r:4 a4:4 b4:4 c5:4 | / A- no ko
+31 a4:4 a4:4 g4:4 f4:4 | ga da- i- su-
+32 g4:16 | ki
+33 c4:2 f4:1 r:1 f4:2 g4:1 r:1 g4:4 a4:4 | mak- _ kak- _ ka no
+34 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+35 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | sa- ka- na no ko / A-
+36 b4:2 g4:2 g4:2 b4:2 a4:2 f4:2 r:2 a4:2 | o- i u- mi ka- ra yat-
+37 g4:2 d4:2 e4:2 f4:2 g4:4 r:4 | _ _ te ki- ta
+38 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+39 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | fu- ku- ran- _ da / Man-
+40 b4:2 g4:2 g4:2 b4:2 a4:2 f4:2 r:2 a4:2 | ma- ru o- na- ka no on-
+41 g4:2 e4:2 r:2 f4:2 +f4:2 r:2 r:4 | na no ko
+57 c5:3 a4:1 +a4:2 c4:2 f4:4 r:4 | // Mi- te- i- ru
+58 r:2 g4:4 g4:2 f4:4 f4:2 g4:2 | // Is- sho- ni wa- ra-
+59 a4:8 c5:8 | u to
+60 r:2 g4:4 a4:2 g4:4 f4:2 c#4:2 | hop- pe ga a- tsu-
+61 c4:4 a4:12 | i yo
+62 f4:3 f4:1 e4:2 f4:2 d5:2 c5:2 r:4 | / Waa- ku wa- ku chug- gyu!
+63 d4:3 d4:1 d4:2 d4:2 c5:2 b4:2 r:4 | / Waa- ku wa- ku chug- gyu!
+64 r:4 a4:4 b4:4 c5:4 | / A- no ko
+65 f4:4 f4:4 g4:4 a4:4 | ga da- i- su-
+66 g4:16 | ki
+67 c4:2 f4:1 r:1 f4:2 g4:1 r:1 g4:4 a4:4 | mak- _ kak- _ ka no
+68 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+69 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | sa- ka- na no ko / Ga-
+70 b4:2 g4:2 r:2 b4:2 a4:2 f4:2 r:2 a4:2 | ke no u- e ni yat-
+71 g4:2 d4:2 e4:2 f4:2 g4:4 r:4 | _ _ te ki- ta
+72 c5:4 a4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+73 d4:2 f4:2 b4:2 d5:2 c5:4 r:2 a4:2 | on- na no _ ko / Man-
+74 b4:2 g4:2 g4:2 b4:2 a4:2 f4:2 r:2 a4:2 | ma- ru o- na- ka no gen-
+75 g4:2 e4:2 r:2 f4:2 +f4:2 r:2 r:4 | ki na ko
+
+[A]
+4 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+5 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | sa- ka- na no ko / A-
+6 g4:2 e4:2 e4:2 g4:2 f4:2 d4:2 r:2 f4:2 | o- i u- mi ka- ra yat-
+7 e4:2 d4:2 e4:2 f4:2 e4:4 r:4 | _ _ te ki- ta
+8 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+9 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | fu- ku- ran- _ da / Man-
+10 g4:2 e4:2 e4:2 g4:2 f4:2 d4:2 r:2 f4:2 | ma- ru o- na- ka no on-
+11 e4:2 c4:2 r:2 c4:2 +c4:2 r:2 r:4 | na no ko
+16 r:4 r:4 r:2 c4:2 e4:2 f4:2 | // Pe- ta pe-
+17 g4:4 r:4 r:2 c4:2 f4:2 g4:2 | ta, pyon _ pyon
+18 a4:4 r:4 f4:2 e4:2 d4:4 | _ / I- i na
+19 c#4:3 c#4:1 +c#4:2 c#4:2 c4:4 r:4 | ka- ke- cha- o!
+20 r:4 r:4 r:2 c4:2 e4:2 f4:2 | / Ni- gi ni-
+21 g4:4 r:4 r:2 c4:2 f4:2 g4:2 | gi, bun _ bun
+22 a4:4 r:4 f4:2 a4:2 b4:4 | _ / I- i na
+23 b4:3 a4:1 +a4:2 g4:2 f4:4 r:4 | tsu- nai- ja- o!
+24 e4:8 g4:8 | // Ooh _
+25 f4:8 a4:8 | ru to
+26 g4:8 f4:8 | / ooh _
+27 a3:4 f4:12 | ru yo
+28 d4:3 d4:1 c#4:2 d4:2 b4:2 a4:2 r:4 | / Paa- ku pa- ku chug- gyu!
+29 f4:3 f4:1 f4:2 f4:2 f4:2 e4:2 r:4 | / Paa- ku pa- ku chug- gyu!
+30 r:4 f4:4 g4:4 a4:4 | / A- no ko
+31 f4:4 f4:4 c4:4 f4:4 | ga da- i- su-
+32 g4:16 | ki
+33 c4:2 f4:1 r:1 f4:2 g4:1 r:1 e4:4 f4:4 | mak- _ kak- _ ka no
+34 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+35 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | sa- ka- na no ko / A-
+36 g4:2 e4:2 e4:2 g4:2 f4:2 d4:2 r:2 f4:2 | o- i u- mi ka- ra yat-
+37 e4:2 d4:2 e4:2 f4:2 e4:4 r:4 | _ _ te ki- ta
+38 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+39 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | fu- ku- ran- _ da / Man-
+40 g4:2 e4:2 e4:2 g4:2 f4:2 d4:2 r:2 f4:2 | ma- ru o- na- ka no on-
+41 e4:2 c4:2 r:2 c4:2 +c4:2 r:2 r:4 | na no ko
+58 b3:8 e4:8 | // Ooh _
+59 c4:8 f4:8 | u to
+60 c#4:8 b3:8 | / ooh _
+61 c4:4 f4:12 | i yo
+62 d4:3 d4:1 c#4:2 d4:2 b4:2 a4:2 r:4 | / Waa- ku wa- ku chug- gyu!
+63 f4:3 f4:1 f4:2 f4:2 f4:2 e4:2 r:4 | / Waa- ku wa- ku chug- gyu!
+64 r:4 f4:4 g4:4 a4:4 | / A- no ko
+65 f4:4 f4:4 c4:4 f4:4 | ga da- i- su-
+66 g4:16 | ki
+67 c4:2 f4:1 r:1 f4:2 g4:1 r:1 e4:4 f4:4 | mak- _ kak- _ ka no
+68 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | // Po- nyo, po- nyo, po- nyo,
+69 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | sa- ka- na no ko / Ga-
+70 g4:2 e4:2 r:2 g4:2 f4:2 d4:2 r:2 f4:2 | ke no u- e ni yat-
+71 e4:2 d4:2 e4:2 f4:2 e4:4 r:4 | _ _ te ki- ta
+72 f4:4 c4:2 f4:2 r:2 c4:2 c4:2 c4:2 | / Po- nyo, po- nyo, po- nyo,
+73 d4:2 f4:2 b4:2 b4:2 a4:4 r:2 f4:2 | on- na no _ ko / Man-
+74 g4:2 e4:2 e4:2 g4:2 f4:2 d4:2 r:2 f4:2 | ma- ru o- na- ka no gen-
+75 e4:2 c4:2 r:2 c4:2 +c4:2 r:2 r:4 | ki na ko
+
+[T]
+4 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+5 d3:2 f3:2 b3:2 d4:2 c4:4 r:4 | sa- ka- na no ko
+6 c4:4 c#4:4 d4:4 a3:4 | / Ooh _ _ _
+7 b3:4 bn3:4 c4:4 r:4 | _ _ _
+8 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+9 d3:2 f3:2 b3:2 d4:2 c4:4 r:2 c4:2 | fu- ku- ran- _ da / Man-
+10 d4:2 b3:2 b3:2 d4:2 c4:2 a3:2 r:2 c4:2 | ma- ru o- na- ka no on-
+11 b3:2 g3:2 r:2 a3:2 +a3:2 r:2 r:4 | na no ko
+23 c4:3 a3:1 +a3:2 c3:2 f3:4 r:4 | // Tsu- nai- ja- o!
+24 r:2 g3:2 g3:2 g3:2 g3:4 f3:2 g3:2 | // A- no ko to ha- ne-
+25 a3:8 c4:8 | ru to
+26 r:2 g3:2 g3:2 a3:2 g3:4 f3:2 c#3:2 | ko- ko- ro mo o- do-
+27 c3:4 a3:12 | ru yo
+28 f3:3 f3:1 e3:2 f3:2 d4:2 c4:2 r:4 | / Paa- ku pa- ku chug- gyu!
+29 d3:3 d3:1 d3:2 d3:2 c4:2 b3:2 r:4 | / Paa- ku pa- ku chug- gyu!
+30 r:4 a3:4 b3:4 c4:4 | / A- no ko
+31 f3:4 f3:4 g3:4 a3:4 | ga da- i- su-
+32 g3:16 | ki
+33 c3:2 f3:1 r:1 f3:2 g3:1 r:1 g3:4 a3:4 | mak- _ kak- _ ka no
+34 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+35 d3:2 f3:2 b3:2 d4:2 c4:4 r:4 | sa- ka- na no ko
+36 c4:4 c#4:4 d4:4 a3:4 | / Ooh _ _ _
+37 b3:4 bn3:4 c4:4 r:4 | _ _ _
+38 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+39 d3:2 f3:2 b3:2 d4:2 c4:4 r:2 c4:2 | fu- ku- ran- _ da / Man-
+40 d4:2 b3:2 b3:2 d4:2 c4:2 a3:2 r:2 c4:2 | ma- ru o- na- ka no on-
+41 b3:2 g3:2 r:2 a3:2 +a3:2 r:2 r:4 | na no ko
+50 f3:4 c3:2 f3:2 g3:4 r:4 | // Fuu- ku fu- ku
+51 g3:4 e3:2 g3:2 a3:4 r:4 | i- i nio- i
+52 a3:3 f3:1 f3:2 a3:2 b3:2 c4:2 d4:4 | / O- na- ka ga su- i- ta
+53 c4:3 a3:1 +a3:2 f3:2 g3:4 r:4 | ta- be- cha- o!
+54 f3:4 c3:2 f3:2 g3:4 r:4 | / You- ku yo- ku
+55 g3:3 c3:1 c3:2 g3:2 a3:4 r:4 | mi- te mi- yo- u
+56 a3:3 f3:1 f3:2 a3:2 b3:2 c4:2 d4:4 | / A- no ko mo kit- _ to
+57 c4:3 a3:1 +a3:2 c3:2 f3:4 r:4 | mi- te- i- ru
+58 g3:8 b3:8 | // Ooh _
+59 a3:8 c4:8 | u to
+60 b3:8 d4:8 | / ooh _
+61 c4:16 | _
+62 f3:3 f3:1 e3:2 f3:2 d4:2 c4:2 r:4 | / Waa- ku wa- ku chug- gyu!
+63 d3:3 d3:1 d3:2 d3:2 c4:2 b3:2 r:4 | / Waa- ku wa- ku chug- gyu!
+64 r:4 a3:4 b3:4 c4:4 | / A- no ko
+65 a3:4 a3:4 g3:4 f3:4 | ga da- i- su-
+66 g3:16 | ki
+67 c3:2 f3:1 r:1 f3:2 g3:1 r:1 g3:4 a3:4 | mak- _ kak- _ ka no
+68 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+69 d3:2 f3:2 b3:2 d4:2 c4:4 r:4 | sa- ka- na no ko
+70 c4:4 c#4:4 d4:4 a3:4 | / Ooh _ _ _
+71 b3:4 bn3:4 c4:4 r:4 | _ _ _
+72 c4:4 a3:2 f3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+73 d3:2 f3:2 b3:2 d4:2 c4:4 r:2 c4:2 | on- na no _ ko / Man-
+74 d4:2 b3:2 b3:2 d4:2 c4:2 a3:2 r:2 c4:2 | ma- ru o- na- ka no gen-
+75 b3:2 g3:2 r:2 a3:2 +a3:2 r:2 r:4 | ki na ko
+
+[B]
+4 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+5 d3:2 f3:2 b3:2 b3:2 f3:4 r:2 a3:2 | sa- ka- na no ko / A-
+6 b3:2 g3:2 g3:2 b3:2 a3:2 f3:2 r:2 a3:2 | o- i u- mi ka- ra yat-
+7 g3:2 d3:2 e3:2 f3:2 g3:4 r:4 | _ _ te ki- ta
+8 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+9 b2:2 d3:2 f3:2 d3:2 c3:4 r:2 a3:2 | fu- ku- ran- _ da / Man-
+10 b3:2 g3:2 g3:2 b3:2 a3:2 f3:2 r:2 a3:2 | ma- ru o- na- ka no on-
+11 g3:2 e3:2 r:2 f3:2 +f3:2 r:2 r:4 | na no ko
+24 b2:8 e3:8 | // Ooh _
+25 c3:8 f3:8 | ru to
+26 d-3:8 b2:8 | / ooh _
+27 c3:4 f3:12 | ru yo
+28 a2:3 a2:1 a2:2 a2:2 f3:2 e3:2 r:4 | / Paa- ku pa- ku chug- gyu!
+29 b2:3 b2:1 b2:2 b2:2 c#3:2 c#3:2 r:4 | / Paa- ku pa- ku chug- gyu!
+30 r:4 c3:4 e3:4 g3:4 | / A- no ko
+31 f3:4 d3:4 e3:4 f3:4 | ga da- i- su-
+32 g3:16 | ki
+33 c3:2 f3:1 r:1 e3:2 d3:1 r:1 c3:4 c3:4 | mak- _ kak- _ ka no
+34 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+35 d3:2 f3:2 b3:2 a3:2 f3:4 r:2 a3:2 | sa- ka- na no ko / A-
+36 b3:2 g3:2 g3:2 b3:2 a3:2 f3:2 r:2 a3:2 | o- i u- mi ka- ra yat-
+37 g3:2 d3:2 e3:2 f3:2 g3:4 r:4 | _ _ te ki- ta
+38 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+39 b2:2 d3:2 f3:2 d3:2 c3:4 r:2 a3:2 | fu- ku- ran- _ da / Man-
+40 b3:2 g3:2 g3:2 b3:2 a3:2 f3:2 r:2 a3:2 | ma- ru o- na- ka no on-
+41 g3:2 e3:2 r:2 f3:2 +f3:2 r:2 r:4 | na no ko
+50 r:4 r:4 r:2 c3:2 e3:2 f3:2 | // Fu- ku fu-
+51 g3:4 r:4 r:2 c3:2 f3:2 g3:2 | ku, i- i nio-
+52 a3:4 r:4 f3:2 e3:2 d3:4 | i / Su- i- ta
+53 c#3:3 c#3:1 +c#3:2 c#3:2 c3:4 r:4 | ta- be- cha- o!
+54 r:4 r:4 r:2 c3:2 e3:2 f3:2 | / Yo- ku yo-
+55 g3:4 r:4 r:2 c3:2 f3:2 g3:2 | ku mi- te mi-
+56 a3:4 r:4 f3:2 a3:2 b3:4 | you / Kit- _ to
+57 b3:3 a3:1 +a3:2 g3:2 f3:4 r:4 | mi- te- i- ru
+58 e3:8 g3:8 | // Ooh _
+59 f3:8 a3:8 | u to
+60 g3:8 f3:8 | / ooh _
+61 a2:4 f3:12 | i yo
+62 a2:3 a2:1 a2:2 a2:2 f3:2 e3:2 r:4 | / Waa- ku wa- ku chug- gyu!
+63 b2:3 b2:1 b2:2 b2:2 c#3:2 c#3:2 r:4 | / Waa- ku wa- ku chug- gyu!
+64 r:4 c3:4 e3:4 g3:4 | / A- no ko
+65 f3:4 d3:4 e3:4 f3:4 | ga da- i- su-
+66 g3:16 | ki
+67 c3:2 f3:1 r:1 e3:2 d3:1 r:1 c3:4 c3:4 | mak- _ kak- _ ka no
+68 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | // Po- nyo, po- nyo, po- nyo,
+69 d3:2 f3:2 b3:2 a3:2 f3:4 r:2 a3:2 | sa- ka- na no ko / Ga-
+70 b3:2 g3:2 r:2 b3:2 a3:2 f3:2 r:2 a3:2 | ke no u- e ni yat-
+71 g3:2 d3:2 e3:2 f3:2 g3:4 r:4 | _ _ te ki- ta
+72 c4:4 f3:2 c3:2 r:2 c3:2 c3:2 c3:2 | / Po- nyo, po- nyo, po- nyo,
+73 b2:2 d3:2 f3:2 d3:2 c3:4 r:2 a3:2 | on- na no _ ko / Man-
+74 b3:2 g3:2 g3:2 b3:2 a3:2 f3:2 r:2 a3:2 | ma- ru o- na- ka no gen-
+75 g3:2 e3:2 r:2 f3:2 +f3:2 r:2 r:4 | ki na ko

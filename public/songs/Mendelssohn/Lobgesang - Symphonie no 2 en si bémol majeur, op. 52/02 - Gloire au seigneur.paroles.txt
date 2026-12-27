@@ -1,15 +1,12 @@
-[Soprano Solo]
-
-
 [Soprano]
 Gloi-re gloi-re gloi-re~au Dieu tout puis-sant,
 Gloi-re gloi-re~au Dieu bien-fai-sant,
-chan-tons a-vec re-connais-san-ce
+chan-tons a-vec re-con-nais-san-ce
 sa gran-deur sa ma-gni-fi-cen-ce,
 gloi-re~à toi, Dieu tout puis-sant~!
 
-Que tout ce qui res-pi-re~et vit sur terre,
-à la lou-an-ge joi-gne_ la_ pri-è-re,
+Que tout ce qui res-pi-re~et vit sur ter-re,
+à la lou-an-ge joi-gne_ la pri-è-re,
 Que tout ce qui res-pi-re,~et vit sur ter-re,~et vit sur ter-re,~et vit sur ter-re,~à la lou-an-ge joi-gne la pri_-è-re,
 joi-gne la pri-è-re,
 joi-gne la_ pri-è__-re.
@@ -17,7 +14,7 @@ joi-gne la_ pri-è__-re.
 Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re,
 gloi-re~au Sei-gneur, hon-neur hon-neur,
 c'est sa bon-té qui nous ins-pi-re, nous ins-pi-re,
-sa bon-té nous ins-pi-re, sa bon-té nous ins-pire
+sa bon-té nous ins-pi-re, sa bon-té nous ins-pi-re,
 gloi-re~au Sei-gneur, hon-neur hon-neur,
 gloi__-re~au Sei_-gneur, au Sei-gneur_ gloi___-re~au_ Sei-gneur,
 gloi-re~au Sei-gneur,
@@ -35,7 +32,7 @@ Chan-tons en chœur, sa gran-deur, sa ma-gni-fi-cen_-ce.
 
 Au Sei-gneur hon-neur hon-neur,
 chan-tons sa gloi-re~et sa ma-gni-fi-cen-ce,
-gloire, hon-neur hon-neur,
+gloi-re, hon-neur hon-neur,
 gloire, hon-neur hon-neur hon-neur
 à sa ma-gni-fi-cen-ce,
 et sa puis-san-ce, sa puis-san-ce,
@@ -54,7 +51,7 @@ Of-frons à Dieu nos hom-ma_-ges.
 
 et que nos cœurs se sou-vien-nent.
 
-Et que nos cœurs se sou-vien-nent.
+Et que nos cœurs se sou-vien_-nent.
 
 de ses bien-faits, de ses bien-faits.
 
@@ -62,12 +59,9 @@ et pros-ter-nons nous,
 
 et pro-cla-mons,
 
-et que son nom ne pé-risse ja-mais~!
+et que son nom ne pé-ris-se ja-mais~!
 
-[S (voix 2)]
-
-
-[A (voix 1)]
+[Alto]
 Gloi-re gloi-re gloi-re~au Dieu tout puis-sant,
 Gloi-re gloi-re~au Dieu bien-fai-sant,
 chan-tons a-vec re-con-nais-san-ce
@@ -82,7 +76,7 @@ joi-gne joi-gne la pri-è__-re.
 
 Pour e-xal-ter sa gran-deur, pre-nons la ly-re,
 gloi-re~au Sei-gneur, hon-neur hon-neur,
-c'est sa bon-té qui_ nous ins-pire,
+c'est sa bon-té qui_ nous ins-pi-re,
 ac-cor-dons no-tre ly-re, hon-neur,
 gloi-re~hon-neur, gloi-re~au Sei-gneur,
 gloi-re~au Sei-gneur, hon-neur hon-neur,
@@ -127,21 +121,18 @@ et pros-ter-nons nous,
 
 et pro-cla-mons,
 
-et que son nom ne périsse ja-mais~!
+et que son nom ne pé-ris-se ja-mais~!
 
-[A (voix 2)]
-spi-re
-
-[T]
+[Ténor]
 Gloi-re gloi-re gloi-re~au Dieu tout puis-sant,
 Gloi-re gloi-re~au Dieu bien-fai-sant,
-chan-tons a-vec re-con-nais-sance
+chan-tons a-vec re-con-nais-san-ce
 sa gran-deur sa ma-gni-fi-cen_-ce,
 gloi-re~à toi, Dieu tout puis-sant~!
 
-Que tout ce qui res-pi-re~et vit sur terre,
+Que tout ce qui res-pi-re~et vit sur ter-re,
 à la lou-an-ge_ joi-gne_ la pri-è_-re,_
-que tout ce qui res-pi-re~et vit sur ter-re,~à la lou-an-ge joi-gne la pri-ère,
+que tout ce qui res-pi-re~et vit sur ter-re,~à la lou-an-ge joi-gne la pri-è-re,
 à la lou-an-ge joi-gne~à la lou-an-ge joi-gne la pri_-è-re,
 joi-gne la pri-è-re, joi-gne_ joi-gne la_ pri-è__-re.
 
@@ -177,14 +168,14 @@ au Sei-gneur.
 Que tout ce qui res-pi-re~et vit sur ter-re~et vit sur ter-re,~à la lou-an-ge~à la lou-an-ge joi-gne la pri-è-re,
 au Sei-gneur hon-neur, gloi-re~au Sei-gneur.
 
-[B]
-Gloi-re gloi-re au Dieu tout puis-sant,
+[Basse]
+Gloi-re gloi-re~au Dieu tout puis-sant,
 Gloi-re gloi-re~au Dieu bien-fai-sant,
-chan-tons a-vec re-con-nais-sance
-sa gran-deur sa ma-gni-fi-cence,
+chan-tons a-vec re-con-nais-san-ce
+sa gran-deur sa ma-gni-fi-cen-ce,
 Dieu tout puis-sant~!
 
-Que tout ce qui res-pi-re~et vit sur ter-re, et_ vit sur ter-re sur ter-re,
+Que tout ce qui res-pi-re~et vit sur ter-re, et_ vit sur ter-re sur ter_-re,
 à la lou-an-ge joi-gne joi-gne joi_-gne la pri-è-re,
 joi-gne la pri-è-re, joi-gne la pri-è-re,~à la lou-an-ge~à la lou-an-ge la pri-è-re joi-gne_ joi-gne la pri-è__-re.
 
@@ -192,7 +183,7 @@ Pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re,
 gloi-re~hon-neur, au Sei-gneur,
 pour e-xal-ter sa gran-deur, ac-cor-dons no-tre ly-re,
 sa bon-té,
-sa bon-té nous ins-pire,
+sa bon-té nous ins-pi-re,
 au Sei-gneur,
 gloi-re~au Sei-gneur, hon-neur hon-neur,
 gloi-re hon-neur au Sei-gneur,

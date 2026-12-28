@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
-  PlayIcon, PauseIcon, Back10Icon, Fwd10Icon, ExpandIcon, ShrinkIcon,
+  PlayIcon, PauseIcon, PrevIcon, NextIcon, Back10Icon, Fwd10Icon, ExpandIcon, ShrinkIcon,
   FileIcon, NoteIcon, VolumeIcon, SustainIcon, MinusIcon, PlusIcon, Logo, LyricsIcon,
 } from "./icons";
 import { Synth, ensureAudio, audioState, suspendAudio, onAudioStateChange, setSoundMode, makeSilentWavUrl } from "./audio";
@@ -14,6 +14,7 @@ import { buildLyrics, lyricsSectionNames } from "./lyrics";
 import { Piano } from "./Piano";
 import { Lyrics } from "./LyricsPanel";
 import { Library } from "./Library";
+import { readSetlists, saveSetlists, queueAt } from "./setlists";
 
 // Tessitures chorales : base midi de chaque pupitre (mi = Do4).
 // Ténor par défaut.
@@ -129,6 +130,18 @@ export default function PianoApp() {
   const [songs, setSongs] = useState(null);
   const [selectedSong, setSelectedSong] = useState("");
   const [songLoading, setSongLoading] = useState(null);
+  // Listes de morceaux, et celle d'où vient le morceau en cours (null : il a
+  // été choisi dans les dossiers)
+  const [setlists, setSetlists] = useState(readSetlists);
+  const [sharedLists, setSharedLists] = useState([]); // listes du chœur, lues dans Drive
+  const [playingListId, setPlayingListId] = useState(null);
+  const [autoNext, setAutoNext] = useState(() => {
+    try {
+      return localStorage.getItem("mini-piano-auto-next") !== "0";
+    } catch (err) {
+      return true;
+    }
+  });
 
   const synthRef = useRef(null);
   if (!synthRef.current) synthRef.current = new Synth();
@@ -263,6 +276,8 @@ export default function PianoApp() {
   useEffect(() => {
     const down = (e) => {
       if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+      // saisie de texte (recherche, nom de liste) : ce ne sont pas des notes
+      if (e.target instanceof HTMLInputElement && /^(text|search)$/.test(e.target.type)) return;
       const key = keyMap[e.key.toLowerCase()];
       if (!key || keyHeld.current.has(key.id)) return;
       keyHeld.current.add(key.id);
@@ -369,6 +384,9 @@ export default function PianoApp() {
     if (p && typeof p.catch === "function") p.catch(() => {});
   };
   const pauseMidiRef = useRef(null);
+  const songEndRef = useRef(() => {}); // fin d'un morceau : suite de la liste
+  const songJobRef = useRef(0); // dernier chargement demandé (les précédents sont ignorés)
+  const autoplayRef = useRef(false);
   const midiUiIdsRef = useRef(null);
   const midiUiNoteRef = useRef(null);
   const midiUiDirtyRef = useRef(false);
@@ -625,6 +643,7 @@ export default function PianoApp() {
         setMidiPlaying(false);
         releaseMidiNotes();
         setMidiProgress(maxT);
+        songEndRef.current();
       },
     });
     midiPlayerRef.current.play(speed, pos);
@@ -694,6 +713,35 @@ export default function PianoApp() {
       .catch((err) => job === renderJobRef.current && fail(err));
   };
 
+  // Morceau suivant d'une liste : lancé dès qu'il est chargé.
+  useEffect(() => {
+    if (!midi || !autoplayRef.current) return;
+    autoplayRef.current = false;
+    startMidi();
+  }, [midi]);
+
+  // Liste en cours : place du morceau et voisins (null hors d'une liste).
+  const playingList = [...sharedLists, ...setlists].find((l) => l.id === playingListId) || null;
+  const queue = queueAt(playingList, selectedSong, (songs || []).map((s) => s.name));
+  const goToSong = (name, autoplay = midiPlaying) => {
+    if (name) chooseBuiltInSong(name, playingListId, autoplay);
+  };
+  songEndRef.current = () => autoNext && queue && goToSong(queue.next, true);
+
+  const changeSetlists = (lists) => {
+    setSetlists(lists);
+    saveSetlists(lists);
+  };
+
+  const changeAutoNext = (e) => {
+    setAutoNext(e.target.checked);
+    try {
+      localStorage.setItem("mini-piano-auto-next", e.target.checked ? "1" : "0");
+    } catch (err) {
+      /* stockage indisponible : sans conséquence */
+    }
+  };
+
   const toggleMidi = () =>
     midiPlaying ? pauseMidi() : startMidi();
 
@@ -718,6 +766,8 @@ export default function PianoApp() {
     pause: () => midiPlayingRef.current && pauseMidi(),
     seekBy: (d) => seekMidi(currentPos() + d),
     seekTo: (t) => seekMidi(t),
+    prev: () => goToSong(queue && queue.prev),
+    next: () => goToSong(queue && queue.next),
   };
   useEffect(() => {
     if (typeof navigator === "undefined" || !("mediaSession" in navigator)) return;
@@ -735,6 +785,19 @@ export default function PianoApp() {
     set("seekforward", () => mediaActionsRef.current.seekBy(10));
     set("seekto", (e) => e && typeof e.seekTime === "number" && mediaActionsRef.current.seekTo(e.seekTime * (midiPlayerRef.current ? midiPlayerRef.current.getSpeed() : 1)));
   }, []);
+
+  // Morceau précédent / suivant : proposés seulement quand la liste en a un.
+  const hasPrev = !!(queue && queue.prev);
+  const hasNext = !!(queue && queue.next);
+  useEffect(() => {
+    if (typeof navigator === "undefined" || !("mediaSession" in navigator)) return;
+    try {
+      navigator.mediaSession.setActionHandler("previoustrack", hasPrev ? () => mediaActionsRef.current.prev() : null);
+      navigator.mediaSession.setActionHandler("nexttrack", hasNext ? () => mediaActionsRef.current.next() : null);
+    } catch (err) {
+      /* action non prise en charge */
+    }
+  }, [hasPrev, hasNext]);
 
   // Saut dans le morceau : on relâche les notes tenues, puis on reprogramme
   // la lecture depuis la nouvelle position (les notes déjà passées ne sonnent
@@ -841,7 +904,10 @@ export default function PianoApp() {
     if (songs !== null) return;
     // Stale-while-revalidate : le cache local s'affiche tout de suite,
     // la liste fraîche arrive ensuite via le callback.
-    listBuiltInSongs((list) => setSongs(list)).catch(() => setSongs([]));
+    listBuiltInSongs((list, shared) => {
+      setSongs(list);
+      setSharedLists(shared);
+    }).catch(() => setSongs([]));
   };
 
   // Changer de piste ou de vitesse garde la position : on poursuit au même
@@ -897,6 +963,10 @@ export default function PianoApp() {
     midiPosRef.current = 0; // nouveau fichier : on repart du début
     setMidiProgress(0);
     setSelectedSong(""); // le menu des morceaux intégrés ne suit plus
+    setPlayingListId(null);
+    songJobRef.current++;
+    autoplayRef.current = false;
+    setSongLoading(null);
     try {
       const parsed = parseMidi(await file.arrayBuffer());
       setMidi({ name: file.name, duration: parsed.duration, tracks: parsed.tracks });
@@ -911,7 +981,13 @@ export default function PianoApp() {
 
   // Morceau intégré : même chemin que l'ouverture d'un fichier, seul le
   // transport change (téléchargement depuis le site au lieu d'un upload).
-  const chooseBuiltInSong = async (fileName) => {
+  // Depuis une liste, « listId » la retient pour proposer la suite.
+  const chooseBuiltInSong = async (fileName, listId = null, autoplay = false) => {
+    const job = ++songJobRef.current;
+    autoplayRef.current = false;
+    // Dans une liste, « Toutes les pistes » choisi à la main est conservé.
+    const keepAll = listId && listId === playingListId && midi && midiTrack === "all" && initialTrack(midi) !== "all";
+    setPlayingListId(listId);
     setSelectedSong(fileName);
     if (!fileName) return;
     pauseMidi();
@@ -929,20 +1005,23 @@ export default function PianoApp() {
         fetchBuiltInSong(fileName),
         fetchBuiltInLyrics(song && song.lyricsFile),
       ]);
+      if (job !== songJobRef.current) return; // un autre morceau a été choisi entre-temps
       const parsed = parseMidi(buffer);
+      autoplayRef.current = autoplay;
       setMidi({
         name: song ? song.title : fileName,
         folder: song && song.folder ? song.folder : [],
         duration: parsed.duration,
         tracks: parsed.tracks,
       });
-      setMidiTrack(initialTrack(parsed));
+      setMidiTrack(keepAll ? "all" : initialTrack(parsed));
       setLyricsText(text);
     } catch (err) {
+      if (job !== songJobRef.current) return;
       setMidi(null);
       setMidiError(String(err && err.message ? err.message : err));
     } finally {
-      setSongLoading(null);
+      if (job === songJobRef.current) setSongLoading(null);
     }
   };
 
@@ -1233,6 +1312,10 @@ export default function PianoApp() {
               loading={songs === null}
               onOpen={loadSongs}
               onChoose={chooseBuiltInSong}
+              lists={setlists}
+              sharedLists={sharedLists}
+              onListsChange={changeSetlists}
+              playingList={queue ? playingList : null}
             />
             <label className="file-btn" title="Ouvrir un fichier MIDI">
               <FileIcon size={18} />
@@ -1263,6 +1346,9 @@ export default function PianoApp() {
             <div className="player">
               <div className="player-title">
                 <span className="player-heading">
+                  {queue && (
+                    <span className="player-queue">{queue.position} / {queue.total} · {playingList.name}</span>
+                  )}
                   {midi.folder && midi.folder.length > 0 && (
                     <span className="player-path">{midi.folder.join(" › ")}</span>
                   )}
@@ -1300,7 +1386,12 @@ export default function PianoApp() {
                 </div>
               </div>
 
-              <div className="transport">
+              <div className={`transport${queue ? " has-queue" : ""}`}>
+                {queue && (
+                  <button type="button" className="transport-btn" disabled={!queue.prev} onClick={() => goToSong(queue.prev)} aria-label="Morceau précédent">
+                    <PrevIcon size={24} />
+                  </button>
+                )}
                 <button
                   type="button"
                   className="transport-btn"
@@ -1331,6 +1422,11 @@ export default function PianoApp() {
                 >
                   <Fwd10Icon size={24} />
                 </button>
+                {queue && (
+                  <button type="button" className="transport-btn" disabled={!queue.next} onClick={() => goToSong(queue.next)} aria-label="Morceau suivant">
+                    <NextIcon size={24} />
+                  </button>
+                )}
               </div>
 
               {midiUpdating && (
@@ -1402,6 +1498,16 @@ export default function PianoApp() {
                   </div>
                 </div>
               </div>
+
+              {queue && (
+                <label className="toggle">
+                  <input type="checkbox" checked={autoNext} onChange={changeAutoNext} />
+                  <span className="toggle-track" aria-hidden="true">
+                    <span className="toggle-thumb" />
+                  </span>
+                  <span>Enchaîner les morceaux de la liste</span>
+                </label>
+              )}
 
               <label className="toggle">
                 <input

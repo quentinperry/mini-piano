@@ -1670,6 +1670,135 @@ button {
   color: var(--ink-2);
 }
 
+/* Listes de morceaux */
+.lib-tabs {
+  margin-right: auto;
+}
+
+.lib-adding {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lib-section {
+  padding: 8px 10px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.lib-actions {
+  flex-wrap: wrap;
+}
+
+.layout-narrow .lib-listhead .lib-badge {
+  margin-left: 10px;
+}
+
+.lib-listhead,
+.lib-actions,
+.lib-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lib-listname {
+  flex: 1;
+  min-width: 0;
+  padding-left: 10px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Téléphone : le nom de la liste a sa propre ligne, au-dessus des boutons */
+.layout-narrow .lib-listhead {
+  flex-wrap: wrap;
+}
+
+.layout-narrow .lib-listname {
+  flex-basis: 100%;
+}
+
+.lib-form input {
+  flex: 1;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface-2);
+  font-size: 16px; /* en dessous, iOS zoome sur le champ */
+  color: var(--ink);
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.lib-edit,
+.lib-missing {
+  cursor: default;
+}
+
+.lib-missing {
+  opacity: 0.6;
+}
+
+.lib-tools {
+  display: flex;
+  flex: none;
+  margin-left: auto;
+}
+
+.lib-tools button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.lib-tools button:hover {
+  background: var(--surface-3);
+}
+
+.lib-flip {
+  display: grid;
+  transform: rotate(180deg);
+}
+
+.lib-tools button:disabled,
+.lib-form button:disabled,
+.transport-btn:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.transport.has-queue {
+  gap: clamp(4px, 2vw, 18px);
+}
+
+.player-queue {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 /* Lecteur : dossier du morceau au-dessus de son titre */
 .player-heading {
   display: flex;

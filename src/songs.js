@@ -3,6 +3,8 @@
 // voir scripts/sync-drive.mjs). L'app ne lit que la copie publiée avec le
 // site, et le service worker la garde pour le hors-ligne.
 
+import { sharedSetlists } from "./setlists.js";
+
 // Index de la bibliothèque : fabriqué à chaque mise en ligne du site (voir
 // vite.config.js), il liste tous les fichiers de « public/songs/ »,
 // sous-dossiers compris. Pas d'appel à l'API GitHub : aucune limite de
@@ -34,7 +36,7 @@ function titleFromFileName(name) {
 function readSongsCache() {
   try {
     const raw = JSON.parse(localStorage.getItem(SONGS_CACHE_KEY));
-    if (raw && Array.isArray(raw.list)) return raw.list;
+    if (raw && Array.isArray(raw.list)) return raw;
   } catch (err) {
     /* stockage indisponible (mode privé, quota) : sans conséquence */
   }
@@ -46,9 +48,10 @@ function readSongsCache() {
 // attendre le réseau, puis la liste est rafraîchie en arrière-plan depuis
 // l'index du site et renvoyée via onUpdate si elle a changé. En cas d'échec
 // réseau (hors ligne), on retombe sur la liste connue.
+// onUpdate reçoit aussi, en second, les listes du chœur (voir setlists.js).
 export async function listBuiltInSongs(onUpdate) {
   const cached = readSongsCache();
-  if (cached && typeof onUpdate === "function") onUpdate(cached);
+  if (cached && typeof onUpdate === "function") onUpdate(cached.list, cached.shared || []);
   try {
     const res = await fetch(SONGS_INDEX_URL, { cache: "no-cache" });
     if (!res.ok) throw new Error("HTTP " + res.status);
@@ -76,15 +79,16 @@ export async function listBuiltInSongs(onUpdate) {
         };
       })
       .sort((a, b) => a.name.localeCompare(b.name, "fr", { numeric: true }));
+    const shared = sharedSetlists(data.lists || [], list.map((s) => s.name));
     try {
-      localStorage.setItem(SONGS_CACHE_KEY, JSON.stringify({ at: Date.now(), list }));
+      localStorage.setItem(SONGS_CACHE_KEY, JSON.stringify({ at: Date.now(), list, shared }));
     } catch (err) {
       /* stockage indisponible (mode privé, quota) : sans conséquence */
     }
-    if (typeof onUpdate === "function") onUpdate(list);
+    if (typeof onUpdate === "function") onUpdate(list, shared);
     return list;
   } catch (err) {
-    if (cached) return cached;
+    if (cached) return cached.list;
     throw err;
   }
 }

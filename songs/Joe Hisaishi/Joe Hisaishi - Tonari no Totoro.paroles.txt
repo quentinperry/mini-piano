@@ -1,0 +1,175 @@
+# Joe Hisaishi — Tonari no Totoro (My Neighbor Totoro), chœur SATB et piano
+# Soprano : mélodie du piano. Alto, ténor, basse : arrangement d'après ses accords.
+# « _ » = la syllabe tient une note de plus.
+
+[Soprano]
+To-to-ro, to-to-ro
+
+Da-re-ka ga kos_-so-ri
+Ko-mi-chi ni ko no mi u-zu-me-te
+Chi-i-sa-na me ga-e-ta-ra
+Hi-mi-tsu no an_-go_
+Mo-ri e no pa-su-poo_-to
+Su-te-ki-na bo-u-ken ha-ji-ma-ru
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-ri no na-ka ni mu-ka-shi ka-ra sun_-de-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Ko-do-mo no to-ki ni da-ke a-na-ta ni o-to-zu-re-ru
+Fu-shi-gi-na de-a-i
+Fu-shi-gi-na de-a-i_
+
+A-me fu-ri ba-su-te-i
+Zu-bu-nu-re o-ba-ke ga i-ta-ra
+A-na-ta no a-ma-ga-sa
+Sa-shi-te a-ge-ma-shou_
+Mo-ri e no pa-su-poo_-to
+Ma-hou_ no to-bi-ra a-ki-ma-su
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Tsu-ki-yo no ban_ ni
+o-ka-ri-na fu-i-te-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-shi-mo a-e-ta na-ra su-te-ki-na shi-a-wa-se ga
+A-na-ta ni ku-ru wa
+
+To-to-ro, to-to-ro
+
+To-to-ro, to-to-ro
+To-to-ro, to-to-ro, to-to-ro!
+
+[Alto]
+To-to-ro, to-to-ro
+
+Ooh_
+ooh_
+ooh
+ooh_
+Chi-i-sa-na me ga-e-ta-ra
+Hi-mi-tsu no an-go_
+Mo-ri e no pa-su-poo_-to
+Su-te-ki-na bo-u-ken ha-ji-ma-ru
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-ri no na-ka ni mu-ka-shi ka-ra sun_-de-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Ko-do-mo no to-ki ni da-ke a-na-ta ni o-to-zu-re-ru
+Fu-shi-gi-na de-a-i
+Fu-shi-gi-na de-a-i_
+
+Ooh_
+ooh_
+ooh_
+ooh_
+A-na-ta no a-ma-ga-sa
+Sa-shi-te a-ge-ma-shou_
+Mo-ri e no pa-su-poo-to
+Ma-hou_ no to-bi-ra a-ki-ma-su_
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Tsu-ki-yo no ban_ ni
+o-ka-ri-na fu-i-te-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-shi-mo a-e-ta na-ra su-te-ki-na shi-a-wa-se ga
+A-na-ta ni ku-ru wa
+
+To-to-ro, to-to-ro
+
+To-to-ro, to-to-ro
+To-to-ro, to-to-ro, to-to-ro!
+
+[Ténor]
+To-to-ro, to-to-ro
+
+Ooh_
+ooh
+ooh_
+ooh_
+Chi-i-sa-na me ga-e-ta-ra
+Hi-mi-tsu no an-go_
+Mo-ri e no pa-su-poo_-to
+Su-te-ki-na bo-u-ken ha-ji-ma-ru
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-ri no na-ka ni mu-ka-shi ka-ra sun-de-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Ko-do-mo no to-ki ni da-ke a-na-ta ni o-to-zu-re-ru
+Fu-shi-gi-na de-a-i
+Fu-shi-gi-na de-a-i_
+
+Ooh_
+ooh_
+ooh
+ooh_
+A-na-ta no a-ma-ga-sa_
+Sa-shi-te a-ge-ma-shou_
+Mo-ri e no pa-su-poo_-to
+Ma-hou_ no to-bi-ra a-ki-ma-su
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Tsu-ki-yo no ban_ ni
+o-ka-ri-na fu-i-te-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-shi-mo a-e-ta na-ra su-te-ki-na shi-a-wa-se ga
+A-na-ta ni ku-ru wa
+
+To-to-ro, to-to-ro
+
+To-to-ro, to-to-ro
+To-to-ro, to-to-ro, to-to-ro!
+
+[Basse]
+To-to-ro, to-to-ro
+
+Ooh_
+ooh_
+ooh_
+ooh
+Chi-i-sa-na me ga-e-ta-ra
+Hi-mi-tsu no an-go
+Mo-ri e no pa-su-poo-to
+Su-te-ki-na bo-u-ken ha-ji-ma-ru_
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Mo-ri no na-ka ni mu-ka-shi ka-ra sun-de-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Ko-do-mo no to-ki ni da-ke a-na-ta ni o-to-zu-re-ru
+Fu-shi-gi-na de-a-i
+Fu-shi-gi-na de-a-i_
+
+Ooh_
+ooh_
+ooh
+ooh
+A-na-ta no a-ma-ga-sa_
+Sa-shi-te a-ge-ma-shou
+Mo-ri e no pa-su-poo-to
+Ma-hou no to-bi-ra a-ki-ma-su
+
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to-ro
+Tsu-ki-yo no ban_ ni
+o-ka-ri-na fu-i-te-ru
+To-na-ri no To-to-ro, To-to-ro,
+To-to-ro, To-to_-ro
+Mo-shi-mo a-e-ta na-ra_ su-te-ki-na shi-a-wa-se ga
+A-na-ta ni ku-ru wa
+
+To-to-ro, to-to-ro
+
+To-to-ro, to-to-ro
+To-to-ro, to-to-ro, to-to-ro!

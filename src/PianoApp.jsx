@@ -133,6 +133,7 @@ export default function PianoApp() {
   // Listes de morceaux, et celle d'où vient le morceau en cours (null : il a
   // été choisi dans les dossiers)
   const [setlists, setSetlists] = useState(readSetlists);
+  const [sharedLists, setSharedLists] = useState([]); // listes du chœur, lues dans Drive
   const [playingListId, setPlayingListId] = useState(null);
   const [autoNext, setAutoNext] = useState(() => {
     try {
@@ -720,7 +721,7 @@ export default function PianoApp() {
   }, [midi]);
 
   // Liste en cours : place du morceau et voisins (null hors d'une liste).
-  const playingList = setlists.find((l) => l.id === playingListId) || null;
+  const playingList = [...sharedLists, ...setlists].find((l) => l.id === playingListId) || null;
   const queue = queueAt(playingList, selectedSong, (songs || []).map((s) => s.name));
   const goToSong = (name, autoplay = midiPlaying) => {
     if (name) chooseBuiltInSong(name, playingListId, autoplay);
@@ -903,7 +904,10 @@ export default function PianoApp() {
     if (songs !== null) return;
     // Stale-while-revalidate : le cache local s'affiche tout de suite,
     // la liste fraîche arrive ensuite via le callback.
-    listBuiltInSongs((list) => setSongs(list)).catch(() => setSongs([]));
+    listBuiltInSongs((list, shared) => {
+      setSongs(list);
+      setSharedLists(shared);
+    }).catch(() => setSongs([]));
   };
 
   // Changer de piste ou de vitesse garde la position : on poursuit au même
@@ -1309,6 +1313,7 @@ export default function PianoApp() {
               onOpen={loadSongs}
               onChoose={chooseBuiltInSong}
               lists={setlists}
+              sharedLists={sharedLists}
               onListsChange={changeSetlists}
               playingList={queue ? playingList : null}
             />
@@ -1342,7 +1347,7 @@ export default function PianoApp() {
               <div className="player-title">
                 <span className="player-heading">
                   {queue && (
-                    <span className="player-queue">{playingList.name} · {queue.position} / {queue.total}</span>
+                    <span className="player-queue">{queue.position} / {queue.total} · {playingList.name}</span>
                   )}
                   {midi.folder && midi.folder.length > 0 && (
                     <span className="player-path">{midi.folder.join(" › ")}</span>

@@ -31,6 +31,29 @@ songs/
 Les paroles restent toujours **dans le
 même dossier** que leur MIDI.
 
+## Listes du chœur
+
+Un fichier texte terminé par `.liste.txt`, déposé n'importe où dans le dossier
+Drive, donne à tout le chœur le même programme (onglet « Listes »). Le nom du
+fichier est celui de la liste : « Concert de Noël.liste.txt ». Un morceau par
+ligne, dans l'ordre :
+
+```
+# Les lignes qui commencent par # sont des commentaires.
+Mozart/Messe en ut mineur K. 427/01 Kyrie
+Stille Nacht
+Hymne à la nuit
+```
+
+Une ligne est le chemin du morceau, ou son seul titre s'il n'y en a qu'un de ce
+nom (accents, majuscules et numéro de tête sans importance). Une ligne non
+reconnue s'affiche « Introuvable » dans l'app.
+
+Le plus simple est de composer la liste dans l'app, puis « Modifier » →
+« Fichier pour Drive », et de déposer le fichier obtenu dans Drive (un vrai
+fichier `.txt`, pas un Google Doc). Pour changer le programme, remplacer ce
+fichier ; pour le retirer, le supprimer.
+
 ## Pistes et pupitres
 
 L'app reconnaît la piste de chaque pupitre d'après son nom (« S », « S I »,

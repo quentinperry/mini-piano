@@ -1685,6 +1685,21 @@ button {
   white-space: nowrap;
 }
 
+.lib-section {
+  padding: 8px 10px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.lib-actions {
+  flex-wrap: wrap;
+}
+
+.layout-narrow .lib-listhead .lib-badge {
+  margin-left: 10px;
+}
+
 .lib-listhead,
 .lib-actions,
 .lib-form {

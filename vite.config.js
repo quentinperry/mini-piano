@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isListFile } from "./src/setlists.js";
 
 const BASE = "/mini-piano/";
 const SONGS_DIR = fileURLToPath(new URL("./public/songs/", import.meta.url));
@@ -37,6 +38,17 @@ function midiWithLyrics(files) {
   });
 }
 
+// Contenu de l'index : fichiers, paroles intégrées, et texte des listes du
+// chœur (« *.liste.txt »), pour que l'app ait tout en une seule demande.
+function buildIndex() {
+  const files = listSongs();
+  return JSON.stringify({
+    files,
+    midiLyrics: midiWithLyrics(files),
+    lists: files.filter(isListFile).map((file) => ({ file, text: readFileSync(SONGS_DIR + file, "utf8") })),
+  });
+}
+
 function songsIndex() {
   return {
     name: "songs-index",
@@ -44,15 +56,14 @@ function songsIndex() {
       server.middlewares.use((req, res, next) => {
         if ((req.url || "").split("?")[0] !== `${BASE}songs/index.json`) return next();
         res.setHeader("Content-Type", "application/json");
-        const files = listSongs();
-        res.end(JSON.stringify({ files, midiLyrics: midiWithLyrics(files) }));
+        res.end(buildIndex());
       });
     },
     generateBundle() {
       this.emitFile({
         type: "asset",
         fileName: "songs/index.json",
-        source: JSON.stringify({ files: listSongs(), midiLyrics: midiWithLyrics(listSongs()) }),
+        source: buildIndex(),
       });
     },
   };

@@ -56,3 +56,61 @@ export function queueAt(list, song, available) {
   if (i < 0) return null;
   return { position: i + 1, total: songs.length, prev: songs[i - 1] || null, next: songs[i + 1] || null };
 }
+
+// ---------------------------------------------------------------------
+// Listes du chœur : fichiers « Concert de Noël.liste.txt » déposés dans le
+// dossier Google Drive, un morceau par ligne. Tout le monde les voit ; elles
+// ne se modifient que dans Drive.
+
+export const isListFile = (path) => /\.liste\.txt$/i.test(path);
+
+const lineKey = (s) =>
+  s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/’/g, "'")
+    .replace(/\s*[/›]\s*/g, "/")
+    .replace(/\.midi?$/, "")
+    .replace(/[\s_]+/g, " ")
+    .trim();
+const withoutNumber = (key) => key.replace(/(^|\/)\d+[\s.-]*(?=[^/]+$)/, "$1");
+
+// Texte d'une liste -> chemins des morceaux. Une ligne est un chemin
+// (« Mozart/Messe/01 Kyrie ») ou un simple titre, numéro facultatif, s'il n'y
+// a qu'un morceau de ce nom. Une ligne non reconnue est gardée telle quelle :
+// l'app l'affiche « Introuvable » au lieu de la taire.
+export function parseSharedList(text, songNames) {
+  const keys = songNames.map((name) => [name, lineKey(name)]);
+  const find = (line) => {
+    const k = lineKey(line);
+    const tests = [
+      (key) => key === k,
+      (key) => key.endsWith("/" + k),
+      (key) => ("/" + withoutNumber(key)).endsWith("/" + k),
+    ];
+    for (const ok of tests) {
+      const hits = keys.filter(([, key]) => ok(key));
+      if (hits.length === 1) return hits[0][0];
+      if (hits.length > 1) break; // plusieurs morceaux possibles : on ne devine pas
+    }
+    return line;
+  };
+  const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/).map((l) => l.trim());
+  return [...new Set(lines.filter((l) => l && !l.startsWith("#")).map(find))];
+}
+
+// Listes de l'index du site ([{ file, text }]) -> listes de l'app.
+export const sharedSetlists = (files, songNames) =>
+  files.map(({ file, text }) => ({
+    id: "drive:" + file,
+    name: file.split("/").pop().replace(/\.liste\.txt$/i, ""),
+    songs: parseSharedList(text, songNames),
+    shared: true,
+  }));
+
+// Liste de l'appareil -> fichier à déposer dans Drive.
+export const sharedListFile = (list) => ({
+  name: `${list.name.replace(/[/\\:*?"<>|]/g, "-")}.liste.txt`,
+  text: list.songs.map((s) => s.replace(/\.midi?$/i, "")).join("\n") + "\n",
+});

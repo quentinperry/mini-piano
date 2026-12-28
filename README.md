@@ -16,7 +16,7 @@ notes en notation solfège (Do, Ré, Mi…), avec un son de piano synthétisé e
 - Éditeur de paroles (page séparée, [`/editeur-paroles/`](https://quentinperry.github.io/mini-piano/editeur-paroles/)) : ouvre un MIDI, une partition MusicXML (`.mxl`, `.musicxml`) ou un morceau de la bibliothèque, montre chaque syllabe sous sa note et ce que déplace chaque correction ; écoute, brouillon gardé sur l'appareil, export en `.paroles.txt` ou dans le fichier d'origine (code dans `src/editeur-paroles/`, vérifié par `npm test`)
 - Outil `outils/pdf2paroles` : extrait les paroles d'une partition PDF par pupitre et les aligne sur le MIDI (voir son README)
 - Bibliothèque de morceaux intégrés : les fichiers MIDI déposés dans un dossier Google Drive, rangés en dossiers (compositeur, œuvre…), avec fil d'Ariane, recherche et dernier dossier retenu (voir « Ajouter des morceaux intégrés »)
-- Listes de morceaux (onglet « Mes listes » de la bibliothèque) : le programme du moment, avec des morceaux de plusieurs dossiers dans l'ordre voulu, sans copie de fichier ; morceau précédent / suivant et enchaînement automatique. Elles sont enregistrées sur l'appareil ; un morceau renommé ou déplacé dans Drive est à rajouter à la liste
+- Listes de morceaux (onglet « Listes » de la bibliothèque) : le programme du moment, avec des morceaux de plusieurs dossiers dans l'ordre voulu, sans copie de fichier ; morceau précédent / suivant et enchaînement automatique. Les listes du chœur viennent de Drive (voir « Listes du chœur » dans `public/songs/README.md`), les listes personnelles restent sur l'appareil ; un morceau renommé ou déplacé dans Drive est à remettre dans la liste
 - Notation solfège + équivalent international + fréquence affichée
 - Son de vrai piano : échantillons du *Salamander Grand Piano* (Alexander Holm, CC BY 3.0), une note toutes les tierces mineures du La1 au Do7 (≈ 0,9 Mo, téléchargés au premier son puis disponibles hors ligne), avec une réverbération de salle discrète ; timbre « Synthé » au choix (synthèse Web Audio, rien à télécharger), utilisé aussi le temps du chargement
 - Jouable à la souris, au toucher, ou au clavier **AZERTY** : rangée du bas pour les blanches (Q S D F G H J K L M W X C V B), rangée du haut pour les noires
@@ -82,7 +82,7 @@ src/audio.js      Synthèse Web Audio (partiels, enveloppe, mode silencieux iOS)
 src/notes.js      Notes, solfège, fréquences, mappage clavier
 src/midi.js       Analyse et lecture de fichiers MIDI (pause, reprise, navigation)
 src/songs.js      Morceaux intégrés : découverte de la liste, chargement
-src/setlists.js   Listes de morceaux, enregistrées sur l'appareil
+src/setlists.js   Listes de morceaux : celles de l'appareil, celles du chœur
 src/styles.css    Style visuel
 public/           Manifeste PWA, icône, service worker, morceaux (public/songs/)
 public/songs/     Copie locale des morceaux (la référence est sur Google Drive)

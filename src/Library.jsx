@@ -1,14 +1,15 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { NoteIcon, ChevronIcon, ListIcon, PlusIcon, CheckIcon } from "./icons";
-import { newSetlist, toggleSong, moveSong } from "./setlists";
+import { newSetlist, toggleSong, moveSong, sharedListFile } from "./setlists";
 
 // Bibliothèque des morceaux intégrés, rangés en dossiers (compositeur,
 // œuvre…). On navigue de dossier en dossier avec un fil d'Ariane, ou on
 // cherche directement un titre dans toute la bibliothèque. Le dernier
 // dossier ouvert est retenu d'une visite à l'autre.
 //
-// Second onglet, « Mes listes » : des programmes qui piochent dans toute la
-// bibliothèque sans rien dupliquer (voir setlists.js).
+// Second onglet, « Listes » : des programmes qui piochent dans toute la
+// bibliothèque sans rien dupliquer (voir setlists.js). Celles du chœur
+// viennent de Drive et ne se modifient pas ici ; les autres sont à l'appareil.
 
 const DIR_KEY = "mini-piano-library-dir";
 const VIEW_KEY = "mini-piano-library-view";
@@ -73,7 +74,7 @@ const countLabel = (n) => `${n} morceau${n > 1 ? "x" : ""}`;
 
 const startsWith = (folder, dir) => dir.every((d, i) => folder[i] === d);
 
-export function Library({ songs, selected, loading, onOpen, onChoose, lists, onListsChange, playingList }) {
+export function Library({ songs, selected, loading, onOpen, onChoose, lists, sharedLists, onListsChange, playingList }) {
   const [open, setOpen] = useState(false);
   const [dir, setDir] = useState(readDir);
   const [query, setQuery] = useState("");
@@ -89,7 +90,7 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
     [songs, selected]
   );
 
-  const list = view.tab === "lists" ? lists.find((l) => l.id === view.listId) || null : null;
+  const list = view.tab === "lists" ? [...sharedLists, ...lists].find((l) => l.id === view.listId) || null : null;
   const byName = useMemo(() => new Map((songs || []).map((s) => [s.name, s])), [songs]);
 
   const show = (tab, listId = null) => {
@@ -123,6 +124,27 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
     show("lists", created.id);
     setAdding(true); // liste vide : on enchaîne sur le choix des morceaux
   };
+
+  // Fichier à déposer dans le dossier Drive : la liste devient celle du chœur.
+  const exportList = () => {
+    const { name, text } = sharedListFile(list);
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+  };
+
+  const listRow = (l) => (
+    <li key={l.id}>
+      <button type="button" className="lib-row lib-folder" onClick={() => show("lists", l.id)}>
+        <span className="lib-icon"><ListIcon size={18} /></span>
+        <span className="lib-text"><span className="lib-name">{l.name}</span></span>
+        <span className="lib-count">{countLabel(l.songs.length)}</span>
+        <span className="lib-go"><ChevronIcon size={16} /></span>
+      </button>
+    </li>
+  );
 
   const deleteList = () => {
     if (!window.confirm(`Supprimer la liste « ${list.name} » ? Les morceaux restent dans la bibliothèque.`)) return;
@@ -355,7 +377,7 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
                   Dossiers
                 </button>
                 <button type="button" aria-pressed={view.tab === "lists"} className={view.tab === "lists" ? "is-selected" : ""} onClick={() => show("lists")}>
-                  Mes listes
+                  Listes
                 </button>
               </div>
             )}
@@ -430,10 +452,14 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
             {draftName !== null ? nameForm : (
               <div className="lib-listhead">
                 <span className="lib-listname">{list.name}</span>
-                <button type="button" className="chip-btn" onClick={() => { setEditing(false); setAdding(true); }}>
-                  <PlusIcon size={16} /> Ajouter
-                </button>
-                {(list.songs.length > 0 || editing) && (
+                {list.shared ? (
+                  <span className="lib-badge">liste du chœur</span>
+                ) : (
+                  <button type="button" className="chip-btn" onClick={() => { setEditing(false); setAdding(true); }}>
+                    <PlusIcon size={16} /> Ajouter
+                  </button>
+                )}
+                {!list.shared && (list.songs.length > 0 || editing) && (
                   <button type="button" className="chip-btn" onClick={() => setEditing(!editing)}>
                     {editing ? "Terminé" : "Modifier"}
                   </button>
@@ -450,16 +476,21 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
                 </li>
               )}
               {unavailable || (list.songs.length === 0 ? (
-                <li className="lib-empty">Liste vide : touchez « Ajouter » pour choisir des morceaux.</li>
+                <li className="lib-empty">{list.shared ? "Liste vide." : "Liste vide : touchez « Ajouter » pour choisir des morceaux."}</li>
               ) : editing ? (
                 list.songs.map(editRow)
               ) : (
                 list.songs.map((name) => (byName.has(name) ? songRow(byName.get(name), true) : missingRow(name)))
               ))}
             </ul>
-            {(editing || list.songs.length === 0) && draftName === null && (
+            {!list.shared && (editing || list.songs.length === 0) && draftName === null && (
               <div className="lib-actions">
                 <button type="button" className="chip-btn" onClick={() => setDraftName(list.name)}>Renommer</button>
+                {list.songs.length > 0 && (
+                  <button type="button" className="chip-btn" onClick={exportList} title="Télécharger le fichier à déposer dans le dossier Google Drive">
+                    Fichier pour Drive
+                  </button>
+                )}
                 <button type="button" className="chip-btn" onClick={deleteList}>Supprimer la liste</button>
               </div>
             )}
@@ -467,21 +498,15 @@ export function Library({ songs, selected, loading, onOpen, onChoose, lists, onL
           ) : (
           <>
             <ul className="lib-list">
+              {sharedLists.length > 0 && <li className="lib-section">Listes du chœur</li>}
+              {sharedLists.map(listRow)}
+              {sharedLists.length > 0 && <li className="lib-section">Mes listes</li>}
               {lists.length === 0 && (
                 <li className="lib-empty">
                   Une liste réunit des morceaux de plusieurs dossiers, dans l'ordre voulu : le programme d'un concert, par exemple.
                 </li>
               )}
-              {lists.map((l) => (
-                <li key={l.id}>
-                  <button type="button" className="lib-row lib-folder" onClick={() => show("lists", l.id)}>
-                    <span className="lib-icon"><ListIcon size={18} /></span>
-                    <span className="lib-text"><span className="lib-name">{l.name}</span></span>
-                    <span className="lib-count">{countLabel(l.songs.length)}</span>
-                    <span className="lib-go"><ChevronIcon size={16} /></span>
-                  </button>
-                </li>
-              ))}
+              {lists.map(listRow)}
             </ul>
             {draftName !== null ? nameForm : (
               <div className="lib-actions">

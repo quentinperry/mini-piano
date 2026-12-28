@@ -49,6 +49,33 @@ export const Fwd10Icon = (p) => (
   </Svg>
 );
 
+export const PrevIcon = (p) => (
+  <Svg {...p}>
+    <path d="M18 6.5v11a.8.8 0 0 1-1.25.66L8.5 12.66a.8.8 0 0 1 0-1.32l8.25-5.5A.8.8 0 0 1 18 6.5Z" fill="currentColor" stroke="none" />
+    <path d="M6 6v12" />
+  </Svg>
+);
+
+export const NextIcon = (p) => (
+  <Svg {...p}>
+    <path d="M6 6.5v11a.8.8 0 0 0 1.25.66l8.25-5.5a.8.8 0 0 0 0-1.32l-8.25-5.5A.8.8 0 0 0 6 6.5Z" fill="currentColor" stroke="none" />
+    <path d="M18 6v12" />
+  </Svg>
+);
+
+export const ListIcon = (p) => (
+  <Svg {...p}>
+    <path d="M9 6h12M9 12h12M9 18h12" />
+    <path d="M4 6h.01M4 12h.01M4 18h.01" strokeWidth="3" />
+  </Svg>
+);
+
+export const CheckIcon = (p) => (
+  <Svg {...p}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </Svg>
+);
+
 export const ExpandIcon = (p) => (
   <Svg {...p}>
     <path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4" />

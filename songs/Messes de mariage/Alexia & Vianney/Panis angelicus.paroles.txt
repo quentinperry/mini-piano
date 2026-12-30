@@ -1,0 +1,71 @@
+# Panis angelicus - César Franck, arr. Alfonso Lozano
+
+[Soprano solo]
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num:
+
+O res mi-ra-bi-lis!
+man-du-cat Do-mi-num
+pau-per, pau-per,
+ser-vus et hu-mi-lis.
+pau-per, pau_-per,
+ser-vus et hu-mi-lis.
+
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num:
+
+O res mi-ra-bi-lis!
+man-du-cat Do-mi-num
+pau_-per,_ pau_-per, ser-vus et hu-mi-lis.
+pau__-per, pau_-per, ser_-vus, ser-vus et
+hu-mi-lis.
+
+[Soprano]
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num
+
+O res mi-ra-bi-lis
+man-du-cat Do-mi-num
+pau_-per,_ ser-vus et hu-mi-
+pau_-per,_ pau_-per,_
+pau__-per, pau_-per, ser-vus, ser-vus et
+hu___-mi-lis.
+
+[Alto]
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi_-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num
+
+O res mi-ra-bi-lis_
+man-du-cat Do-mi-num_
+pau-per, pau-per,
+pau_-per,_ pau-per,
+pau-per, pau-per, ser-vus
+hu-mi-lis.
+
+[Ténor]
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi_-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num
+
+O res mi-ra-bi-lis_
+man-du-cat Do-mi-num_
+pau-per, pau-per,
+pau_-per,_ pau-per,
+pau-per, pau-per, ser-vus_ et
+hu_-mi-lis.
+
+[Basse]
+Pa-nis an-ge-li-cus
+fit pa-nis ho-mi-num;
+Dat pa-nis cœ-li-cus fi-gu-ris ter-mi-num
+
+O res mi-ra-bi-lis
+man-du-cat Do-mi-num_
+pau-per, pau-per,
+pau_-per,_ pau-per,_
+pau-per, pau-per, ser-vus
+hu_-mi-lis.

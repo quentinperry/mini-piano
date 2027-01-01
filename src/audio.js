@@ -1,8 +1,9 @@
-// Son de piano : échantillons d'un vrai piano (src/piano.js) quand ils sont
+// Son du clavier. Piano : échantillons d'un vrai piano (src/piano.js) quand ils sont
 // chargés, sinon synthèse (partiels harmoniques avec inharmonicité légère,
 // attaque percussive, décrément naturel). Une réverbération de salle discrète
 // est appliquée à la sortie.
 import { loadPiano, sampleFor } from "./piano";
+import { INSTRUMENTS, instrumentSample, prepareInstrument, drumSample } from "./instruments";
 
 let ctx = null;
 let masterBus = null;
@@ -26,12 +27,17 @@ function emitAudioState() {
 
 // S'abonne aux changements d'état de l'AudioContext. Renvoie la fonction
 // de désabonnement. L'état courant est aussitôt renvoyé si un contexte existe.
-// Mode sonore : « piano » (échantillons, synthé en attendant leur
-// chargement) ou « synth » (synthèse seule, rien à télécharger).
+// Mode sonore : un des INSTRUMENTS. « piano » télécharge ses échantillons
+// (synthé en attendant) ; les autres sont calculés sur l'appareil.
 let soundMode = "piano";
 export function setSoundMode(mode) {
-  soundMode = mode === "synth" ? "synth" : "piano";
-  if (soundMode === "piano" && ctx) loadPiano(ctx);
+  soundMode = INSTRUMENTS.some((i) => i.id === mode) ? mode : "piano";
+  if (ctx) prepareSound();
+}
+
+function prepareSound() {
+  if (soundMode === "piano") loadPiano(ctx);
+  prepareInstrument(ctx, soundMode);
 }
 
 // Réponse impulsionnelle de salle, calculée (pas de fichier) : bruit stéréo
@@ -162,7 +168,7 @@ export function ensureAudio() {
         /* pas de réverbération : sans conséquence */
       }
       limiter.connect(ctx.destination);
-      if (soundMode === "piano") loadPiano(ctx);
+      prepareSound();
       ctx.addEventListener("statechange", emitAudioState);
     } catch (err) {
       ctx = null;
@@ -283,23 +289,28 @@ export class Synth {
       this.noteOff(oldest, 0.12);
     }
 
-    // Échantillon de vrai piano si disponible pour cette note
-    if (soundMode === "piano") {
+    // Échantillon (vrai piano ou instrument calculé) si disponible
+    if (soundMode !== "synth") {
       const midi = Math.round(69 + 12 * Math.log2(freq / 440));
-      const smp = sampleFor(midi);
+      const smp = soundMode === "piano" ? sampleFor(midi) : instrumentSample(c, soundMode, midi);
       if (smp) {
         try {
           const src = c.createBufferSource();
           src.buffer = smp.buffer;
           src.playbackRate.value = smp.rate;
           const g = c.createGain();
-          const peak = Math.max(0.001, volume * SAMPLE_GAIN);
+          const peak = Math.max(0.001, volume * (smp.gain || SAMPLE_GAIN));
+          const attack = smp.attack || 0.002;
           g.gain.setValueAtTime(0, now);
-          g.gain.linearRampToValueAtTime(peak, now + 0.002);
+          g.gain.linearRampToValueAtTime(peak, now + attack);
           src.connect(g);
           g.connect(masterBus || c.destination);
           src.start(now);
-          const voice = { id, master: g, oscs: [src], startedAt: now, peak, decayTime: 0, sample: true };
+          if (smp.loop) {
+            src.loop = true;
+            src.stop(now + 60); // filet de sécurité : jamais de note bloquée
+          }
+          const voice = { id, master: g, oscs: [src], startedAt: now, peak, decayTime: 0, sample: true, attack };
           this.active.set(id, voice);
           if (future) this.track(voice);
           return c.state === "running";
@@ -412,6 +423,26 @@ export class Synth {
     return c.state === "running";
   }
 
+  // Coup de batterie : le son va toujours à son terme, sans relâchement, et
+  // un même pad peut se superposer à lui-même (roulement). Seul le charley
+  // ouvert est coupé par le charley fermé, comme sur une vraie batterie.
+  hit(midi, { volume = 0.6 } = {}) {
+    const c = ensureAudio();
+    if (!c) return false;
+    const src = c.createBufferSource();
+    src.buffer = drumSample(c, midi);
+    const g = c.createGain();
+    g.gain.value = volume * 1.4;
+    src.connect(g);
+    g.connect(masterBus || c.destination);
+    if (midi === 42 || midi === 46) {
+      if (this.openHat) this.openHat.gain.setTargetAtTime(0, c.currentTime, 0.015);
+      this.openHat = midi === 46 ? g : null;
+    }
+    src.start();
+    return c.state === "running";
+  }
+
   track(voice) {
     // ménage : les notes terminées depuis longtemps ne sont plus suivies
     if (this.pending.length > 4000 && ctx) {
@@ -437,7 +468,7 @@ export class Synth {
       const elapsed = Math.max(0, at - v.startedAt);
       let cur;
       if (v.sample) {
-        cur = elapsed <= 0.002 ? v.peak * Math.max(0, elapsed / 0.002) : v.peak;
+        cur = v.peak * Math.min(1, Math.max(0, elapsed / v.attack));
       } else if (elapsed <= 0.003) {
         cur = v.peak * Math.max(0, elapsed / 0.003);
       } else {
@@ -480,7 +511,7 @@ export class Synth {
       const elapsed = t - v.startedAt;
       let cur;
       if (v.sample) {
-        cur = elapsed <= 0.002 ? v.peak * Math.max(0, elapsed / 0.002) : v.peak;
+        cur = v.peak * Math.min(1, Math.max(0, elapsed / v.attack));
       } else if (elapsed <= 0.003) {
         cur = v.peak * Math.max(0, elapsed / 0.003);
       } else {

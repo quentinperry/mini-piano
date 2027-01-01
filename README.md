@@ -18,9 +18,7 @@ notes en notation solfège (Do, Ré, Mi…), avec un son de piano synthétisé e
 - Bibliothèque de morceaux intégrés : les fichiers MIDI déposés dans un dossier Google Drive, rangés en dossiers (compositeur, œuvre…), avec fil d'Ariane, recherche et dernier dossier retenu (voir « Ajouter des morceaux intégrés »)
 - Listes de morceaux (onglet « Listes » de la bibliothèque) : le programme du moment, avec des morceaux de plusieurs dossiers dans l'ordre voulu, sans copie de fichier ; morceau précédent / suivant et enchaînement automatique. Les listes du chœur viennent de Drive (voir « Listes du chœur » dans `public/songs/README.md`), les listes personnelles restent sur l'appareil ; un morceau renommé ou déplacé dans Drive est à remettre dans la liste
 - Notation solfège + équivalent international + fréquence affichée
-- Son de vrai piano : échantillons du *Salamander Grand Piano* (Alexander Holm, CC BY 3.0), une note toutes les tierces mineures du La1 au Do7 (≈ 0,9 Mo, téléchargés au premier son puis disponibles hors ligne), avec une réverbération de salle discrète ; le synthé prend le relais le temps du chargement
-- Autres instruments au choix, pour le clavier comme pour les morceaux : **Orgue**, **Cordes**, **Guitare** et **Synthé**, calculés sur l'appareil (rien à télécharger)
-- **Batterie** : douze pads à la place des touches (au clavier : A Z E R, Q S D F, W X C V) ; un morceau lancé en même temps garde le dernier instrument mélodique choisi
+- Son de vrai piano : échantillons du *Salamander Grand Piano* (Alexander Holm, CC BY 3.0), une note toutes les tierces mineures du La1 au Do7 (≈ 0,9 Mo, téléchargés au premier son puis disponibles hors ligne), avec une réverbération de salle discrète ; timbre « Synthé » au choix (synthèse Web Audio, rien à télécharger), utilisé aussi le temps du chargement
 - Jouable à la souris, au toucher, ou au clavier **AZERTY** : rangée du bas pour les blanches (Q S D F G H J K L M W X C V B), rangée du haut pour les noires
 - Réglages volume, sustain et octave
 - Bouton plein écran (là où le navigateur le permet) et PWA installable : une fois ajoutée à l'écran d'accueil, l'app démarre directement en plein écran et fonctionne hors ligne
@@ -81,8 +79,6 @@ partage puis « Sur l'écran d'accueil » (lancement en mode autonome).
 src/PianoApp.jsx  Logique principale : tessitures, clavier AZERTY, réglages
 src/Piano.jsx     Rendu des touches (blanches / noires)
 src/audio.js      Synthèse Web Audio (partiels, enveloppe, mode silencieux iOS)
-src/instruments.js  Orgue, cordes, guitare et batterie, calculés sur l'appareil
-src/DrumPads.jsx  Pads de la batterie
 src/notes.js      Notes, solfège, fréquences, mappage clavier
 src/midi.js       Analyse et lecture de fichiers MIDI (pause, reprise, navigation)
 src/songs.js      Morceaux intégrés : découverte de la liste, chargement

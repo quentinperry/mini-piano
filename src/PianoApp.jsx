@@ -12,8 +12,6 @@ import { listBuiltInSongs, fetchBuiltInSong, fetchBuiltInLyrics } from "./songs"
 import { detectVoice, findVoiceTrack, normalizeName } from "./voices";
 import { buildLyrics, lyricsSectionNames } from "./lyrics";
 import { Piano } from "./Piano";
-import { DrumPads } from "./DrumPads";
-import { INSTRUMENTS, DRUM_PADS } from "./instruments";
 import { Lyrics } from "./LyricsPanel";
 import { Library } from "./Library";
 import { readSetlists, saveSetlists, queueAt } from "./setlists";
@@ -80,27 +78,21 @@ export default function PianoApp() {
   const [octave, setOctave] = useState(0);
   const [volume, setVolume] = useState(0.5);
   const [release, setRelease] = useState(0.35);
-  // Instrument du clavier (voir INSTRUMENTS), mémorisé sur l'appareil.
+  // Timbre : vrai piano (échantillons) ou synthé, mémorisé sur l'appareil.
   const [timbre, setTimbre] = useState(() => {
     let t = "piano";
     try {
-      const saved = localStorage.getItem("mini-piano-timbre");
-      if (INSTRUMENTS.some((i) => i.id === saved)) t = saved;
+      t = localStorage.getItem("mini-piano-timbre") === "synth" ? "synth" : "piano";
     } catch (err) {
       /* stockage indisponible */
     }
     setSoundMode(t); // avant la création du contexte audio
     return t;
   });
-  // La batterie ne se joue qu'aux pads : les morceaux gardent alors le
-  // dernier instrument mélodique choisi.
-  const isDrums = timbre === "drums";
-  const [songTimbre, setSongTimbre] = useState(isDrums ? "piano" : timbre);
   const [pianoLoad, setPianoLoad] = useState(pianoStatus);
   useEffect(() => onPianoStatus(setPianoLoad), []);
   const chooseTimbre = (t) => {
     setTimbre(t);
-    if (t !== "drums") setSongTimbre(t);
     setSoundMode(t);
     try {
       localStorage.setItem("mini-piano-timbre", t);
@@ -163,15 +155,11 @@ export default function PianoApp() {
 
   const tessitura = TESSITURES.find((t) => t.id === voiceId) || TESSITURES[2];
   const keys = useMemo(
-    () => (isDrums ? DRUM_PADS : buildKeys(tessitura.base + octave * 12, isWide ? WIDE_COUNT : NARROW_COUNT)),
-    [tessitura, octave, isWide, isDrums]
+    () => buildKeys(tessitura.base + octave * 12, isWide ? WIDE_COUNT : NARROW_COUNT),
+    [tessitura, octave, isWide]
   );
   const keyMap = useMemo(() => buildKeyMap(keys), [keys]);
-  // (pas de pads ici : un morceau n'allume que de vraies touches)
-  const keyByMidi = useMemo(
-    () => new Map(isDrums ? [] : keys.map((k) => [k.midi, k])),
-    [keys, isDrums]
-  );
+  const keyByMidi = useMemo(() => new Map(keys.map((k) => [k.midi, k])), [keys]);
   // Les rappels du lecteur MIDI lisent le clavier courant via cette
   // référence : changer de pupitre ou d'octave en pleine lecture ne
   // l'interrompt plus, les surbrillances suivent le nouveau clavier.
@@ -198,7 +186,7 @@ export default function PianoApp() {
     setOctave((o) => Math.min(2, Math.max(-2, o + d)));
   };
 
-  const rangeText = isDrums ? "" : `${keys[0].solfege} – ${keys[keys.length - 1].solfege}`;
+  const rangeText = `${keys[0].solfege} – ${keys[keys.length - 1].solfege}`;
 
   const pointerHeld = useRef(new Set());
   const keyHeld = useRef(new Set());
@@ -206,9 +194,9 @@ export default function PianoApp() {
   const noteOn = (key) => {
     const s = settingsRef.current;
     if (synthRef.current.active.has(key.id)) return;
-    const playing = key.drum
-      ? synthRef.current.hit(key.midi, { volume: s.volume })
-      : synthRef.current.noteOn(key.id, midiToFreq(key.midi), { volume: s.volume });
+    const playing = synthRef.current.noteOn(key.id, midiToFreq(key.midi), {
+      volume: s.volume,
+    });
     setAudioStatus(audioState());
     if (!playing) return;
     setLastNote(key);
@@ -585,7 +573,7 @@ export default function PianoApp() {
   };
 
   const renderKey = (track, mix, speed) =>
-    [track, mix, speed, settingsRef.current.volume, settingsRef.current.release, songTimbre].join("|");
+    [track, mix, speed, settingsRef.current.volume, settingsRef.current.release, timbre].join("|");
 
   // Fichiers préparés : les trois derniers sont gardés (revenir à une voix
   // ou à un mode déjà entendu est immédiat), et une préparation en cours
@@ -610,7 +598,7 @@ export default function PianoApp() {
     const job = renderPerformance(pb.notes, pb.maxT, {
       speed,
       release: settingsRef.current.release,
-      timbre: songTimbre,
+      timbre,
       liveCtx: ensureAudio(),
     }).then((rendered) => {
       const url = URL.createObjectURL(bufferToWav(rendered));
@@ -724,11 +712,6 @@ export default function PianoApp() {
       })
       .catch((err) => job === renderJobRef.current && fail(err));
   };
-
-  // Nouvel instrument : le morceau en cours le prend, au même endroit.
-  useEffect(() => {
-    applyMidiChange(midiSpeed, midiTrack, midiMix);
-  }, [songTimbre]);
 
   // Morceau suivant d'une liste : lancé dès qu'il est chargé.
   useEffect(() => {
@@ -1042,7 +1025,7 @@ export default function PianoApp() {
     }
   };
 
-  const displayParts = lastNote && !lastNote.drum ? lastNote.solfege.match(/^(.*?)(-?\d+)$/) : null;
+  const displayParts = lastNote ? lastNote.solfege.match(/^(.*?)(-?\d+)$/) : null;
   const audioReady = audioStatus === "running";
   const midiPos = midi ? Math.min(midiProgress, midi.duration) : 0;
   const seekPct = midi && midi.duration > 0 ? (midiPos / midi.duration) * 100 : 0;
@@ -1130,13 +1113,11 @@ export default function PianoApp() {
                 <span>{midiToFreq(lastNote.midi).toFixed(1)} Hz</span>
               </span>
             </>
-          ) : lastNote ? (
-            <span className="readout-drum" key={lastNote.id}>{lastNote.label}</span>
           ) : (
             <span className="readout-hint">
               {audioReady
-                ? `Touchez ${isDrums ? "un pad" : "une touche"} pour entendre ${isDrums ? "le son" : "la note"}`
-                : `Touchez ${isDrums ? "un pad" : "une touche"} pour activer le son, puis jouez`}
+                ? "Touchez une touche pour entendre la note"
+                : "Touchez une touche pour activer le son, puis jouez"}
             </span>
           )}
         </div>
@@ -1156,7 +1137,7 @@ export default function PianoApp() {
               </button>
             ))}
           </div>
-          {!isDrums && <div className="octave">
+          <div className="octave">
             <button
               type="button"
               className="step-btn"
@@ -1181,31 +1162,21 @@ export default function PianoApp() {
             >
               <PlusIcon size={18} />
             </button>
-          </div>}
+          </div>
         </div>
       </section>
 
-      {isDrums ? (
-        <DrumPads
-          pads={DRUM_PADS}
-          activeIds={activeIds}
-          onNoteOn={handlePointerOn}
-          onNoteOff={handlePointerOff}
-        />
-      ) : (
-        <>
-          <Piano
-            keys={keys}
-            activeIds={midiActiveIds.size ? new Set([...activeIds, ...midiActiveIds]) : activeIds}
-            onNoteOn={handlePointerOn}
-            onNoteOff={handlePointerOff}
-          />
-          <p className="kbd-hint">
-            Clavier d'ordinateur : rangée <kbd>Q</kbd>…<kbd>B</kbd> pour les blanches,
-            rangée du dessus pour les noires.
-          </p>
-        </>
-      )}
+      <Piano
+        keys={keys}
+        activeIds={midiActiveIds.size ? new Set([...activeIds, ...midiActiveIds]) : activeIds}
+        onNoteOn={handlePointerOn}
+        onNoteOff={handlePointerOff}
+      />
+
+      <p className="kbd-hint">
+        Clavier d'ordinateur : rangée <kbd>Q</kbd>…<kbd>B</kbd> pour les blanches,
+        rangée du dessus pour les noires.
+      </p>
 
       {/* ---- Paroles du morceau, synchronisées avec la lecture ---- */}
       {midi && (lyrics || lyricsText) && (
@@ -1262,9 +1233,9 @@ export default function PianoApp() {
         <section className="panel panel-sound" aria-labelledby="sound-title">
           <h2 id="sound-title" className="panel-title">Son</h2>
           <div className="field">
-            <span className="field-label" id="timbre-label">Instrument</span>
+            <span className="field-label" id="timbre-label">Timbre</span>
             <div className="segmented segmented-sm timbre" role="radiogroup" aria-labelledby="timbre-label">
-              {INSTRUMENTS.map(({ id, label }) => (
+              {[["piano", "Piano"], ["synth", "Synthé"]].map(([id, label]) => (
                 <button
                   key={id}
                   type="button"

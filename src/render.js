@@ -10,7 +10,6 @@
 
 import { sampleFor, loadPiano, pianoStatus } from "./piano";
 import { SAMPLE_GAIN } from "./audio";
-import { instrumentSample } from "./instruments";
 
 // Au plus ~12 millions d'échantillons (≈ 48 Mo pendant le calcul) : la
 // fréquence d'échantillonnage s'adapte à la durée, 32 kHz au mieux (bien
@@ -18,10 +17,10 @@ import { instrumentSample } from "./instruments";
 const MAX_FRAMES = 12e6;
 
 // notes : [{ start, end, midi, gain }] en secondes « morceau » ;
-// options : { speed, release, timbre (un des INSTRUMENTS, sauf batterie), liveCtx }
+// options : { speed, release, timbre: "piano" | "synth", liveCtx }
 //
 // Tout est calculé directement dans un tableau d'échantillons : lecture
-// interpolée des échantillons de l'instrument (ou trois partiels pour le synthé),
+// interpolée des échantillons de piano (ou trois partiels pour le synthé),
 // puis réverbération et limiteur. Passer par un OfflineAudioContext était
 // bien plus lent (≈ 2 min pour 2 700 notes : chaque note programmée reste
 // dans le circuit audio pendant tout le calcul). Résultat : { data, rate }.
@@ -36,6 +35,7 @@ export async function renderPerformance(notes, duration, { speed = 1, release = 
   const frames = Math.ceil(realDur * rate);
   const mix = new Float32Array(frames);
 
+  const attack = Math.max(1, Math.round(0.002 * rate));
   const relDecay = Math.exp(-1 / ((rel / 5) * rate)); // décroissance par échantillon
   const relLen = Math.round((rel + 0.3) * rate);
 
@@ -47,29 +47,23 @@ export async function renderPerformance(notes, duration, { speed = 1, release = 
     if (i0 >= frames) continue;
     const iOff = Math.max(i0 + Math.round(0.03 * rate), Math.round((n.end / speed) * rate));
     const iEnd = Math.min(frames, iOff + relLen);
-    const smp = timbre === "piano" ? sampleFor(n.midi) : instrumentSample(liveCtx, timbre, n.midi);
-    const attack = Math.max(1, Math.round(((smp && smp.attack) || 0.002) * rate));
+    const smp = timbre === "piano" ? sampleFor(n.midi) : null;
     if (smp) {
       const data = smp.buffer.getChannelData(0);
-      const size = data.length;
-      // son tenu : la boucle repart au début ; sinon il s'arrête à sa fin
-      const len = smp.loop ? size : size - 1;
+      const len = data.length - 1;
       const step = (smp.rate * smp.buffer.sampleRate) / rate;
-      const peak = n.gain * (smp.gain || SAMPLE_GAIN);
+      const peak = n.gain * SAMPLE_GAIN;
       let pos = 0;
       let env = 0;
       for (let i = i0; i < iEnd; i++, pos += step) {
-        if (pos >= len) {
-          if (!smp.loop) break;
-          pos -= size;
-        }
         const j = pos | 0;
-        const next = j + 1 < size ? data[j + 1] : data[0];
+        if (j >= len) break;
         const d = i - i0;
-        if (i >= iOff) env *= relDecay;
-        else env = d < attack ? d / attack : 1;
+        if (d < attack) env = d / attack;
+        else if (i < iOff) env = 1;
+        else env *= relDecay;
         const f = pos - j;
-        mix[i] += (data[j] + (next - data[j]) * f) * env * peak;
+        mix[i] += (data[j] + (data[j + 1] - data[j]) * f) * env * peak;
       }
     } else {
       // synthèse allégée : trois partiels, décrément naturel vers un plancher
